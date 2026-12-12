@@ -1,0 +1,9 @@
+zone,infilled_land,cells_without_sample,sampled_locations,measured_medium_or_high,measured_share,p_zone,p_rule_ca,p_rf,p_nca
+North,infilled,79,2,0,0,0.103448,0.170026,0.272796,0.157043
+North,not infilled,1287,27,3,0.111111,0.103448,0.0992729,0.119104,0.0891671
+Central,infilled,29,0,0,,0.0545455,0.109822,0.235157,0.0959708
+Central,not infilled,3271,55,3,0.0545455,0.0545455,0.054201,0.0868188,0.0699356
+Texaco,infilled,21,0,0,,0.263158,0.327306,0.428839,0.241044
+Texaco,not infilled,772,19,5,0.263158,0.263158,0.261515,0.247956,0.237219
+Breach,infilled,1023,25,19,0.76,0.633333,0.653398,0.618363,0.698504
+Breach,not infilled,213,5,0,0,0.633333,0.534859,0.296334,0.229643

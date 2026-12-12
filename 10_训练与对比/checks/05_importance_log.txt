@@ -1,0 +1,85 @@
+split repeat 1 fold 1 done
+split repeat 1 fold 2 done
+split repeat 1 fold 3 done
+split repeat 1 fold 4 done
+split repeat 1 fold 5 done
+split repeat 2 fold 1 done
+split repeat 2 fold 2 done
+split repeat 2 fold 3 done
+split repeat 2 fold 4 done
+split repeat 2 fold 5 done
+split repeat 3 fold 1 done
+split repeat 3 fold 2 done
+split repeat 3 fold 3 done
+split repeat 3 fold 4 done
+split repeat 3 fold 5 done
+
+nca: increase in score when a layer is shuffled (mean of 15 splits; splits with an increase)
+  Zone (Arup, 4 classes)                As +0.003 (9)  Pb +0.003 (10)  CN +0.054 (13)  BaP -0.012 (4)  TPH -0.007 (7)  asb_detected -0.002 (8)  level +0.020 (12)
+  Infilled land                         As +0.007 (10)  Pb +0.012 (12)  CN +0.042 (12)  BaP +0.003 (11)  TPH -0.000 (7)  asb_detected +0.002 (10)  level +0.019 (15)
+  Fuel or oil tanks, bunds and plant    As +0.005 (15)  Pb +0.003 (10)  CN -0.002 (7)  BaP +0.000 (8)  TPH +0.001 (7)  asb_detected +0.000 (10)  level +0.004 (11)
+  Any historic land use                 As +0.001 (9)  Pb -0.002 (6)  CN +0.001 (8)  BaP -0.004 (4)  TPH +0.003 (11)  asb_detected -0.002 (6)  level +0.002 (10)
+  Railway line 1916                     As -0.000 (4)  Pb +0.001 (8)  CN +0.004 (12)  BaP +0.000 (9)  TPH +0.000 (7)  asb_detected +0.001 (11)  level +0.001 (12)
+  Ground level                          As -0.000 (8)  Pb +0.002 (8)  CN +0.003 (10)  BaP +0.000 (8)  TPH +0.000 (9)  asb_detected +0.001 (13)  level +0.001 (9)
+  Distance to historic landfill polygon As +0.004 (10)  Pb -0.000 (7)  CN +0.007 (9)  BaP -0.004 (3)  TPH -0.000 (9)  asb_detected -0.000 (8)  level +0.000 (7)
+  Railway line 1939                     As -0.000 (7)  Pb +0.000 (10)  CN +0.001 (8)  BaP -0.000 (7)  TPH -0.001 (6)  asb_detected +0.000 (10)  level +0.000 (9)
+  Excavation 2-4 m (1992 plan)          As -0.000 (7)  Pb +0.001 (9)  CN -0.000 (7)  BaP +0.001 (10)  TPH -0.000 (6)  asb_detected +0.000 (6)  level +0.000 (8)
+  Excavation depth for foundations      As -0.000 (7)  Pb -0.000 (6)  CN -0.001 (7)  BaP +0.001 (10)  TPH +0.001 (8)  asb_detected +0.000 (9)  level -0.000 (7)
+  Relief within the cell                As -0.000 (7)  Pb +0.000 (9)  CN +0.000 (7)  BaP +0.000 (13)  TPH +0.000 (11)  asb_detected +0.000 (13)  level -0.000 (3)
+  Period of first reclamation           As -0.003 (3)  Pb -0.001 (6)  CN +0.001 (7)  BaP -0.002 (3)  TPH -0.000 (8)  asb_detected -0.000 (8)  level -0.000 (8)
+  Power station structures              As +0.001 (9)  Pb -0.002 (5)  CN +0.002 (10)  BaP -0.001 (7)  TPH -0.002 (6)  asb_detected -0.000 (9)  level -0.001 (5)
+  Historic land use (8 classes)         As -0.001 (7)  Pb -0.001 (8)  CN -0.002 (6)  BaP -0.006 (4)  TPH -0.000 (8)  asb_detected -0.001 (5)  level -0.001 (6)
+  Distance to tank label (2005 map)     As -0.008 (3)  Pb +0.006 (11)  CN +0.004 (11)  BaP +0.009 (10)  TPH +0.004 (9)  asb_detected +0.002 (10)  level -0.002 (8)
+
+nca_layers: increase in score when a layer is shuffled (mean of 15 splits; splits with an increase)
+  Zone (Arup, 4 classes)                As +0.005 (10)  Pb +0.001 (10)  CN +0.062 (15)  BaP -0.009 (5)  TPH -0.003 (7)  asb_detected -0.002 (8)  level +0.021 (13)
+  Infilled land                         As +0.008 (9)  Pb +0.011 (10)  CN +0.040 (13)  BaP -0.003 (8)  TPH -0.006 (5)  asb_detected +0.001 (9)  level +0.016 (14)
+  Fuel or oil tanks, bunds and plant    As +0.008 (14)  Pb +0.004 (10)  CN -0.001 (8)  BaP -0.001 (8)  TPH +0.000 (6)  asb_detected +0.001 (10)  level +0.005 (12)
+  Ground level                          As -0.000 (6)  Pb +0.003 (10)  CN +0.004 (10)  BaP -0.000 (5)  TPH +0.000 (7)  asb_detected +0.001 (13)  level +0.003 (9)
+  Any historic land use                 As +0.000 (8)  Pb -0.005 (5)  CN +0.002 (10)  BaP -0.005 (3)  TPH +0.002 (10)  asb_detected -0.002 (5)  level +0.002 (10)
+  Distance to historic landfill polygon As +0.004 (10)  Pb +0.001 (6)  CN +0.009 (14)  BaP -0.005 (3)  TPH -0.003 (4)  asb_detected -0.001 (7)  level +0.002 (9)
+  Railway line 1916                     As +0.001 (9)  Pb +0.001 (12)  CN +0.002 (11)  BaP -0.001 (10)  TPH +0.000 (9)  asb_detected +0.001 (11)  level +0.001 (11)
+  Period of first reclamation           As -0.005 (3)  Pb -0.000 (6)  CN +0.001 (6)  BaP +0.002 (10)  TPH -0.001 (8)  asb_detected -0.001 (5)  level +0.001 (9)
+  Historic land use (8 classes)         As -0.001 (6)  Pb +0.000 (7)  CN -0.004 (6)  BaP -0.012 (2)  TPH -0.004 (4)  asb_detected -0.002 (5)  level +0.000 (7)
+  Excavation 2-4 m (1992 plan)          As +0.000 (9)  Pb +0.001 (9)  CN +0.001 (10)  BaP +0.000 (8)  TPH -0.001 (5)  asb_detected -0.000 (7)  level +0.000 (7)
+  Excavation depth for foundations      As +0.000 (9)  Pb -0.001 (7)  CN -0.002 (5)  BaP +0.002 (11)  TPH +0.004 (12)  asb_detected +0.001 (12)  level -0.000 (7)
+  Relief within the cell                As +0.000 (12)  Pb -0.000 (9)  CN +0.001 (9)  BaP +0.000 (9)  TPH +0.001 (12)  asb_detected +0.000 (12)  level -0.000 (5)
+  Power station structures              As +0.002 (8)  Pb -0.003 (6)  CN +0.003 (9)  BaP -0.005 (8)  TPH -0.003 (7)  asb_detected -0.001 (5)  level -0.000 (6)
+  Railway line 1939                     As -0.000 (6)  Pb +0.001 (9)  CN +0.001 (8)  BaP -0.001 (6)  TPH +0.000 (7)  asb_detected +0.000 (7)  level -0.001 (6)
+  Distance to tank label (2005 map)     As -0.009 (3)  Pb +0.010 (12)  CN +0.005 (7)  BaP +0.009 (10)  TPH +0.002 (8)  asb_detected +0.002 (9)  level -0.001 (7)
+
+rf: increase in score when a layer is shuffled (mean of 15 splits; splits with an increase)
+  Infilled land                         As +0.012 (10)  Pb +0.003 (13)  CN +0.038 (15)  BaP -0.000 (8)  TPH -0.000 (5)  asb_detected +0.002 (11)  level +0.013 (14)
+  Zone (Arup, 4 classes)                As +0.001 (7)  Pb -0.000 (6)  CN +0.024 (15)  BaP -0.001 (4)  TPH +0.000 (8)  asb_detected -0.002 (6)  level +0.012 (14)
+  Ground level                          As +0.031 (13)  Pb +0.109 (15)  CN +0.143 (15)  BaP +0.059 (15)  TPH +0.010 (9)  asb_detected +0.009 (12)  level +0.011 (12)
+  Period of first reclamation           As -0.003 (3)  Pb -0.001 (6)  CN +0.001 (11)  BaP -0.003 (6)  TPH -0.000 (8)  asb_detected -0.002 (6)  level +0.003 (15)
+  Distance to tank label (2005 map)     As +0.004 (12)  Pb -0.007 (5)  CN +0.035 (14)  BaP +0.004 (9)  TPH -0.003 (7)  asb_detected +0.002 (9)  level +0.002 (10)
+  Any historic land use                 As +0.000 (11)  Pb -0.001 (7)  CN +0.000 (9)  BaP -0.003 (4)  TPH -0.001 (6)  asb_detected -0.001 (4)  level +0.001 (13)
+  Distance to historic landfill polygon As +0.006 (10)  Pb -0.001 (6)  CN +0.035 (13)  BaP -0.002 (8)  TPH +0.005 (7)  asb_detected +0.001 (10)  level +0.000 (10)
+  Historic land use (8 classes)         As +0.000 (12)  Pb -0.000 (9)  CN -0.000 (2)  BaP -0.001 (7)  TPH -0.000 (4)  asb_detected -0.001 (4)  level +0.000 (13)
+  Power station structures              As -0.000 (6)  Pb -0.000 (2)  CN -0.000 (6)  BaP -0.000 (5)  TPH -0.000 (6)  asb_detected +0.000 (8)  level +0.000 (9)
+  Fuel or oil tanks, bunds and plant    As +0.000 (11)  Pb -0.000 (1)  CN -0.000 (0)  BaP -0.000 (4)  TPH -0.000 (2)  asb_detected +0.000 (7)  level +0.000 (8)
+  Railway line 1916                     As +0.001 (9)  Pb -0.000 (0)  CN +0.000 (7)  BaP -0.000 (4)  TPH -0.000 (8)  asb_detected -0.000 (7)  level +0.000 (6)
+  Railway line 1939                     As +0.000 (0)  Pb +0.000 (0)  CN +0.000 (0)  BaP +0.000 (1)  TPH +0.000 (0)  asb_detected -0.000 (0)  level +0.000 (3)
+  Excavation 2-4 m (1992 plan)          As +0.000 (0)  Pb +0.000 (0)  CN +0.000 (0)  BaP +0.000 (0)  TPH +0.000 (0)  asb_detected +0.000 (0)  level +0.000 (0)
+  Excavation depth for foundations      As +0.000 (10)  Pb -0.001 (7)  CN +0.000 (11)  BaP -0.000 (7)  TPH +0.000 (10)  asb_detected -0.000 (8)  level -0.000 (5)
+  Relief within the cell                As +0.016 (13)  Pb +0.005 (10)  CN -0.002 (8)  BaP -0.004 (8)  TPH -0.001 (8)  asb_detected -0.000 (9)  level -0.005 (4)
+
+trained RD-NCA (layers + samples) with no sampled values shown at prediction, 15 random splits: median max change 0.1072 log10, largest change 0.2684 log10 (concentrations), 0.1471 (probabilities); largest change of a score 0.0133
+
+full-model reliance diagnostics (`05_full_model_reliance.csv`):
+                        metric  value                                                                         note
+         test_level_skill_full 0.2701                                    full RD-NCA (layers + seeds + neighbours)
+     test_level_skill_no_seeds 0.2743                                                   seeds omitted at test time
+test_level_skill_no_neighbours 0.2694                                                       L=Gx=Gy=0 at test time
+      test_level_skill_neither 0.2694                               both seeds and neighbours omitted at test time
+               alpha_diff_init 0.3775                                               initial channel diffusion gate
+       alpha_diff_learned_mean 0.3713                                 mean across 45 random CV fits and 8 channels
+               gamma_keep_init 0.5000                                                  initial seed retention gate
+       gamma_keep_learned_mean 0.4995                                 mean across 45 random CV fits and 8 channels
+              seed_abs_dp_0_5m 0.0872    mean |dp(lev_ge_medium)| over 404 soil cells at (0,5] m from nearest hole
+             seed_abs_dp_5_10m 0.0421  mean |dp(lev_ge_medium)| over 1224 soil cells at (5,10] m from nearest hole
+            seed_abs_dp_10_15m 0.0212 mean |dp(lev_ge_medium)| over 1732 soil cells at (10,15] m from nearest hole
+            seed_abs_dp_15_20m 0.0097 mean |dp(lev_ge_medium)| over 1692 soil cells at (15,20] m from nearest hole
+            seed_abs_dp_20_30m 0.0031 mean |dp(lev_ge_medium)| over 1481 soil cells at (20,30] m from nearest hole
+            seed_abs_dp_30_55m 0.0003  mean |dp(lev_ge_medium)| over 295 soil cells at (30,55] m from nearest hole

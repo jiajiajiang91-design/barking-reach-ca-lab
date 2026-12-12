@@ -1,0 +1,2 @@
+run,name,time,scheme,repeats,variants,differences,seconds,level_skill_zone,level_skill_zone_infill,level_skill_rule_ca,level_skill_rf,level_skill_nca
+20261212_050641_论文主设置复现,论文主设置复现,2026-12-12T05:06:41,random,3,nca+nca_layers+nca_seeds,主设置,174,0.2429,0.3155,0.2692,0.2386,0.2701

@@ -1,0 +1,4 @@
+trained_on,splits,test_predictions,need_treatment,level_error_reduction,arsenic_error_reduction,need_error_reduction,need_auc,splits_with_auc,treated_without_need_catch_90,treated_without_need_catch_80,caught_at_cut_0p5,treated_without_need_at_cut_0p5,iteration_kept_median
+all 8 outcomes (main run),15,399,90,0.27,0.088,0.332,0.844,15,0.626,0.393,0.511,0.065,80
+level only (2 outcomes),15,399,90,0.244,,0.292,0.841,15,0.559,0.366,0.544,0.081,110
+needs treatment only (1 outcome),15,399,90,,,0.298,0.842,15,0.628,0.325,0.544,0.071,100

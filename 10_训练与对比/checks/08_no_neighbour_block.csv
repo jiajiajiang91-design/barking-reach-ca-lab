@@ -1,0 +1,4 @@
+setting,row,As,Pb,CN,BaP,TPH,asb_detected,level
+main run: with neighbour exchange,mean error reduction over 5 splits,0.0866554,0.00867879,-0.460048,-0.106261,-0.0524711,0.0231138,0.175221
+neighbour exchange switched off,mean error reduction over 5 splits,0.0556578,0.0120331,-0.524578,-0.08392,-0.0547267,0.027876,0.183141
+main run lower error than switched off,number of splits out of 5,3,3,4,2,3,3,1

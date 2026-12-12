@@ -1,0 +1,27 @@
+Lab with the main settings of folder 10, compared with the files of folder 10 (6 significant digits).
+code: {'mlcommon.py': 'cf8a804fe4cea8ec', 'lab_core.py': '604dd0979f6e95ee'}
+splits.csv                                       2660 rows: identical
+random: 135 fits in 202 s
+block: 45 fits in 64 s
+cv_predictions.csv                               4788 rows x  8 columns: identical
+04_scores_summary.csv                             126 rows x 11 columns: identical
+05_importance.csv (nca, nca_layers)                30 rows x 14 columns: identical
+whole-site model: 80 iterations (median kept in the random splits)
+maps_cells.csv                                   6843 rows x 56 columns: identical
+09_decision.csv                                    32 rows x 14 columns: identical
+09 03_noise_by_scale.csv                            5 rows x 10 columns: identical
+09 08_associations.csv (d6_infilled, rho)           7 values: identical
+infilled land: 19 of 27 inside and 11 of 106 outside at level medium or high (Fisher p 1.1e-09)
+fewer locations (40): 45 fits in 75 s
+10_fewer_locations.csv (40, zone)                   7 values: identical
+10_fewer_locations.csv (40, zone_infill)            7 values: identical
+10_fewer_locations.csv (40, voronoi_1nn)            7 values: identical
+10_fewer_locations.csv (40, rule_ca)                7 values: identical
+10_fewer_locations.csv (40, rf)                     7 values: identical
+10_fewer_locations.csv (40, nca)                    7 values: identical
+level only (2 outcomes): 45 fits in 72 s
+10_target_focus.csv (level only)                    7 values: identical
+needs treatment only (1 outcome): 45 fits in 68 s
+10_target_focus.csv (needs treatment only)          6 values: identical
+
+values compared: 426538; differing: 0; time 488 s

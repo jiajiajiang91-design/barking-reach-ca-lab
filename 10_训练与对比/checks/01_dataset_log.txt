@@ -1,0 +1,53 @@
+cells: 6843 ; sampled locations: 133
+layers in the catalogue: 33 ; input channels used: 23 from 15 layers
+layers left out:
+   d6_landuse_1916_iron_foundry                               yes at 1, no at 132 sampled locations; fewer than 3 on one side
+   d6_landuse_1966_concrete_blocks_manufactory_expansion      yes at 1, no at 132 sampled locations; fewer than 3 on one side
+   d6_landuse_1972_depot                                      yes at 1, no at 132 sampled locations; fewer than 3 on one side
+   d6_landuse_1988_freight_container_depot                    yes at 1, no at 132 sampled locations; fewer than 3 on one side
+   d6_rail_1966_n                                             yes at 0, no at 133 sampled locations; fewer than 3 on one side
+   d5_chemical_n                                              yes at 1, no at 132 sampled locations; fewer than 3 on one side
+   d5_electrical_n                                            yes at 0, no at 133 sampled locations; fewer than 3 on one side
+   d5_water_tank_n                                            yes at 0, no at 133 sampled locations; fewer than 3 on one side
+   pump_shaft_2019_n                                          the 15 cells are a structure, not soil
+   ll2005_in_tank_ring_n                                      yes at 0, no at 122 sampled locations; fewer than 3 on one side
+   ea_hld_dagenham_dock_n                                     yes at 0, no at 133 sampled locations; fewer than 3 on one side
+   bgs_mg_thickness_m_n                                       values at 40 points only
+   obs_black_ash_n                                            observed at the Phase 1 holes only; no value in cells without a hole
+   has_mg_hole_n                                              describes where samples were taken, not the ground
+   dist_mg_hole_m_n                                           describes where samples were taken, not the ground
+   meas_As_n                                                  this is what the models are asked to predict
+   meas_Pb_n                                                  this is what the models are asked to predict
+   meas_BaP_n                                                 this is what the models are asked to predict
+   meas_CN_n                                                  this is what the models are asked to predict
+   meas_TPH_n                                                 this is what the models are asked to predict
+   meas_asb_detected_n                                        this is what the models are asked to predict
+   meas_level_n                                               this is what the models are asked to predict
+soil cells: 6828 ; structure cells: 15
+targets (all_depths): level {0: 103, 1: 14, 2: 16} ; asbestos detected 67 ; below detection limit: {'As': 0, 'Pb': 0, 'CN': 82, 'BaP': 25, 'TPH': 23}
+horizon all_depths   : 133 of 133 locations sampled; medium-or-high = 30 (22.6% of sampled)
+horizon shallow_0_1m :  92 of 133 locations sampled; medium-or-high = 10 (11.0% of sampled)
+horizon deep_gt_1m   :  69 of 133 locations sampled; medium-or-high = 24 (34.8% of sampled)
+strata for the folds (zone x level medium-or-high): {'Breach_0': 11, 'Breach_1': 19, 'Central_0': 52, 'Central_1': 3, 'North_0': 26, 'North_1': 3, 'Texaco_0': 14, 'Texaco_1': 5}
+blocks of 100 m with a sampled location: 25
+   block  repeat 1 fold 1: fit  84, validation 22, test 27 (medium or high in test 13, high 7)
+   block  repeat 1 fold 2: fit  84, validation 22, test 27 (medium or high in test 5, high 4)
+   block  repeat 1 fold 3: fit  84, validation 22, test 27 (medium or high in test 7, high 4)
+   block  repeat 1 fold 4: fit  85, validation 22, test 26 (medium or high in test 3, high 0)
+   block  repeat 1 fold 5: fit  85, validation 22, test 26 (medium or high in test 2, high 1)
+   random repeat 1 fold 1: fit  84, validation 22, test 27 (medium or high in test 6, high 4)
+   random repeat 1 fold 2: fit  84, validation 22, test 27 (medium or high in test 7, high 5)
+   random repeat 1 fold 3: fit  84, validation 22, test 27 (medium or high in test 7, high 3)
+   random repeat 1 fold 4: fit  85, validation 22, test 26 (medium or high in test 6, high 2)
+   random repeat 1 fold 5: fit  85, validation 22, test 26 (medium or high in test 4, high 2)
+   random repeat 2 fold 1: fit  84, validation 22, test 27 (medium or high in test 6, high 3)
+   random repeat 2 fold 2: fit  84, validation 22, test 27 (medium or high in test 7, high 3)
+   random repeat 2 fold 3: fit  84, validation 22, test 27 (medium or high in test 7, high 2)
+   random repeat 2 fold 4: fit  85, validation 22, test 26 (medium or high in test 6, high 5)
+   random repeat 2 fold 5: fit  85, validation 22, test 26 (medium or high in test 4, high 3)
+   random repeat 3 fold 1: fit  84, validation 22, test 27 (medium or high in test 6, high 6)
+   random repeat 3 fold 2: fit  84, validation 22, test 27 (medium or high in test 7, high 1)
+   random repeat 3 fold 3: fit  84, validation 22, test 27 (medium or high in test 7, high 4)
+   random repeat 3 fold 4: fit  85, validation 22, test 26 (medium or high in test 6, high 2)
+   random repeat 3 fold 5: fit  85, validation 22, test 26 (medium or high in test 4, high 3)
+every location is held out exactly once in each repeat: yes

@@ -1,0 +1,46 @@
+channel,layer,label,group,kind,included,reason,cells_nonzero,locations_nonzero,distinct_at_locations
+zone_north,zone,"Zone (Arup, 4 classes)",Site subdivision,category,1,"yes at 29, no at 104 sampled locations",1395,29,2
+zone_central,zone,"Zone (Arup, 4 classes)",Site subdivision,category,1,"yes at 55, no at 78 sampled locations",3370,55,2
+zone_texaco,zone,"Zone (Arup, 4 classes)",Site subdivision,category,1,"yes at 19, no at 114 sampled locations",812,19,2
+zone_breach,zone,"Zone (Arup, 4 classes)",Site subdivision,category,1,"yes at 30, no at 103 sampled locations",1266,30,2
+bb_fill_age_n,bb_fill_age,Period of first reclamation,Recorded disturbance,ordered,1,"blank in 1344 cells, written as 0 with a flag channel",4855,93,4
+bb_fill_age_present,bb_fill_age,Period of first reclamation,Recorded disturbance,flag,1,1 where the layer has a value (109 of the sampled locations),5499,109,2
+bb_excav_2_4m_n,bb_excav_2_4m,Excavation 2-4 m (1992 plan),Recorded disturbance,yes-no,1,"yes at 3, no at 130 sampled locations",217,3,2
+d6_infilled_n,d6_infilled,Infilled land,Recorded disturbance,yes-no,1,"yes at 27, no at 106 sampled locations",1179,27,2
+d6_landuse_1916_iron_foundry,d6_landuse,Historic land use (8 classes),Recorded disturbance,category,0,"yes at 1, no at 132 sampled locations; fewer than 3 on one side",42,1,2
+d6_landuse_1939_car_manufactory,d6_landuse,Historic land use (8 classes),Recorded disturbance,category,1,"yes at 6, no at 127 sampled locations",218,6,2
+d6_landuse_1939_tank_1939_concrete_blocks_manufactory,d6_landuse,Historic land use (8 classes),Recorded disturbance,category,1,"yes at 3, no at 130 sampled locations",135,3,2
+d6_landuse_1962_car_manufactory_expansion,d6_landuse,Historic land use (8 classes),Recorded disturbance,category,1,"yes at 14, no at 119 sampled locations",644,14,2
+d6_landuse_1966_concrete_blocks_manufactory_expansion,d6_landuse,Historic land use (8 classes),Recorded disturbance,category,0,"yes at 1, no at 132 sampled locations; fewer than 3 on one side",49,1,2
+d6_landuse_1972_depot,d6_landuse,Historic land use (8 classes),Recorded disturbance,category,0,"yes at 1, no at 132 sampled locations; fewer than 3 on one side",54,1,2
+d6_landuse_1988_freight_container_depot,d6_landuse,Historic land use (8 classes),Recorded disturbance,category,0,"yes at 1, no at 132 sampled locations; fewer than 3 on one side",120,1,2
+d6_landuse_1991_texaco_warehouse,d6_landuse,Historic land use (8 classes),Recorded disturbance,category,1,"yes at 4, no at 129 sampled locations",203,4,2
+d6_landuse_any_n,d6_landuse_any,Any historic land use,Recorded disturbance,yes-no,1,"yes at 31, no at 102 sampled locations",1465,31,2
+d6_rail_1916_n,d6_rail_1916,Railway line 1916,Recorded disturbance,yes-no,1,"yes at 9, no at 124 sampled locations",325,9,2
+d6_rail_1939_n,d6_rail_1939,Railway line 1939,Recorded disturbance,yes-no,1,"yes at 5, no at 128 sampled locations",525,5,2
+d6_rail_1966_n,d6_rail_1966,Railway line 1966,Recorded disturbance,yes-no,0,"yes at 0, no at 133 sampled locations; fewer than 3 on one side",56,0,1
+d4_excav_depth_m_n,d4_excav_depth_m,Excavation depth for foundations,Recorded disturbance,ordered,1,value in every cell,1869,29,5
+d5_station_structure_n,d5_station_structure,Power station structures,Recorded disturbance,yes-no,1,"yes at 12, no at 121 sampled locations",855,12,2
+d5_fuel_oil_n,d5_fuel_oil,"Fuel or oil tanks, bunds and plant",Recorded disturbance,yes-no,1,"yes at 7, no at 126 sampled locations",245,7,2
+d5_chemical_n,d5_chemical,Chemical storage and tanks,Recorded disturbance,yes-no,0,"yes at 1, no at 132 sampled locations; fewer than 3 on one side",63,1,2
+d5_electrical_n,d5_electrical,Substations and transformers,Recorded disturbance,yes-no,0,"yes at 0, no at 133 sampled locations; fewer than 3 on one side",69,0,1
+d5_water_tank_n,d5_water_tank,Water and effluent tanks,Recorded disturbance,yes-no,0,"yes at 0, no at 133 sampled locations; fewer than 3 on one side",59,0,1
+pump_shaft_2019_n,pump_shaft_2019,Pump station shaft,Recorded disturbance,yes-no,0,"the 15 cells are a structure, not soil",15,0,1
+ll2005_in_tank_ring_n,ll2005_in_tank_ring,Tank outline (2005 map),Recorded disturbance,yes-no,0,"yes at 0, no at 122 sampled locations; fewer than 3 on one side",88,0,1
+ll2005_dist_tank_label_m_n,ll2005_dist_tank_label_m,Distance to tank label (2005 map),Recorded disturbance,continuous,1,"blank in 1090 cells, written as 0 with a flag channel",5752,108,109
+ll2005_dist_tank_label_m_present,ll2005_dist_tank_label_m,Distance to tank label (2005 map),Recorded disturbance,flag,1,1 where the layer has a value (108 of the sampled locations),5753,108,2
+ea_hld_dagenham_dock_n,ea_hld_dagenham_dock,Inside historic landfill polygon,Recorded disturbance,yes-no,0,"yes at 0, no at 133 sampled locations; fewer than 3 on one side",9,0,1
+ea_hld_dagenham_dock_dist_m_n,ea_hld_dagenham_dock_dist_m,Distance to historic landfill polygon,Recorded disturbance,continuous,1,value in every cell,6834,133,132
+lidar_dtm_mean_mOD_n,lidar_dtm_mean_mOD,Ground level,Ground surface,continuous,1,"blank in 26 cells (0 sampled locations), filled with the median 0.2063",6842,133,125
+lidar_dtm_range_m_n,lidar_dtm_range_m,Relief within the cell,Ground surface,continuous,1,"blank in 26 cells (0 sampled locations), filled with the median 0.4640",6842,133,103
+bgs_mg_thickness_m_n,bgs_mg_thickness_m,Made Ground thickness (1991-92 logs),Earlier investigation,continuous,0,values at 40 points only,0,0,1
+obs_black_ash_n,obs_black_ash,"Black, ashy Made Ground met",Fill material observed,yes-no,0,observed at the Phase 1 holes only; no value in cells without a hole,0,0,1
+has_mg_hole_n,has_mg_hole,Cell with a 2020-22 sample,Investigation coverage,yes-no,0,"describes where samples were taken, not the ground",0,0,1
+dist_mg_hole_m_n,dist_mg_hole_m,Distance to nearest 2020-22 hole,Investigation coverage,continuous,0,"describes where samples were taken, not the ground",0,0,1
+meas_As_n,meas_As,Arsenic,Measured outcome,continuous,0,this is what the models are asked to predict,0,0,1
+meas_Pb_n,meas_Pb,Lead,Measured outcome,continuous,0,this is what the models are asked to predict,0,0,1
+meas_BaP_n,meas_BaP,Benzo(a)pyrene,Measured outcome,continuous,0,this is what the models are asked to predict,0,0,1
+meas_CN_n,meas_CN,Total cyanide,Measured outcome,continuous,0,this is what the models are asked to predict,0,0,1
+meas_TPH_n,meas_TPH,Petroleum hydrocarbons,Measured outcome,continuous,0,this is what the models are asked to predict,0,0,1
+meas_asb_detected_n,meas_asb_detected,Asbestos detected,Measured outcome,yes-no,0,this is what the models are asked to predict,0,0,1
+meas_level_n,meas_level,"Level (As, Pb, BaP)",Measured outcome,ordered,0,this is what the models are asked to predict,0,0,1

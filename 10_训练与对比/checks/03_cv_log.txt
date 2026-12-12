@@ -1,0 +1,17 @@
+horizons: ['all_depths', 'shallow_0_1m', 'deep_gt_1m'] ; splits per horizon: 20 ; total automaton fits: 540
+
+iteration kept (lowest validation loss), horizon = all_depths:
+   nca         median 80, range 20-190 ; fits that ran to max_iter (350): 0 of 60
+   nca_layers  median 50, range 20-130 ; fits that ran to max_iter (350): 0 of 60
+   nca_seeds   median 115, range 0-340 ; fits that ran to max_iter (350): 9 of 60
+
+iteration kept (lowest validation loss), horizon = shallow_0_1m:
+   nca         median 50, range 0-240 ; fits that ran to max_iter (350): 0 of 60
+   nca_layers  median 20, range 0-60 ; fits that ran to max_iter (350): 0 of 60
+   nca_seeds   median 60, range 0-250 ; fits that ran to max_iter (350): 0 of 60
+
+iteration kept (lowest validation loss), horizon = deep_gt_1m:
+   nca         median 75, range 0-350 ; fits that ran to max_iter (350): 3 of 60
+   nca_layers  median 40, range 0-120 ; fits that ran to max_iter (350): 0 of 60
+   nca_seeds   median 95, range 0-350 ; fits that ran to max_iter (350): 4 of 60
+rows written (all_depths): 4256 ; rows written (all horizons): 12768

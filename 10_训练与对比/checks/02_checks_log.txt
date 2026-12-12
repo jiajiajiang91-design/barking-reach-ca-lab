@@ -1,0 +1,10 @@
+cells 6843 ; input channels 23 ; locations 133 ; grid (np.int64(153), np.int64(65))
+spatial operator row-sum check (constant field residual): L=4.47e-08, Gx=0.00e+00, Gy=0.00e+00
+horizon all_depths    loaded: valid target entries = 1064 of 1064
+horizon shallow_0_1m  loaded: valid target entries = 731 of 1064
+horizon deep_gt_1m    loaded: valid target entries = 552 of 1064
+gradient check: largest relative difference over all 8 parameter tensors: 5.66e-06 ; per tensor: Wx=1.70e-07, bx=2.35e-09, W1=5.66e-06, b1=2.46e-07, W2=5.06e-06, b2=6.37e-10, a_diff=6.32e-07, a_keep=4.56e-06
+preset-rule diffusion CA: 24 steps (0 trained weights), final step max state change 0.0003, probabilities in [0.002, 0.973]
+legacy 1-NN Voronoi CA: steps until nothing changes 12 ; cells copying straight-line nearest location of zone: 6843 of 6843 (100.0%)
+distance from an unsampled cell to nearest sampled location in zone: median 15.8 m, largest 61.0 m
+trained RD-NCA: weights in the update rule: 732 (down from 2608 in initial model)

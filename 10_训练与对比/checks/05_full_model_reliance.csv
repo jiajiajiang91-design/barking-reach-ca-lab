@@ -1,0 +1,15 @@
+metric,value,note
+test_level_skill_full,0.2701,full RD-NCA (layers + seeds + neighbours)
+test_level_skill_no_seeds,0.2743,seeds omitted at test time
+test_level_skill_no_neighbours,0.2694,L=Gx=Gy=0 at test time
+test_level_skill_neither,0.2694,both seeds and neighbours omitted at test time
+alpha_diff_init,0.3775,initial channel diffusion gate
+alpha_diff_learned_mean,0.3713,mean across 45 random CV fits and 8 channels
+gamma_keep_init,0.5,initial seed retention gate
+gamma_keep_learned_mean,0.4995,mean across 45 random CV fits and 8 channels
+seed_abs_dp_0_5m,0.0872,"mean |dp(lev_ge_medium)| over 404 soil cells at (0,5] m from nearest hole"
+seed_abs_dp_5_10m,0.0421,"mean |dp(lev_ge_medium)| over 1224 soil cells at (5,10] m from nearest hole"
+seed_abs_dp_10_15m,0.0212,"mean |dp(lev_ge_medium)| over 1732 soil cells at (10,15] m from nearest hole"
+seed_abs_dp_15_20m,0.0097,"mean |dp(lev_ge_medium)| over 1692 soil cells at (15,20] m from nearest hole"
+seed_abs_dp_20_30m,0.0031,"mean |dp(lev_ge_medium)| over 1481 soil cells at (20,30] m from nearest hole"
+seed_abs_dp_30_55m,0.0003,"mean |dp(lev_ge_medium)| over 295 soil cells at (30,55] m from nearest hole"

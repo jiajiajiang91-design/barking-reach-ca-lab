@@ -1,0 +1,12 @@
+
+error reduction against the baseline at the test locations (random, 15 splits):
+                               setting                                 row    As     Pb     CN    BaP    TPH  asb_detected  level
+     main run: with neighbour exchange mean error reduction over 15 splits 0.088  0.134  0.229 -0.018 -0.016         0.044  0.270
+       neighbour exchange switched off mean error reduction over 15 splits 0.080  0.129  0.200  0.007 -0.014         0.055  0.264
+main run lower error than switched off          number of splits out of 15 7.000 11.000 12.000  3.000  5.000         4.000  8.000
+
+error reduction against the baseline at the test locations (block, 5 splits):
+                               setting                                row    As    Pb     CN    BaP    TPH  asb_detected  level
+     main run: with neighbour exchange mean error reduction over 5 splits 0.087 0.009 -0.460 -0.106 -0.052         0.023  0.175
+       neighbour exchange switched off mean error reduction over 5 splits 0.056 0.012 -0.525 -0.084 -0.055         0.028  0.183
+main run lower error than switched off          number of splits out of 5 3.000 3.000  4.000  2.000  3.000         3.000  1.000

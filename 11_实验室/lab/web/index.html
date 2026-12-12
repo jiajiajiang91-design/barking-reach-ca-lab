@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>元胞自动机实验</title>
+<link rel="stylesheet" href="web/lab.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 4'%3E%3Crect width='2' height='2' fill='%231f2328'/%3E%3Crect x='2' y='2' width='2' height='2' fill='%231f2328'/%3E%3C/svg%3E">
+</head>
+<body>
+<header>
+  <a class="brand" data-view="home">元胞自动机实验</a>
+  <ol class="steps">
+    <li><a data-view="data"><i>1</i>数据与图层</a></li>
+    <li><a data-view="rule"><i>2</i>规则型元胞自动机</a></li>
+    <li><a data-view="nca"><i>3</i><span>神经元胞自动机<span class="opt">的训练</span></span></a></li>
+    <li><a data-view="compare"><i>4</i>方法比较</a></li>
+    <li><a data-view="decision"><i>5</i>修复决策</a></li>
+  </ol>
+  <div class="spacer"></div>
+  <div class="tools">
+    <a data-view="runs">记录</a>
+    <a data-view="code">代码</a>
+    <label><span class="switch"><input type="checkbox" id="large" autocomplete="off"><i></i></span>演示字号</label>
+  </div>
+</header>
+
+<main>
+  <section class="view" id="v-home"></section>
+  <section class="view" id="v-data"></section>
+  <section class="view" id="v-rule"></section>
+  <section class="view" id="v-nca"></section>
+  <section class="view" id="v-compare"></section>
+  <section class="view" id="v-decision"></section>
+  <section class="view" id="v-runs"></section>
+  <section class="view" id="v-code"></section>
+</main>
+
+<div class="drawer" id="drawer">
+  <div class="dh"><b id="d-title"></b><button class="ghost" id="d-close">关闭</button></div>
+  <div class="body" id="d-body"></div>
+</div>
+<div id="tip"></div>
+<script src="web/lab.js"></script>
+</body>
+</html>

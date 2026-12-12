@@ -1,0 +1,12 @@
+mean skill against the whole-site value over the 15 random splits, one setting changed at a time:
+        model                          setting  kept_iteration_mean_of_split_medians   As   Pb   CN   BaP   TPH  asb_detected  level
+    neural CA                         main run                                 84.67 0.09 0.13 0.23 -0.02 -0.02          0.04   0.27
+    neural CA learning rate 0.001 (main 0.003)                                178.67 0.08 0.14 0.23 -0.02 -0.02          0.05   0.26
+    neural CA         hidden units 8 (main 12)                                 99.33 0.08 0.14 0.23 -0.02 -0.02          0.05   0.28
+    neural CA                steps 8 (main 16)                                 80.67 0.08 0.13 0.22 -0.00 -0.00          0.05   0.27
+    neural CA               steps 32 (main 16)                                 77.33 0.08 0.13 0.24 -0.03 -0.02          0.04   0.26
+    neural CA   weight decay 0.01 (main 0.002)                                 84.67 0.09 0.13 0.23 -0.02 -0.02          0.04   0.27
+    neural CA      hidden share 0.5 (main 0.3)                                 63.33 0.09 0.13 0.23 -0.02 -0.01          0.05   0.27
+random forest random forest, main run (leaf 5)                                   NaN 0.06 0.14 0.26 -0.01 -0.01          0.05   0.24
+random forest            random forest, leaf 1                                   NaN 0.03 0.11 0.22 -0.06 -0.05         -0.08   0.16
+random forest           random forest, leaf 10                                   NaN 0.06 0.16 0.22  0.03  0.01          0.08   0.24

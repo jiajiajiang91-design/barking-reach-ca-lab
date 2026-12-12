@@ -1,0 +1,6 @@
+variable,share_of_locations_below_detection_limit,same_hole_two_depths,n_same_hole,nearest_location_same_zone,n_nearest,nearest_distance_median_m,any_two_locations_same_zone,n_same_zone,two_locations_different_zones,n_different_zones,p_nearest_closer_than_shuffled,share_of_log_variance_between_zones,p_nearest_adjusted_over_5_variables
+As,0.0,0.41,66,0.247,82,28.1,0.284,1857,0.391,4929,0.0326,0.248,0.163
+Pb,0.0,0.626,66,0.482,82,28.1,0.468,1857,0.634,4929,0.4307,0.288,0.8906
+BaP,0.205,0.681,68,0.787,82,28.1,0.772,1857,0.763,4929,0.7111,0.06,0.8906
+CN,0.615,0.837,66,0.0,82,28.1,0.0,1857,0.602,4929,0.8906,0.51,0.8906
+TPH,0.179,0.402,68,0.661,82,28.1,0.607,1857,0.648,4929,0.8168,0.122,0.8906

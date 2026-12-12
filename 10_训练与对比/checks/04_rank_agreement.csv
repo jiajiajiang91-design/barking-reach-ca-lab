@@ -1,0 +1,1621 @@
+scheme,repeat,fold,method,outcome,n,statistic,value
+random,1,1,site,As,27,Spearman rho,
+random,1,1,site,Pb,27,Spearman rho,
+random,1,1,site,CN,27,Spearman rho,
+random,1,1,site,BaP,27,Spearman rho,
+random,1,1,site,TPH,27,Spearman rho,
+random,1,1,site,asb_detected,27,AUC,
+random,1,1,site,lev_ge_medium,27,AUC,
+random,1,1,site,lev_high,27,AUC,
+random,1,1,site,level,27,Spearman rho,
+random,1,1,zone,As,27,Spearman rho,0.48831
+random,1,1,zone,Pb,27,Spearman rho,0.358648
+random,1,1,zone,CN,27,Spearman rho,0.847653
+random,1,1,zone,BaP,27,Spearman rho,0.230049
+random,1,1,zone,TPH,27,Spearman rho,0.586465
+random,1,1,zone,asb_detected,27,AUC,0.574074
+random,1,1,zone,lev_ge_medium,27,AUC,0.880952
+random,1,1,zone,lev_high,27,AUC,0.673913
+random,1,1,zone,level,27,Spearman rho,0.417964
+random,1,1,zone_infill,As,27,Spearman rho,0.48831
+random,1,1,zone_infill,Pb,27,Spearman rho,0.358648
+random,1,1,zone_infill,CN,27,Spearman rho,0.847653
+random,1,1,zone_infill,BaP,27,Spearman rho,0.230049
+random,1,1,zone_infill,TPH,27,Spearman rho,0.586465
+random,1,1,zone_infill,asb_detected,27,AUC,0.574074
+random,1,1,zone_infill,lev_ge_medium,27,AUC,0.880952
+random,1,1,zone_infill,lev_high,27,AUC,0.673913
+random,1,1,zone_infill,level,27,Spearman rho,0.558757
+random,1,1,voronoi_1nn,As,27,Spearman rho,0.444292
+random,1,1,voronoi_1nn,Pb,27,Spearman rho,0.295215
+random,1,1,voronoi_1nn,CN,27,Spearman rho,0.798845
+random,1,1,voronoi_1nn,BaP,27,Spearman rho,0.436598
+random,1,1,voronoi_1nn,TPH,27,Spearman rho,0.278475
+random,1,1,voronoi_1nn,asb_detected,27,AUC,0.416667
+random,1,1,voronoi_1nn,lev_ge_medium,27,AUC,0.821429
+random,1,1,voronoi_1nn,lev_high,27,AUC,0.684783
+random,1,1,voronoi_1nn,level,27,Spearman rho,0.554273
+random,1,1,rule_ca,As,27,Spearman rho,0.437624
+random,1,1,rule_ca,Pb,27,Spearman rho,0.349924
+random,1,1,rule_ca,CN,27,Spearman rho,0.747337
+random,1,1,rule_ca,BaP,27,Spearman rho,0.24713
+random,1,1,rule_ca,TPH,27,Spearman rho,0.61931
+random,1,1,rule_ca,asb_detected,27,AUC,0.54321
+random,1,1,rule_ca,lev_ge_medium,27,AUC,0.896825
+random,1,1,rule_ca,lev_high,27,AUC,0.684783
+random,1,1,rule_ca,level,27,Spearman rho,0.512787
+random,1,1,rf,As,27,Spearman rho,0.606199
+random,1,1,rf,Pb,27,Spearman rho,0.411971
+random,1,1,rf,CN,27,Spearman rho,0.855374
+random,1,1,rf,BaP,27,Spearman rho,0.490586
+random,1,1,rf,TPH,27,Spearman rho,0.52154
+random,1,1,rf,asb_detected,27,AUC,0.549383
+random,1,1,rf,lev_ge_medium,27,AUC,0.853175
+random,1,1,rf,lev_high,27,AUC,0.684783
+random,1,1,rf,level,27,Spearman rho,0.49835
+random,1,1,nca,As,27,Spearman rho,0.334097
+random,1,1,nca,Pb,27,Spearman rho,0.378931
+random,1,1,nca,CN,27,Spearman rho,0.783692
+random,1,1,nca,BaP,27,Spearman rho,0.496098
+random,1,1,nca,TPH,27,Spearman rho,0.606783
+random,1,1,nca,asb_detected,27,AUC,0.493827
+random,1,1,nca,lev_ge_medium,27,AUC,0.801587
+random,1,1,nca,lev_high,27,AUC,0.684783
+random,1,1,nca,level,27,Spearman rho,0.405518
+random,1,1,nca_layers,As,27,Spearman rho,0.320049
+random,1,1,nca_layers,Pb,27,Spearman rho,0.351145
+random,1,1,nca_layers,CN,27,Spearman rho,0.804271
+random,1,1,nca_layers,BaP,27,Spearman rho,0.350943
+random,1,1,nca_layers,TPH,27,Spearman rho,0.624198
+random,1,1,nca_layers,asb_detected,27,AUC,0.54321
+random,1,1,nca_layers,lev_ge_medium,27,AUC,0.873016
+random,1,1,nca_layers,lev_high,27,AUC,0.706522
+random,1,1,nca_layers,level,27,Spearman rho,0.493437
+random,1,1,nca_seeds,As,27,Spearman rho,0.177737
+random,1,1,nca_seeds,Pb,27,Spearman rho,0.366107
+random,1,1,nca_seeds,CN,27,Spearman rho,0.50074
+random,1,1,nca_seeds,BaP,27,Spearman rho,0.203033
+random,1,1,nca_seeds,TPH,27,Spearman rho,0.182402
+random,1,1,nca_seeds,asb_detected,27,AUC,0.345679
+random,1,1,nca_seeds,lev_ge_medium,27,AUC,0.825397
+random,1,1,nca_seeds,lev_high,27,AUC,0.728261
+random,1,1,nca_seeds,level,27,Spearman rho,0.456839
+random,1,2,site,As,27,Spearman rho,
+random,1,2,site,Pb,27,Spearman rho,
+random,1,2,site,CN,27,Spearman rho,
+random,1,2,site,BaP,27,Spearman rho,
+random,1,2,site,TPH,27,Spearman rho,
+random,1,2,site,asb_detected,27,AUC,
+random,1,2,site,lev_ge_medium,27,AUC,
+random,1,2,site,lev_high,27,AUC,
+random,1,2,site,level,27,Spearman rho,
+random,1,2,zone,As,27,Spearman rho,0.535571
+random,1,2,zone,Pb,27,Spearman rho,0.508981
+random,1,2,zone,CN,27,Spearman rho,0.685672
+random,1,2,zone,BaP,27,Spearman rho,0.352189
+random,1,2,zone,TPH,27,Spearman rho,0.330717
+random,1,2,zone,asb_detected,27,AUC,0.829545
+random,1,2,zone,lev_ge_medium,27,AUC,0.785714
+random,1,2,zone,lev_high,27,AUC,0.763636
+random,1,2,zone,level,27,Spearman rho,0.452477
+random,1,2,zone_infill,As,27,Spearman rho,0.564773
+random,1,2,zone_infill,Pb,27,Spearman rho,0.60189
+random,1,2,zone_infill,CN,27,Spearman rho,0.746273
+random,1,2,zone_infill,BaP,27,Spearman rho,0.176889
+random,1,2,zone_infill,TPH,27,Spearman rho,0.182387
+random,1,2,zone_infill,asb_detected,27,AUC,0.724432
+random,1,2,zone_infill,lev_ge_medium,27,AUC,0.832143
+random,1,2,zone_infill,lev_high,27,AUC,0.795455
+random,1,2,zone_infill,level,27,Spearman rho,0.522842
+random,1,2,voronoi_1nn,As,27,Spearman rho,0.221781
+random,1,2,voronoi_1nn,Pb,27,Spearman rho,0.21971
+random,1,2,voronoi_1nn,CN,27,Spearman rho,0.886023
+random,1,2,voronoi_1nn,BaP,27,Spearman rho,0.0962647
+random,1,2,voronoi_1nn,TPH,27,Spearman rho,0.187894
+random,1,2,voronoi_1nn,asb_detected,27,AUC,0.414773
+random,1,2,voronoi_1nn,lev_ge_medium,27,AUC,0.639286
+random,1,2,voronoi_1nn,lev_high,27,AUC,0.6
+random,1,2,voronoi_1nn,level,27,Spearman rho,0.308116
+random,1,2,rule_ca,As,27,Spearman rho,0.638571
+random,1,2,rule_ca,Pb,27,Spearman rho,0.523584
+random,1,2,rule_ca,CN,27,Spearman rho,0.685945
+random,1,2,rule_ca,BaP,27,Spearman rho,0.347747
+random,1,2,rule_ca,TPH,27,Spearman rho,0.304826
+random,1,2,rule_ca,asb_detected,27,AUC,0.789773
+random,1,2,rule_ca,lev_ge_medium,27,AUC,0.771429
+random,1,2,rule_ca,lev_high,27,AUC,0.772727
+random,1,2,rule_ca,level,27,Spearman rho,0.416528
+random,1,2,rf,As,27,Spearman rho,0.650481
+random,1,2,rf,Pb,27,Spearman rho,0.566936
+random,1,2,rf,CN,27,Spearman rho,0.631412
+random,1,2,rf,BaP,27,Spearman rho,-0.103591
+random,1,2,rf,TPH,27,Spearman rho,0.302993
+random,1,2,rf,asb_detected,27,AUC,0.653409
+random,1,2,rf,lev_ge_medium,27,AUC,0.807143
+random,1,2,rf,lev_high,27,AUC,0.727273
+random,1,2,rf,level,27,Spearman rho,0.434448
+random,1,2,nca,As,27,Spearman rho,0.74332
+random,1,2,nca,Pb,27,Spearman rho,0.720195
+random,1,2,nca,CN,27,Spearman rho,0.602946
+random,1,2,nca,BaP,27,Spearman rho,0.133232
+random,1,2,nca,TPH,27,Spearman rho,0.271228
+random,1,2,nca,asb_detected,27,AUC,0.715909
+random,1,2,nca,lev_ge_medium,27,AUC,0.778571
+random,1,2,nca,lev_high,27,AUC,0.781818
+random,1,2,nca,level,27,Spearman rho,0.440023
+random,1,2,nca_layers,As,27,Spearman rho,0.660254
+random,1,2,nca_layers,Pb,27,Spearman rho,0.624332
+random,1,2,nca_layers,CN,27,Spearman rho,0.481876
+random,1,2,nca_layers,BaP,27,Spearman rho,0.388999
+random,1,2,nca_layers,TPH,27,Spearman rho,0.350031
+random,1,2,nca_layers,asb_detected,27,AUC,0.75
+random,1,2,nca_layers,lev_ge_medium,27,AUC,0.742857
+random,1,2,nca_layers,lev_high,27,AUC,0.736364
+random,1,2,nca_layers,level,27,Spearman rho,0.373123
+random,1,2,nca_seeds,As,27,Spearman rho,0.252558
+random,1,2,nca_seeds,Pb,27,Spearman rho,0.340101
+random,1,2,nca_seeds,CN,27,Spearman rho,0.412253
+random,1,2,nca_seeds,BaP,27,Spearman rho,0.111841
+random,1,2,nca_seeds,TPH,27,Spearman rho,0.0763592
+random,1,2,nca_seeds,asb_detected,27,AUC,0.636364
+random,1,2,nca_seeds,lev_ge_medium,27,AUC,0.778571
+random,1,2,nca_seeds,lev_high,27,AUC,0.681818
+random,1,2,nca_seeds,level,27,Spearman rho,0.397016
+random,1,3,site,As,27,Spearman rho,
+random,1,3,site,Pb,27,Spearman rho,
+random,1,3,site,CN,27,Spearman rho,
+random,1,3,site,BaP,27,Spearman rho,
+random,1,3,site,TPH,27,Spearman rho,
+random,1,3,site,asb_detected,27,AUC,
+random,1,3,site,lev_ge_medium,27,AUC,
+random,1,3,site,lev_high,27,AUC,
+random,1,3,site,level,27,Spearman rho,
+random,1,3,zone,As,27,Spearman rho,0.255326
+random,1,3,zone,Pb,27,Spearman rho,0.257733
+random,1,3,zone,CN,27,Spearman rho,0.81583
+random,1,3,zone,BaP,27,Spearman rho,0.217653
+random,1,3,zone,TPH,27,Spearman rho,0.199328
+random,1,3,zone,asb_detected,27,AUC,0.541176
+random,1,3,zone,lev_ge_medium,27,AUC,0.785714
+random,1,3,zone,lev_high,27,AUC,0.868056
+random,1,3,zone,level,27,Spearman rho,0.477722
+random,1,3,zone_infill,As,27,Spearman rho,0.31368
+random,1,3,zone_infill,Pb,27,Spearman rho,0.212667
+random,1,3,zone_infill,CN,27,Spearman rho,0.761584
+random,1,3,zone_infill,BaP,27,Spearman rho,-0.00392786
+random,1,3,zone_infill,TPH,27,Spearman rho,0.221523
+random,1,3,zone_infill,asb_detected,27,AUC,0.564706
+random,1,3,zone_infill,lev_ge_medium,27,AUC,0.821429
+random,1,3,zone_infill,lev_high,27,AUC,0.895833
+random,1,3,zone_infill,level,27,Spearman rho,0.532266
+random,1,3,voronoi_1nn,As,27,Spearman rho,0.456548
+random,1,3,voronoi_1nn,Pb,27,Spearman rho,0.153587
+random,1,3,voronoi_1nn,CN,27,Spearman rho,0.907639
+random,1,3,voronoi_1nn,BaP,27,Spearman rho,-0.0778802
+random,1,3,voronoi_1nn,TPH,27,Spearman rho,-0.155328
+random,1,3,voronoi_1nn,asb_detected,27,AUC,0.455882
+random,1,3,voronoi_1nn,lev_ge_medium,27,AUC,0.853571
+random,1,3,voronoi_1nn,lev_high,27,AUC,0.625
+random,1,3,voronoi_1nn,level,27,Spearman rho,0.606229
+random,1,3,rule_ca,As,27,Spearman rho,0.262756
+random,1,3,rule_ca,Pb,27,Spearman rho,0.288244
+random,1,3,rule_ca,CN,27,Spearman rho,0.668063
+random,1,3,rule_ca,BaP,27,Spearman rho,0.376286
+random,1,3,rule_ca,TPH,27,Spearman rho,0.321063
+random,1,3,rule_ca,asb_detected,27,AUC,0.529412
+random,1,3,rule_ca,lev_ge_medium,27,AUC,0.807143
+random,1,3,rule_ca,lev_high,27,AUC,0.875
+random,1,3,rule_ca,level,27,Spearman rho,0.485333
+random,1,3,rf,As,27,Spearman rho,0.428048
+random,1,3,rf,Pb,27,Spearman rho,0.383817
+random,1,3,rf,CN,27,Spearman rho,0.707018
+random,1,3,rf,BaP,27,Spearman rho,0.381801
+random,1,3,rf,TPH,27,Spearman rho,0.313378
+random,1,3,rf,asb_detected,27,AUC,0.529412
+random,1,3,rf,lev_ge_medium,27,AUC,0.771429
+random,1,3,rf,lev_high,27,AUC,0.888889
+random,1,3,rf,level,27,Spearman rho,0.449957
+random,1,3,nca,As,27,Spearman rho,0.295753
+random,1,3,nca,Pb,27,Spearman rho,0.383817
+random,1,3,nca,CN,27,Spearman rho,0.714299
+random,1,3,nca,BaP,27,Spearman rho,0.180482
+random,1,3,nca,TPH,27,Spearman rho,0.249236
+random,1,3,nca,asb_detected,27,AUC,0.405882
+random,1,3,nca,lev_ge_medium,27,AUC,0.907143
+random,1,3,nca,lev_high,27,AUC,0.916667
+random,1,3,nca,level,27,Spearman rho,0.627237
+random,1,3,nca_layers,As,27,Spearman rho,0.354415
+random,1,3,nca_layers,Pb,27,Spearman rho,0.387176
+random,1,3,nca_layers,CN,27,Spearman rho,0.717212
+random,1,3,nca_layers,BaP,27,Spearman rho,0.171903
+random,1,3,nca_layers,TPH,27,Spearman rho,0.20953
+random,1,3,nca_layers,asb_detected,27,AUC,0.441176
+random,1,3,nca_layers,lev_ge_medium,27,AUC,0.885714
+random,1,3,nca_layers,lev_high,27,AUC,0.916667
+random,1,3,nca_layers,level,27,Spearman rho,0.579538
+random,1,3,nca_seeds,As,27,Spearman rho,0.5414
+random,1,3,nca_seeds,Pb,27,Spearman rho,0.379237
+random,1,3,nca_seeds,CN,27,Spearman rho,0.633112
+random,1,3,nca_seeds,BaP,27,Spearman rho,0.056688
+random,1,3,nca_seeds,TPH,27,Spearman rho,-0.06292
+random,1,3,nca_seeds,asb_detected,27,AUC,0.435294
+random,1,3,nca_seeds,lev_ge_medium,27,AUC,0.807143
+random,1,3,nca_seeds,lev_high,27,AUC,0.861111
+random,1,3,nca_seeds,level,27,Spearman rho,0.473011
+random,1,4,site,As,26,Spearman rho,
+random,1,4,site,Pb,26,Spearman rho,
+random,1,4,site,CN,26,Spearman rho,
+random,1,4,site,BaP,26,Spearman rho,
+random,1,4,site,TPH,26,Spearman rho,
+random,1,4,site,asb_detected,26,AUC,
+random,1,4,site,lev_ge_medium,26,AUC,
+random,1,4,site,lev_high,26,AUC,
+random,1,4,site,level,26,Spearman rho,
+random,1,4,zone,As,26,Spearman rho,0.54894
+random,1,4,zone,Pb,26,Spearman rho,0.486199
+random,1,4,zone,CN,26,Spearman rho,0.696792
+random,1,4,zone,BaP,26,Spearman rho,0.131113
+random,1,4,zone,TPH,26,Spearman rho,0.196056
+random,1,4,zone,asb_detected,26,AUC,0.509091
+random,1,4,zone,lev_ge_medium,26,AUC,0.791667
+random,1,4,zone,lev_high,26,AUC,0.895833
+random,1,4,zone,level,26,Spearman rho,0.467849
+random,1,4,zone_infill,As,26,Spearman rho,0.586907
+random,1,4,zone_infill,Pb,26,Spearman rho,0.617716
+random,1,4,zone_infill,CN,26,Spearman rho,0.779309
+random,1,4,zone_infill,BaP,26,Spearman rho,0.170501
+random,1,4,zone_infill,TPH,26,Spearman rho,0.339305
+random,1,4,zone_infill,asb_detected,26,AUC,0.530303
+random,1,4,zone_infill,lev_ge_medium,26,AUC,0.891667
+random,1,4,zone_infill,lev_high,26,AUC,0.958333
+random,1,4,zone_infill,level,26,Spearman rho,0.61303
+random,1,4,voronoi_1nn,As,26,Spearman rho,0.301234
+random,1,4,voronoi_1nn,Pb,26,Spearman rho,0.270908
+random,1,4,voronoi_1nn,CN,26,Spearman rho,0.603802
+random,1,4,voronoi_1nn,BaP,26,Spearman rho,0.185947
+random,1,4,voronoi_1nn,TPH,26,Spearman rho,-0.0479726
+random,1,4,voronoi_1nn,asb_detected,26,AUC,0.563636
+random,1,4,voronoi_1nn,lev_ge_medium,26,AUC,0.7
+random,1,4,voronoi_1nn,lev_high,26,AUC,0.6875
+random,1,4,voronoi_1nn,level,26,Spearman rho,0.453312
+random,1,4,rule_ca,As,26,Spearman rho,0.533722
+random,1,4,rule_ca,Pb,26,Spearman rho,0.48461
+random,1,4,rule_ca,CN,26,Spearman rho,0.678951
+random,1,4,rule_ca,BaP,26,Spearman rho,0.280324
+random,1,4,rule_ca,TPH,26,Spearman rho,0.255895
+random,1,4,rule_ca,asb_detected,26,AUC,0.545455
+random,1,4,rule_ca,lev_ge_medium,26,AUC,0.791667
+random,1,4,rule_ca,lev_high,26,AUC,0.9375
+random,1,4,rule_ca,level,26,Spearman rho,0.440421
+random,1,4,rf,As,26,Spearman rho,0.421774
+random,1,4,rf,Pb,26,Spearman rho,0.55907
+random,1,4,rf,CN,26,Spearman rho,0.704454
+random,1,4,rf,BaP,26,Spearman rho,0.306058
+random,1,4,rf,TPH,26,Spearman rho,0.255895
+random,1,4,rf,asb_detected,26,AUC,0.630303
+random,1,4,rf,lev_ge_medium,26,AUC,0.816667
+random,1,4,rf,lev_high,26,AUC,0.958333
+random,1,4,rf,level,26,Spearman rho,0.52962
+random,1,4,nca,As,26,Spearman rho,0.528244
+random,1,4,nca,Pb,26,Spearman rho,0.598393
+random,1,4,nca,CN,26,Spearman rho,0.657212
+random,1,4,nca,BaP,26,Spearman rho,0.37571
+random,1,4,nca,TPH,26,Spearman rho,0.370428
+random,1,4,nca,asb_detected,26,AUC,0.775758
+random,1,4,nca,lev_ge_medium,26,AUC,0.841667
+random,1,4,nca,lev_high,26,AUC,1
+random,1,4,nca,level,26,Spearman rho,0.535195
+random,1,4,nca_layers,As,26,Spearman rho,0.414927
+random,1,4,nca_layers,Pb,26,Spearman rho,0.577535
+random,1,4,nca_layers,CN,26,Spearman rho,0.702782
+random,1,4,nca_layers,BaP,26,Spearman rho,0.207241
+random,1,4,nca_layers,TPH,26,Spearman rho,0.364581
+random,1,4,nca_layers,asb_detected,26,AUC,0.727273
+random,1,4,nca_layers,lev_ge_medium,26,AUC,0.833333
+random,1,4,nca_layers,lev_high,26,AUC,0.979167
+random,1,4,nca_layers,level,26,Spearman rho,0.510108
+random,1,4,nca_seeds,As,26,Spearman rho,0.372133
+random,1,4,nca_seeds,Pb,26,Spearman rho,0.563515
+random,1,4,nca_seeds,CN,26,Spearman rho,0.56649
+random,1,4,nca_seeds,BaP,26,Spearman rho,0.138618
+random,1,4,nca_seeds,TPH,26,Spearman rho,0.222532
+random,1,4,nca_seeds,asb_detected,26,AUC,0.636364
+random,1,4,nca_seeds,lev_ge_medium,26,AUC,0.833333
+random,1,4,nca_seeds,lev_high,26,AUC,0.875
+random,1,4,nca_seeds,level,26,Spearman rho,0.48502
+random,1,5,site,As,26,Spearman rho,
+random,1,5,site,Pb,26,Spearman rho,
+random,1,5,site,CN,26,Spearman rho,
+random,1,5,site,BaP,26,Spearman rho,
+random,1,5,site,TPH,26,Spearman rho,
+random,1,5,site,asb_detected,26,AUC,
+random,1,5,site,lev_ge_medium,26,AUC,
+random,1,5,site,lev_high,26,AUC,
+random,1,5,site,level,26,Spearman rho,
+random,1,5,zone,As,26,Spearman rho,0.47094
+random,1,5,zone,Pb,26,Spearman rho,0.309714
+random,1,5,zone,CN,26,Spearman rho,0.649014
+random,1,5,zone,BaP,26,Spearman rho,0.0303561
+random,1,5,zone,TPH,26,Spearman rho,0.325707
+random,1,5,zone,asb_detected,26,AUC,0.690476
+random,1,5,zone,lev_ge_medium,26,AUC,0.926136
+random,1,5,zone,lev_high,26,AUC,0.9375
+random,1,5,zone,level,26,Spearman rho,0.564244
+random,1,5,zone_infill,As,26,Spearman rho,0.580727
+random,1,5,zone_infill,Pb,26,Spearman rho,0.326962
+random,1,5,zone_infill,CN,26,Spearman rho,0.649014
+random,1,5,zone_infill,BaP,26,Spearman rho,0.0303561
+random,1,5,zone_infill,TPH,26,Spearman rho,0.269441
+random,1,5,zone_infill,asb_detected,26,AUC,0.622024
+random,1,5,zone_infill,lev_ge_medium,26,AUC,0.926136
+random,1,5,zone_infill,lev_high,26,AUC,0.9375
+random,1,5,zone_infill,level,26,Spearman rho,0.562648
+random,1,5,voronoi_1nn,As,26,Spearman rho,0.192691
+random,1,5,voronoi_1nn,Pb,26,Spearman rho,0.626904
+random,1,5,voronoi_1nn,CN,26,Spearman rho,0.623116
+random,1,5,voronoi_1nn,BaP,26,Spearman rho,0.142687
+random,1,5,voronoi_1nn,TPH,26,Spearman rho,-0.0197935
+random,1,5,voronoi_1nn,asb_detected,26,AUC,0.684524
+random,1,5,voronoi_1nn,lev_ge_medium,26,AUC,0.613636
+random,1,5,voronoi_1nn,lev_high,26,AUC,0.666667
+random,1,5,voronoi_1nn,level,26,Spearman rho,0.226562
+random,1,5,rule_ca,As,26,Spearman rho,0.539172
+random,1,5,rule_ca,Pb,26,Spearman rho,0.439049
+random,1,5,rule_ca,CN,26,Spearman rho,0.562465
+random,1,5,rule_ca,BaP,26,Spearman rho,0.0763293
+random,1,5,rule_ca,TPH,26,Spearman rho,0.271274
+random,1,5,rule_ca,asb_detected,26,AUC,0.738095
+random,1,5,rule_ca,lev_ge_medium,26,AUC,0.965909
+random,1,5,rule_ca,lev_high,26,AUC,1
+random,1,5,rule_ca,level,26,Spearman rho,0.588348
+random,1,5,rf,As,26,Spearman rho,0.441936
+random,1,5,rf,Pb,26,Spearman rho,0.401436
+random,1,5,rf,CN,26,Spearman rho,0.66312
+random,1,5,rf,BaP,26,Spearman rho,0.141261
+random,1,5,rf,TPH,26,Spearman rho,0.367018
+random,1,5,rf,asb_detected,26,AUC,0.720238
+random,1,5,rf,lev_ge_medium,26,AUC,0.920455
+random,1,5,rf,lev_high,26,AUC,0.958333
+random,1,5,rf,level,26,Spearman rho,0.516439
+random,1,5,nca,As,26,Spearman rho,0.5791
+random,1,5,nca,Pb,26,Spearman rho,0.384681
+random,1,5,nca,CN,26,Spearman rho,0.604337
+random,1,5,nca,BaP,26,Spearman rho,0.180289
+random,1,5,nca,TPH,26,Spearman rho,0.398932
+random,1,5,nca,asb_detected,26,AUC,0.702381
+random,1,5,nca,lev_ge_medium,26,AUC,0.943182
+random,1,5,nca,lev_high,26,AUC,0.979167
+random,1,5,nca,level,26,Spearman rho,0.544767
+random,1,5,nca_layers,As,26,Spearman rho,0.592441
+random,1,5,nca_layers,Pb,26,Spearman rho,0.394939
+random,1,5,nca_layers,CN,26,Spearman rho,0.593064
+random,1,5,nca_layers,BaP,26,Spearman rho,0.150586
+random,1,5,nca_layers,TPH,26,Spearman rho,0.275784
+random,1,5,nca_layers,asb_detected,26,AUC,0.767857
+random,1,5,nca_layers,lev_ge_medium,26,AUC,0.954545
+random,1,5,nca_layers,lev_high,26,AUC,1
+random,1,5,nca_layers,level,26,Spearman rho,0.575274
+random,1,5,nca_seeds,As,26,Spearman rho,0.472379
+random,1,5,nca_seeds,Pb,26,Spearman rho,0.497863
+random,1,5,nca_seeds,CN,26,Spearman rho,0.454562
+random,1,5,nca_seeds,BaP,26,Spearman rho,-0.515654
+random,1,5,nca_seeds,TPH,26,Spearman rho,-0.446457
+random,1,5,nca_seeds,asb_detected,26,AUC,0.440476
+random,1,5,nca_seeds,lev_ge_medium,26,AUC,0.795455
+random,1,5,nca_seeds,lev_high,26,AUC,0.666667
+random,1,5,nca_seeds,level,26,Spearman rho,0.361725
+random,2,1,site,As,27,Spearman rho,
+random,2,1,site,Pb,27,Spearman rho,
+random,2,1,site,CN,27,Spearman rho,
+random,2,1,site,BaP,27,Spearman rho,
+random,2,1,site,TPH,27,Spearman rho,
+random,2,1,site,asb_detected,27,AUC,
+random,2,1,site,lev_ge_medium,27,AUC,
+random,2,1,site,lev_high,27,AUC,
+random,2,1,site,level,27,Spearman rho,
+random,2,1,zone,As,27,Spearman rho,0.346154
+random,2,1,zone,Pb,27,Spearman rho,0.691292
+random,2,1,zone,CN,27,Spearman rho,0.678454
+random,2,1,zone,BaP,27,Spearman rho,0.304704
+random,2,1,zone,TPH,27,Spearman rho,0.357956
+random,2,1,zone,asb_detected,27,AUC,0.633333
+random,2,1,zone,lev_ge_medium,27,AUC,0.880952
+random,2,1,zone,lev_high,27,AUC,0.868056
+random,2,1,zone,level,27,Spearman rho,0.578115
+random,2,1,zone_infill,As,27,Spearman rho,0.346154
+random,2,1,zone_infill,Pb,27,Spearman rho,0.433359
+random,2,1,zone_infill,CN,27,Spearman rho,0.678454
+random,2,1,zone_infill,BaP,27,Spearman rho,0.110991
+random,2,1,zone_infill,TPH,27,Spearman rho,0.357956
+random,2,1,zone_infill,asb_detected,27,AUC,0.633333
+random,2,1,zone_infill,lev_ge_medium,27,AUC,0.880952
+random,2,1,zone_infill,lev_high,27,AUC,0.868056
+random,2,1,zone_infill,level,27,Spearman rho,0.578115
+random,2,1,voronoi_1nn,As,27,Spearman rho,0.339808
+random,2,1,voronoi_1nn,Pb,27,Spearman rho,0.281064
+random,2,1,voronoi_1nn,CN,27,Spearman rho,0.858976
+random,2,1,voronoi_1nn,BaP,27,Spearman rho,0.0519811
+random,2,1,voronoi_1nn,TPH,27,Spearman rho,0.0185833
+random,2,1,voronoi_1nn,asb_detected,27,AUC,0.675
+random,2,1,voronoi_1nn,lev_ge_medium,27,AUC,0.678571
+random,2,1,voronoi_1nn,lev_high,27,AUC,0.645833
+random,2,1,voronoi_1nn,level,27,Spearman rho,0.335361
+random,2,1,rule_ca,As,27,Spearman rho,0.470229
+random,2,1,rule_ca,Pb,27,Spearman rho,0.728966
+random,2,1,rule_ca,CN,27,Spearman rho,0.788308
+random,2,1,rule_ca,BaP,27,Spearman rho,0.300369
+random,2,1,rule_ca,TPH,27,Spearman rho,0.399511
+random,2,1,rule_ca,asb_detected,27,AUC,0.716667
+random,2,1,rule_ca,lev_ge_medium,27,AUC,0.880952
+random,2,1,rule_ca,lev_high,27,AUC,0.902778
+random,2,1,rule_ca,level,27,Spearman rho,0.557314
+random,2,1,rf,As,27,Spearman rho,0.338626
+random,2,1,rf,Pb,27,Spearman rho,0.399756
+random,2,1,rf,CN,27,Spearman rho,0.649155
+random,2,1,rf,BaP,27,Spearman rho,0.248011
+random,2,1,rf,TPH,27,Spearman rho,0.260232
+random,2,1,rf,asb_detected,27,AUC,0.644444
+random,2,1,rf,lev_ge_medium,27,AUC,0.809524
+random,2,1,rf,lev_high,27,AUC,0.763889
+random,2,1,rf,level,27,Spearman rho,0.403485
+random,2,1,nca,As,27,Spearman rho,0.450382
+random,2,1,nca,Pb,27,Spearman rho,0.590625
+random,2,1,nca,CN,27,Spearman rho,0.750083
+random,2,1,nca,BaP,27,Spearman rho,0.323027
+random,2,1,nca,TPH,27,Spearman rho,0.315211
+random,2,1,nca,asb_detected,27,AUC,0.688889
+random,2,1,nca,lev_ge_medium,27,AUC,0.880952
+random,2,1,nca,lev_high,27,AUC,0.888889
+random,2,1,nca,level,27,Spearman rho,0.549748
+random,2,1,nca_layers,As,27,Spearman rho,0.451908
+random,2,1,nca_layers,Pb,27,Spearman rho,0.648038
+random,2,1,nca_layers,CN,27,Spearman rho,0.70314
+random,2,1,nca_layers,BaP,27,Spearman rho,0.308942
+random,2,1,nca_layers,TPH,27,Spearman rho,0.324374
+random,2,1,nca_layers,asb_detected,27,AUC,0.711111
+random,2,1,nca_layers,lev_ge_medium,27,AUC,0.880952
+random,2,1,nca_layers,lev_high,27,AUC,0.861111
+random,2,1,nca_layers,level,27,Spearman rho,0.549748
+random,2,1,nca_seeds,As,27,Spearman rho,0.416794
+random,2,1,nca_seeds,Pb,27,Spearman rho,0.344175
+random,2,1,nca_seeds,CN,27,Spearman rho,0.62736
+random,2,1,nca_seeds,BaP,27,Spearman rho,0.0817518
+random,2,1,nca_seeds,TPH,27,Spearman rho,0.0934637
+random,2,1,nca_seeds,asb_detected,27,AUC,0.455556
+random,2,1,nca_seeds,lev_ge_medium,27,AUC,0.698413
+random,2,1,nca_seeds,lev_high,27,AUC,0.666667
+random,2,1,nca_seeds,level,27,Spearman rho,0.292527
+random,2,2,site,As,27,Spearman rho,
+random,2,2,site,Pb,27,Spearman rho,
+random,2,2,site,CN,27,Spearman rho,
+random,2,2,site,BaP,27,Spearman rho,
+random,2,2,site,TPH,27,Spearman rho,
+random,2,2,site,asb_detected,27,AUC,
+random,2,2,site,lev_ge_medium,27,AUC,
+random,2,2,site,lev_high,27,AUC,
+random,2,2,site,level,27,Spearman rho,
+random,2,2,zone,As,27,Spearman rho,0.446015
+random,2,2,zone,Pb,27,Spearman rho,0.350158
+random,2,2,zone,CN,27,Spearman rho,0.81366
+random,2,2,zone,BaP,27,Spearman rho,0.373488
+random,2,2,zone,TPH,27,Spearman rho,0.561147
+random,2,2,zone,asb_detected,27,AUC,0.607955
+random,2,2,zone,lev_ge_medium,27,AUC,0.785714
+random,2,2,zone,lev_high,27,AUC,0.645833
+random,2,2,zone,level,27,Spearman rho,0.463125
+random,2,2,zone_infill,As,27,Spearman rho,0.446015
+random,2,2,zone_infill,Pb,27,Spearman rho,0.350158
+random,2,2,zone_infill,CN,27,Spearman rho,0.81366
+random,2,2,zone_infill,BaP,27,Spearman rho,0.373488
+random,2,2,zone_infill,TPH,27,Spearman rho,0.561147
+random,2,2,zone_infill,asb_detected,27,AUC,0.607955
+random,2,2,zone_infill,lev_ge_medium,27,AUC,0.785714
+random,2,2,zone_infill,lev_high,27,AUC,0.645833
+random,2,2,zone_infill,level,27,Spearman rho,0.463125
+random,2,2,voronoi_1nn,As,27,Spearman rho,0.157847
+random,2,2,voronoi_1nn,Pb,27,Spearman rho,0.366636
+random,2,2,voronoi_1nn,CN,27,Spearman rho,0.809065
+random,2,2,voronoi_1nn,BaP,27,Spearman rho,0.448809
+random,2,2,voronoi_1nn,TPH,27,Spearman rho,0.0328826
+random,2,2,voronoi_1nn,asb_detected,27,AUC,0.676136
+random,2,2,voronoi_1nn,lev_ge_medium,27,AUC,0.542857
+random,2,2,voronoi_1nn,lev_high,27,AUC,0.645833
+random,2,2,voronoi_1nn,level,27,Spearman rho,0.16488
+random,2,2,rule_ca,As,27,Spearman rho,0.354558
+random,2,2,rule_ca,Pb,27,Spearman rho,0.425867
+random,2,2,rule_ca,CN,27,Spearman rho,0.742453
+random,2,2,rule_ca,BaP,27,Spearman rho,0.405294
+random,2,2,rule_ca,TPH,27,Spearman rho,0.512635
+random,2,2,rule_ca,asb_detected,27,AUC,0.664773
+random,2,2,rule_ca,lev_ge_medium,27,AUC,0.757143
+random,2,2,rule_ca,lev_high,27,AUC,0.680556
+random,2,2,rule_ca,level,27,Spearman rho,0.400668
+random,2,2,rf,As,27,Spearman rho,0.338372
+random,2,2,rf,Pb,27,Spearman rho,0.493435
+random,2,2,rf,CN,27,Spearman rho,0.700869
+random,2,2,rf,BaP,27,Spearman rho,0.528511
+random,2,2,rf,TPH,27,Spearman rho,0.496098
+random,2,2,rf,asb_detected,27,AUC,0.630682
+random,2,2,rf,lev_ge_medium,27,AUC,0.778571
+random,2,2,rf,lev_high,27,AUC,0.694444
+random,2,2,rf,level,27,Spearman rho,0.394706
+random,2,2,nca,As,27,Spearman rho,0.422965
+random,2,2,nca,Pb,27,Spearman rho,0.486412
+random,2,2,nca,CN,27,Spearman rho,0.663066
+random,2,2,nca,BaP,27,Spearman rho,0.362583
+random,2,2,nca,TPH,27,Spearman rho,0.40086
+random,2,2,nca,asb_detected,27,AUC,0.636364
+random,2,2,nca,lev_ge_medium,27,AUC,0.742857
+random,2,2,nca,lev_high,27,AUC,0.597222
+random,2,2,nca,level,27,Spearman rho,0.324748
+random,2,2,nca_layers,As,27,Spearman rho,0.374103
+random,2,2,nca_layers,Pb,27,Spearman rho,0.386565
+random,2,2,nca_layers,CN,27,Spearman rho,0.731112
+random,2,2,nca_layers,BaP,27,Spearman rho,0.335543
+random,2,2,nca_layers,TPH,27,Spearman rho,0.318789
+random,2,2,nca_layers,asb_detected,27,AUC,0.704545
+random,2,2,nca_layers,lev_ge_medium,27,AUC,0.714286
+random,2,2,nca_layers,lev_high,27,AUC,0.611111
+random,2,2,nca_layers,level,27,Spearman rho,0.311233
+random,2,2,nca_seeds,As,27,Spearman rho,0.287983
+random,2,2,nca_seeds,Pb,27,Spearman rho,0.300199
+random,2,2,nca_seeds,CN,27,Spearman rho,0.616947
+random,2,2,nca_seeds,BaP,27,Spearman rho,0.364734
+random,2,2,nca_seeds,TPH,27,Spearman rho,0.211301
+random,2,2,nca_seeds,asb_detected,27,AUC,0.636364
+random,2,2,nca_seeds,lev_ge_medium,27,AUC,0.435714
+random,2,2,nca_seeds,lev_high,27,AUC,0.444444
+random,2,2,nca_seeds,level,27,Spearman rho,-0.0500835
+random,2,3,site,As,27,Spearman rho,
+random,2,3,site,Pb,27,Spearman rho,
+random,2,3,site,CN,27,Spearman rho,
+random,2,3,site,BaP,27,Spearman rho,
+random,2,3,site,TPH,27,Spearman rho,
+random,2,3,site,asb_detected,27,AUC,
+random,2,3,site,lev_ge_medium,27,AUC,
+random,2,3,site,lev_high,27,AUC,
+random,2,3,site,level,27,Spearman rho,
+random,2,3,zone,As,27,Spearman rho,0.525638
+random,2,3,zone,Pb,27,Spearman rho,0.581799
+random,2,3,zone,CN,27,Spearman rho,0.537576
+random,2,3,zone,BaP,27,Spearman rho,0.240283
+random,2,3,zone,TPH,27,Spearman rho,0.225394
+random,2,3,zone,asb_detected,27,AUC,0.761765
+random,2,3,zone,lev_ge_medium,27,AUC,0.785714
+random,2,3,zone,lev_high,27,AUC,0.55
+random,2,3,zone,level,27,Spearman rho,0.425111
+random,2,3,zone_infill,As,27,Spearman rho,0.58874
+random,2,3,zone_infill,Pb,27,Spearman rho,0.251411
+random,2,3,zone_infill,CN,27,Spearman rho,0.57913
+random,2,3,zone_infill,BaP,27,Spearman rho,0.0200871
+random,2,3,zone_infill,TPH,27,Spearman rho,0.217441
+random,2,3,zone_infill,asb_detected,27,AUC,0.667647
+random,2,3,zone_infill,lev_ge_medium,27,AUC,0.821429
+random,2,3,zone_infill,lev_high,27,AUC,0.57
+random,2,3,zone_infill,level,27,Spearman rho,0.480514
+random,2,3,voronoi_1nn,As,27,Spearman rho,0.291507
+random,2,3,voronoi_1nn,Pb,27,Spearman rho,0.580745
+random,2,3,voronoi_1nn,CN,27,Spearman rho,0.599077
+random,2,3,voronoi_1nn,BaP,27,Spearman rho,0.131531
+random,2,3,voronoi_1nn,TPH,27,Spearman rho,-0.253805
+random,2,3,voronoi_1nn,asb_detected,27,AUC,0.405882
+random,2,3,voronoi_1nn,lev_ge_medium,27,AUC,0.614286
+random,2,3,voronoi_1nn,lev_high,27,AUC,0.42
+random,2,3,voronoi_1nn,level,27,Spearman rho,0.194971
+random,2,3,rule_ca,As,27,Spearman rho,0.559035
+random,2,3,rule_ca,Pb,27,Spearman rho,0.5
+random,2,3,rule_ca,CN,27,Spearman rho,0.513872
+random,2,3,rule_ca,BaP,27,Spearman rho,0.371198
+random,2,3,rule_ca,TPH,27,Spearman rho,0.289094
+random,2,3,rule_ca,asb_detected,27,AUC,0.776471
+random,2,3,rule_ca,lev_ge_medium,27,AUC,0.778571
+random,2,3,rule_ca,lev_high,27,AUC,0.48
+random,2,3,rule_ca,level,27,Spearman rho,0.377105
+random,2,3,rf,As,27,Spearman rho,0.605468
+random,2,3,rf,Pb,27,Spearman rho,0.461515
+random,2,3,rf,CN,27,Spearman rho,0.68642
+random,2,3,rf,BaP,27,Spearman rho,0.292922
+random,2,3,rf,TPH,27,Spearman rho,0.449907
+random,2,3,rf,asb_detected,27,AUC,0.647059
+random,2,3,rf,lev_ge_medium,27,AUC,0.714286
+random,2,3,rf,lev_high,27,AUC,0.36
+random,2,3,rf,level,27,Spearman rho,0.259235
+random,2,3,nca,As,27,Spearman rho,0.501604
+random,2,3,nca,Pb,27,Spearman rho,0.469456
+random,2,3,nca,CN,27,Spearman rho,0.464817
+random,2,3,nca,BaP,27,Spearman rho,0.0914235
+random,2,3,nca,TPH,27,Spearman rho,0.281422
+random,2,3,nca,asb_detected,27,AUC,0.517647
+random,2,3,nca,lev_ge_medium,27,AUC,0.757143
+random,2,3,nca,lev_high,27,AUC,0.42
+random,2,3,nca,level,27,Spearman rho,0.34724
+random,2,3,nca_layers,As,27,Spearman rho,0.496716
+random,2,3,nca_layers,Pb,27,Spearman rho,0.567502
+random,2,3,nca_layers,CN,27,Spearman rho,0.409245
+random,2,3,nca_layers,BaP,27,Spearman rho,0.0831678
+random,2,3,nca_layers,TPH,27,Spearman rho,0.0972854
+random,2,3,nca_layers,asb_detected,27,AUC,0.688235
+random,2,3,nca_layers,lev_ge_medium,27,AUC,0.735714
+random,2,3,nca_layers,lev_high,27,AUC,0.36
+random,2,3,nca_layers,level,27,Spearman rho,0.318967
+random,2,3,nca_seeds,As,27,Spearman rho,0.528792
+random,2,3,nca_seeds,Pb,27,Spearman rho,0.372327
+random,2,3,nca_seeds,CN,27,Spearman rho,0.582137
+random,2,3,nca_seeds,BaP,27,Spearman rho,0.287112
+random,2,3,nca_seeds,TPH,27,Spearman rho,0.295846
+random,2,3,nca_seeds,asb_detected,27,AUC,0.494118
+random,2,3,nca_seeds,lev_ge_medium,27,AUC,0.75
+random,2,3,nca_seeds,lev_high,27,AUC,0.46
+random,2,3,nca_seeds,level,27,Spearman rho,0.375512
+random,2,4,site,As,26,Spearman rho,
+random,2,4,site,Pb,26,Spearman rho,
+random,2,4,site,CN,26,Spearman rho,
+random,2,4,site,BaP,26,Spearman rho,
+random,2,4,site,TPH,26,Spearman rho,
+random,2,4,site,asb_detected,26,AUC,
+random,2,4,site,lev_ge_medium,26,AUC,
+random,2,4,site,lev_high,26,AUC,
+random,2,4,site,level,26,Spearman rho,
+random,2,4,zone,As,26,Spearman rho,0.310523
+random,2,4,zone,Pb,26,Spearman rho,0.365358
+random,2,4,zone,CN,26,Spearman rho,0.693232
+random,2,4,zone,BaP,26,Spearman rho,0.00871662
+random,2,4,zone,TPH,26,Spearman rho,0.261139
+random,2,4,zone,asb_detected,26,AUC,0.556213
+random,2,4,zone,lev_ge_medium,26,AUC,0.791667
+random,2,4,zone,lev_high,26,AUC,0.904762
+random,2,4,zone,level,26,Spearman rho,0.486889
+random,2,4,zone_infill,As,26,Spearman rho,0.388309
+random,2,4,zone_infill,Pb,26,Spearman rho,0.427363
+random,2,4,zone_infill,CN,26,Spearman rho,0.623435
+random,2,4,zone_infill,BaP,26,Spearman rho,0.0401758
+random,2,4,zone_infill,TPH,26,Spearman rho,0.29393
+random,2,4,zone_infill,asb_detected,26,AUC,0.585799
+random,2,4,zone_infill,lev_ge_medium,26,AUC,0.891667
+random,2,4,zone_infill,lev_high,26,AUC,0.990476
+random,2,4,zone_infill,level,26,Spearman rho,0.632344
+random,2,4,voronoi_1nn,As,26,Spearman rho,0.327917
+random,2,4,voronoi_1nn,Pb,26,Spearman rho,0.300925
+random,2,4,voronoi_1nn,CN,26,Spearman rho,0.793166
+random,2,4,voronoi_1nn,BaP,26,Spearman rho,0.18901
+random,2,4,voronoi_1nn,TPH,26,Spearman rho,0.244121
+random,2,4,voronoi_1nn,asb_detected,26,AUC,0.346154
+random,2,4,voronoi_1nn,lev_ge_medium,26,AUC,0.733333
+random,2,4,voronoi_1nn,lev_high,26,AUC,0.628571
+random,2,4,voronoi_1nn,level,26,Spearman rho,0.416191
+random,2,4,rule_ca,As,26,Spearman rho,0.485719
+random,2,4,rule_ca,Pb,26,Spearman rho,0.346115
+random,2,4,rule_ca,CN,26,Spearman rho,0.619469
+random,2,4,rule_ca,BaP,26,Spearman rho,0.122143
+random,2,4,rule_ca,TPH,26,Spearman rho,0.278952
+random,2,4,rule_ca,asb_detected,26,AUC,0.544379
+random,2,4,rule_ca,lev_ge_medium,26,AUC,0.85
+random,2,4,rule_ca,lev_high,26,AUC,0.942857
+random,2,4,rule_ca,level,26,Spearman rho,0.531131
+random,2,4,rf,As,26,Spearman rho,0.709082
+random,2,4,rf,Pb,26,Spearman rho,0.573434
+random,2,4,rf,CN,26,Spearman rho,0.686649
+random,2,4,rf,BaP,26,Spearman rho,0.448659
+random,2,4,rf,TPH,26,Spearman rho,0.197291
+random,2,4,rf,asb_detected,26,AUC,0.550296
+random,2,4,rf,lev_ge_medium,26,AUC,0.833333
+random,2,4,rf,lev_high,26,AUC,0.990476
+random,2,4,rf,level,26,Spearman rho,0.594028
+random,2,4,nca,As,26,Spearman rho,0.357448
+random,2,4,nca,Pb,26,Spearman rho,0.387197
+random,2,4,nca,CN,26,Spearman rho,0.604626
+random,2,4,nca,BaP,26,Spearman rho,0.162054
+random,2,4,nca,TPH,26,Spearman rho,0.133128
+random,2,4,nca,asb_detected,26,AUC,0.47929
+random,2,4,nca,lev_ge_medium,26,AUC,0.883333
+random,2,4,nca,lev_high,26,AUC,0.904762
+random,2,4,nca,level,26,Spearman rho,0.571665
+random,2,4,nca_layers,As,26,Spearman rho,0.460065
+random,2,4,nca_layers,Pb,26,Spearman rho,0.446081
+random,2,4,nca_layers,CN,26,Spearman rho,0.639779
+random,2,4,nca_layers,BaP,26,Spearman rho,0.403586
+random,2,4,nca_layers,TPH,26,Spearman rho,0.265227
+random,2,4,nca_layers,asb_detected,26,AUC,0.56213
+random,2,4,nca_layers,lev_ge_medium,26,AUC,0.883333
+random,2,4,nca_layers,lev_high,26,AUC,0.914286
+random,2,4,nca_layers,level,26,Spearman rho,0.577256
+random,2,4,nca_seeds,As,26,Spearman rho,0.204549
+random,2,4,nca_seeds,Pb,26,Spearman rho,0.272852
+random,2,4,nca_seeds,CN,26,Spearman rho,0.596034
+random,2,4,nca_seeds,BaP,26,Spearman rho,0.107692
+random,2,4,nca_seeds,TPH,26,Spearman rho,0.0192144
+random,2,4,nca_seeds,asb_detected,26,AUC,0.43787
+random,2,4,nca_seeds,lev_ge_medium,26,AUC,0.7
+random,2,4,nca_seeds,lev_high,26,AUC,0.809524
+random,2,4,nca_seeds,level,26,Spearman rho,0.328463
+random,2,5,site,As,26,Spearman rho,
+random,2,5,site,Pb,26,Spearman rho,
+random,2,5,site,CN,26,Spearman rho,
+random,2,5,site,BaP,26,Spearman rho,
+random,2,5,site,TPH,26,Spearman rho,
+random,2,5,site,asb_detected,26,AUC,
+random,2,5,site,lev_ge_medium,26,AUC,
+random,2,5,site,lev_high,26,AUC,
+random,2,5,site,level,26,Spearman rho,
+random,2,5,zone,As,26,Spearman rho,0.578054
+random,2,5,zone,Pb,26,Spearman rho,0.413153
+random,2,5,zone,CN,26,Spearman rho,0.800681
+random,2,5,zone,BaP,26,Spearman rho,-0.0318095
+random,2,5,zone,TPH,26,Spearman rho,0.317275
+random,2,5,zone,asb_detected,26,AUC,0.529586
+random,2,5,zone,lev_ge_medium,26,AUC,0.926136
+random,2,5,zone,lev_high,26,AUC,0.891304
+random,2,5,zone,level,26,Spearman rho,0.556986
+random,2,5,zone_infill,As,26,Spearman rho,0.509761
+random,2,5,zone_infill,Pb,26,Spearman rho,0.475262
+random,2,5,zone_infill,CN,26,Spearman rho,0.867139
+random,2,5,zone_infill,BaP,26,Spearman rho,-0.1463
+random,2,5,zone_infill,TPH,26,Spearman rho,0.201881
+random,2,5,zone_infill,asb_detected,26,AUC,0.553254
+random,2,5,zone_infill,lev_ge_medium,26,AUC,0.954545
+random,2,5,zone_infill,lev_high,26,AUC,0.92029
+random,2,5,zone_infill,level,26,Spearman rho,0.593455
+random,2,5,voronoi_1nn,As,26,Spearman rho,0.521696
+random,2,5,voronoi_1nn,Pb,26,Spearman rho,0.263366
+random,2,5,voronoi_1nn,CN,26,Spearman rho,0.721094
+random,2,5,voronoi_1nn,BaP,26,Spearman rho,0.497422
+random,2,5,voronoi_1nn,TPH,26,Spearman rho,0.11094
+random,2,5,voronoi_1nn,asb_detected,26,AUC,0.346154
+random,2,5,voronoi_1nn,lev_ge_medium,26,AUC,0.761364
+random,2,5,voronoi_1nn,lev_high,26,AUC,0.601449
+random,2,5,voronoi_1nn,level,26,Spearman rho,0.361233
+random,2,5,rule_ca,As,26,Spearman rho,0.609885
+random,2,5,rule_ca,Pb,26,Spearman rho,0.436367
+random,2,5,rule_ca,CN,26,Spearman rho,0.688164
+random,2,5,rule_ca,BaP,26,Spearman rho,0.019231
+random,2,5,rule_ca,TPH,26,Spearman rho,0.334019
+random,2,5,rule_ca,asb_detected,26,AUC,0.52071
+random,2,5,rule_ca,lev_ge_medium,26,AUC,0.954545
+random,2,5,rule_ca,lev_high,26,AUC,0.913043
+random,2,5,rule_ca,level,26,Spearman rho,0.549057
+random,2,5,rf,As,26,Spearman rho,0.64717
+random,2,5,rf,Pb,26,Spearman rho,0.585942
+random,2,5,rf,CN,26,Spearman rho,0.731503
+random,2,5,rf,BaP,26,Spearman rho,0.107487
+random,2,5,rf,TPH,26,Spearman rho,0.204487
+random,2,5,rf,asb_detected,26,AUC,0.60355
+random,2,5,rf,lev_ge_medium,26,AUC,0.965909
+random,2,5,rf,lev_high,26,AUC,0.942029
+random,2,5,rf,level,26,Spearman rho,0.580681
+random,2,5,nca,As,26,Spearman rho,0.582863
+random,2,5,nca,Pb,26,Spearman rho,0.397811
+random,2,5,nca,CN,26,Spearman rho,0.694293
+random,2,5,nca,BaP,26,Spearman rho,0.194713
+random,2,5,nca,TPH,26,Spearman rho,0.209283
+random,2,5,nca,asb_detected,26,AUC,0.591716
+random,2,5,nca,lev_ge_medium,26,AUC,0.943182
+random,2,5,nca,lev_high,26,AUC,0.942029
+random,2,5,nca,level,26,Spearman rho,0.551238
+random,2,5,nca_layers,As,26,Spearman rho,0.587652
+random,2,5,nca_layers,Pb,26,Spearman rho,0.534291
+random,2,5,nca_layers,CN,26,Spearman rho,0.713992
+random,2,5,nca_layers,BaP,26,Spearman rho,0.197461
+random,2,5,nca_layers,TPH,26,Spearman rho,0.143861
+random,2,5,nca_layers,asb_detected,26,AUC,0.56213
+random,2,5,nca_layers,lev_ge_medium,26,AUC,0.988636
+random,2,5,nca_layers,lev_high,26,AUC,0.971014
+random,2,5,nca_layers,level,26,Spearman rho,0.610124
+random,2,5,nca_seeds,As,26,Spearman rho,0.445015
+random,2,5,nca_seeds,Pb,26,Spearman rho,0.275013
+random,2,5,nca_seeds,CN,26,Spearman rho,0.505617
+random,2,5,nca_seeds,BaP,26,Spearman rho,0.179947
+random,2,5,nca_seeds,TPH,26,Spearman rho,0.0297997
+random,2,5,nca_seeds,asb_detected,26,AUC,0.556213
+random,2,5,nca_seeds,lev_ge_medium,26,AUC,0.954545
+random,2,5,nca_seeds,lev_high,26,AUC,0.884058
+random,2,5,nca_seeds,level,26,Spearman rho,0.523976
+random,3,1,site,As,27,Spearman rho,
+random,3,1,site,Pb,27,Spearman rho,
+random,3,1,site,CN,27,Spearman rho,
+random,3,1,site,BaP,27,Spearman rho,
+random,3,1,site,TPH,27,Spearman rho,
+random,3,1,site,asb_detected,27,AUC,
+random,3,1,site,lev_ge_medium,27,AUC,
+random,3,1,site,lev_high,27,AUC,
+random,3,1,site,level,27,Spearman rho,
+random,3,1,zone,As,27,Spearman rho,0.240778
+random,3,1,zone,Pb,27,Spearman rho,0.266945
+random,3,1,zone,CN,27,Spearman rho,0.757466
+random,3,1,zone,BaP,27,Spearman rho,0.207522
+random,3,1,zone,TPH,27,Spearman rho,0.228083
+random,3,1,zone,asb_detected,27,AUC,0.681818
+random,3,1,zone,lev_ge_medium,27,AUC,0.880952
+random,3,1,zone,lev_high,27,AUC,0.793651
+random,3,1,zone,level,27,Spearman rho,0.444014
+random,3,1,zone_infill,As,27,Spearman rho,0.338803
+random,3,1,zone_infill,Pb,27,Spearman rho,0.336094
+random,3,1,zone_infill,CN,27,Spearman rho,0.630527
+random,3,1,zone_infill,BaP,27,Spearman rho,0.175559
+random,3,1,zone_infill,TPH,27,Spearman rho,0.18232
+random,3,1,zone_infill,asb_detected,27,AUC,0.704545
+random,3,1,zone_infill,lev_ge_medium,27,AUC,0.944444
+random,3,1,zone_infill,lev_high,27,AUC,0.849206
+random,3,1,zone_infill,level,27,Spearman rho,0.537853
+random,3,1,voronoi_1nn,As,27,Spearman rho,-0.0249617
+random,3,1,voronoi_1nn,Pb,27,Spearman rho,0.268684
+random,3,1,voronoi_1nn,CN,27,Spearman rho,0.415008
+random,3,1,voronoi_1nn,BaP,27,Spearman rho,0.156727
+random,3,1,voronoi_1nn,TPH,27,Spearman rho,0.12679
+random,3,1,voronoi_1nn,asb_detected,27,AUC,0.630682
+random,3,1,voronoi_1nn,lev_ge_medium,27,AUC,0.678571
+random,3,1,voronoi_1nn,lev_high,27,AUC,0.559524
+random,3,1,voronoi_1nn,level,27,Spearman rho,0.35465
+random,3,1,rule_ca,As,27,Spearman rho,0.34408
+random,3,1,rule_ca,Pb,27,Spearman rho,0.350336
+random,3,1,rule_ca,CN,27,Spearman rho,0.681259
+random,3,1,rule_ca,BaP,27,Spearman rho,0.303753
+random,3,1,rule_ca,TPH,27,Spearman rho,0.349563
+random,3,1,rule_ca,asb_detected,27,AUC,0.681818
+random,3,1,rule_ca,lev_ge_medium,27,AUC,0.904762
+random,3,1,rule_ca,lev_high,27,AUC,0.81746
+random,3,1,rule_ca,level,27,Spearman rho,0.571886
+random,3,1,rf,As,27,Spearman rho,0.293354
+random,3,1,rf,Pb,27,Spearman rho,0.418754
+random,3,1,rf,CN,27,Spearman rho,0.691001
+random,3,1,rf,BaP,27,Spearman rho,0.146502
+random,3,1,rf,TPH,27,Spearman rho,0.263727
+random,3,1,rf,asb_detected,27,AUC,0.647727
+random,3,1,rf,lev_ge_medium,27,AUC,0.833333
+random,3,1,rf,lev_high,27,AUC,0.785714
+random,3,1,rf,level,27,Spearman rho,0.468947
+random,3,1,nca,As,27,Spearman rho,0.453476
+random,3,1,nca,Pb,27,Spearman rho,0.46182
+random,3,1,nca,CN,27,Spearman rho,0.729969
+random,3,1,nca,BaP,27,Spearman rho,0.164929
+random,3,1,nca,TPH,27,Spearman rho,0.375687
+random,3,1,nca,asb_detected,27,AUC,0.602273
+random,3,1,nca,lev_ge_medium,27,AUC,0.809524
+random,3,1,nca,lev_high,27,AUC,0.825397
+random,3,1,nca,level,27,Spearman rho,0.457509
+random,3,1,nca_layers,As,27,Spearman rho,0.28052
+random,3,1,nca_layers,Pb,27,Spearman rho,0.3427
+random,3,1,nca_layers,CN,27,Spearman rho,0.660768
+random,3,1,nca_layers,BaP,27,Spearman rho,0.179057
+random,3,1,nca_layers,TPH,27,Spearman rho,0.303535
+random,3,1,nca_layers,asb_detected,27,AUC,0.613636
+random,3,1,nca_layers,lev_ge_medium,27,AUC,0.857143
+random,3,1,nca_layers,lev_high,27,AUC,0.84127
+random,3,1,nca_layers,level,27,Spearman rho,0.491822
+random,3,1,nca_seeds,As,27,Spearman rho,0.236211
+random,3,1,nca_seeds,Pb,27,Spearman rho,0.133781
+random,3,1,nca_seeds,CN,27,Spearman rho,0.561333
+random,3,1,nca_seeds,BaP,27,Spearman rho,-0.126538
+random,3,1,nca_seeds,TPH,27,Spearman rho,-0.0603339
+random,3,1,nca_seeds,asb_detected,27,AUC,0.590909
+random,3,1,nca_seeds,lev_ge_medium,27,AUC,0.674603
+random,3,1,nca_seeds,lev_high,27,AUC,0.674603
+random,3,1,nca_seeds,level,27,Spearman rho,0.25163
+random,3,2,site,As,27,Spearman rho,
+random,3,2,site,Pb,27,Spearman rho,
+random,3,2,site,CN,27,Spearman rho,
+random,3,2,site,BaP,27,Spearman rho,
+random,3,2,site,TPH,27,Spearman rho,
+random,3,2,site,asb_detected,27,AUC,
+random,3,2,site,lev_ge_medium,27,AUC,
+random,3,2,site,lev_high,27,AUC,
+random,3,2,site,level,27,Spearman rho,
+random,3,2,zone,As,27,Spearman rho,0.444661
+random,3,2,zone,Pb,27,Spearman rho,0.389883
+random,3,2,zone,CN,27,Spearman rho,0.641505
+random,3,2,zone,BaP,27,Spearman rho,0.346843
+random,3,2,zone,TPH,27,Spearman rho,0.47172
+random,3,2,zone,asb_detected,27,AUC,0.607955
+random,3,2,zone,lev_ge_medium,27,AUC,0.785714
+random,3,2,zone,lev_high,27,AUC,0.903846
+random,3,2,zone,level,27,Spearman rho,0.466921
+random,3,2,zone_infill,As,27,Spearman rho,0.638045
+random,3,2,zone_infill,Pb,27,Spearman rho,0.389544
+random,3,2,zone_infill,CN,27,Spearman rho,0.684732
+random,3,2,zone_infill,BaP,27,Spearman rho,0.193559
+random,3,2,zone_infill,TPH,27,Spearman rho,0.350984
+random,3,2,zone_infill,asb_detected,27,AUC,0.548295
+random,3,2,zone_infill,lev_ge_medium,27,AUC,0.821429
+random,3,2,zone_infill,lev_high,27,AUC,0.923077
+random,3,2,zone_infill,level,27,Spearman rho,0.521588
+random,3,2,voronoi_1nn,As,27,Spearman rho,0.294721
+random,3,2,voronoi_1nn,Pb,27,Spearman rho,0.477464
+random,3,2,voronoi_1nn,CN,27,Spearman rho,0.756554
+random,3,2,voronoi_1nn,BaP,27,Spearman rho,0.119793
+random,3,2,voronoi_1nn,TPH,27,Spearman rho,0.042599
+random,3,2,voronoi_1nn,asb_detected,27,AUC,0.582386
+random,3,2,voronoi_1nn,lev_ge_medium,27,AUC,0.685714
+random,3,2,voronoi_1nn,lev_high,27,AUC,0.961538
+random,3,2,voronoi_1nn,level,27,Spearman rho,0.404184
+random,3,2,rule_ca,As,27,Spearman rho,0.475012
+random,3,2,rule_ca,Pb,27,Spearman rho,0.483053
+random,3,2,rule_ca,CN,27,Spearman rho,0.632824
+random,3,2,rule_ca,BaP,27,Spearman rho,0.308399
+random,3,2,rule_ca,TPH,27,Spearman rho,0.381796
+random,3,2,rule_ca,asb_detected,27,AUC,0.664773
+random,3,2,rule_ca,lev_ge_medium,27,AUC,0.785714
+random,3,2,rule_ca,lev_high,27,AUC,1
+random,3,2,rule_ca,level,27,Spearman rho,0.452023
+random,3,2,rf,As,27,Spearman rho,0.599114
+random,3,2,rf,Pb,27,Spearman rho,0.602137
+random,3,2,rf,CN,27,Spearman rho,0.657018
+random,3,2,rf,BaP,27,Spearman rho,0.435981
+random,3,2,rf,TPH,27,Spearman rho,0.354918
+random,3,2,rf,asb_detected,27,AUC,0.6875
+random,3,2,rf,lev_ge_medium,27,AUC,0.785714
+random,3,2,rf,lev_high,27,AUC,1
+random,3,2,rf,level,27,Spearman rho,0.470008
+random,3,2,nca,As,27,Spearman rho,0.520557
+random,3,2,nca,Pb,27,Spearman rho,0.528855
+random,3,2,nca,CN,27,Spearman rho,0.657774
+random,3,2,nca,BaP,27,Spearman rho,0.454032
+random,3,2,nca,TPH,27,Spearman rho,0.288943
+random,3,2,nca,asb_detected,27,AUC,0.670455
+random,3,2,nca,lev_ge_medium,27,AUC,0.807143
+random,3,2,nca,lev_high,27,AUC,1
+random,3,2,nca,level,27,Spearman rho,0.483197
+random,3,2,nca_layers,As,27,Spearman rho,0.421825
+random,3,2,nca_layers,Pb,27,Spearman rho,0.487634
+random,3,2,nca_layers,CN,27,Spearman rho,0.643409
+random,3,2,nca_layers,BaP,27,Spearman rho,0.296773
+random,3,2,nca_layers,TPH,27,Spearman rho,0.175932
+random,3,2,nca_layers,asb_detected,27,AUC,0.772727
+random,3,2,nca_layers,lev_ge_medium,27,AUC,0.785714
+random,3,2,nca_layers,lev_high,27,AUC,0.961538
+random,3,2,nca_layers,level,27,Spearman rho,0.452023
+random,3,2,nca_seeds,As,27,Spearman rho,0.592084
+random,3,2,nca_seeds,Pb,27,Spearman rho,0.631756
+random,3,2,nca_seeds,CN,27,Spearman rho,0.373495
+random,3,2,nca_seeds,BaP,27,Spearman rho,0.286983
+random,3,2,nca_seeds,TPH,27,Spearman rho,0.381185
+random,3,2,nca_seeds,asb_detected,27,AUC,0.698864
+random,3,2,nca_seeds,lev_ge_medium,27,AUC,0.857143
+random,3,2,nca_seeds,lev_high,27,AUC,1
+random,3,2,nca_seeds,level,27,Spearman rho,0.5995
+random,3,3,site,As,27,Spearman rho,
+random,3,3,site,Pb,27,Spearman rho,
+random,3,3,site,CN,27,Spearman rho,
+random,3,3,site,BaP,27,Spearman rho,
+random,3,3,site,TPH,27,Spearman rho,
+random,3,3,site,asb_detected,27,AUC,
+random,3,3,site,lev_ge_medium,27,AUC,
+random,3,3,site,lev_high,27,AUC,
+random,3,3,site,level,27,Spearman rho,
+random,3,3,zone,As,27,Spearman rho,0.222343
+random,3,3,zone,Pb,27,Spearman rho,0.557114
+random,3,3,zone,CN,27,Spearman rho,0.85704
+random,3,3,zone,BaP,27,Spearman rho,0.119702
+random,3,3,zone,TPH,27,Spearman rho,0.247143
+random,3,3,zone,asb_detected,27,AUC,0.75
+random,3,3,zone,lev_ge_medium,27,AUC,0.785714
+random,3,3,zone,lev_high,27,AUC,0.902174
+random,3,3,zone,level,27,Spearman rho,0.491693
+random,3,3,zone_infill,As,27,Spearman rho,0.222343
+random,3,3,zone_infill,Pb,27,Spearman rho,0.557114
+random,3,3,zone_infill,CN,27,Spearman rho,0.85704
+random,3,3,zone_infill,BaP,27,Spearman rho,0.119702
+random,3,3,zone_infill,TPH,27,Spearman rho,0.247143
+random,3,3,zone_infill,asb_detected,27,AUC,0.75
+random,3,3,zone_infill,lev_ge_medium,27,AUC,0.785714
+random,3,3,zone_infill,lev_high,27,AUC,0.902174
+random,3,3,zone_infill,level,27,Spearman rho,0.491693
+random,3,3,voronoi_1nn,As,27,Spearman rho,0.294954
+random,3,3,voronoi_1nn,Pb,27,Spearman rho,0.479536
+random,3,3,voronoi_1nn,CN,27,Spearman rho,0.909312
+random,3,3,voronoi_1nn,BaP,27,Spearman rho,0.0510972
+random,3,3,voronoi_1nn,TPH,27,Spearman rho,0.333692
+random,3,3,voronoi_1nn,asb_detected,27,AUC,0.566667
+random,3,3,voronoi_1nn,lev_ge_medium,27,AUC,0.782143
+random,3,3,voronoi_1nn,lev_high,27,AUC,0.728261
+random,3,3,voronoi_1nn,level,27,Spearman rho,0.594061
+random,3,3,rule_ca,As,27,Spearman rho,0.2853
+random,3,3,rule_ca,Pb,27,Spearman rho,0.600702
+random,3,3,rule_ca,CN,27,Spearman rho,0.749738
+random,3,3,rule_ca,BaP,27,Spearman rho,0.268608
+random,3,3,rule_ca,TPH,27,Spearman rho,0.380312
+random,3,3,rule_ca,asb_detected,27,AUC,0.727778
+random,3,3,rule_ca,lev_ge_medium,27,AUC,0.821429
+random,3,3,rule_ca,lev_high,27,AUC,0.934783
+random,3,3,rule_ca,level,27,Spearman rho,0.519915
+random,3,3,rf,As,27,Spearman rho,0.344996
+random,3,3,rf,Pb,27,Spearman rho,0.654962
+random,3,3,rf,CN,27,Spearman rho,0.739792
+random,3,3,rf,BaP,27,Spearman rho,0.331395
+random,3,3,rf,TPH,27,Spearman rho,0.494651
+random,3,3,rf,asb_detected,27,AUC,0.65
+random,3,3,rf,lev_ge_medium,27,AUC,0.757143
+random,3,3,rf,lev_high,27,AUC,0.934783
+random,3,3,rf,level,27,Spearman rho,0.461484
+random,3,3,nca,As,27,Spearman rho,0.349886
+random,3,3,nca,Pb,27,Spearman rho,0.607023
+random,3,3,nca,CN,27,Spearman rho,0.761742
+random,3,3,nca,BaP,27,Spearman rho,0.203983
+random,3,3,nca,TPH,27,Spearman rho,0.100275
+random,3,3,nca,asb_detected,27,AUC,0.588889
+random,3,3,nca,lev_ge_medium,27,AUC,0.828571
+random,3,3,nca,lev_high,27,AUC,0.945652
+random,3,3,nca,level,27,Spearman rho,0.547342
+random,3,3,nca_layers,As,27,Spearman rho,0.236517
+random,3,3,nca_layers,Pb,27,Spearman rho,0.578015
+random,3,3,nca_layers,CN,27,Spearman rho,0.758312
+random,3,3,nca_layers,BaP,27,Spearman rho,0.30383
+random,3,3,nca_layers,TPH,27,Spearman rho,0.282483
+random,3,3,nca_layers,asb_detected,27,AUC,0.511111
+random,3,3,nca_layers,lev_ge_medium,27,AUC,0.835714
+random,3,3,nca_layers,lev_high,27,AUC,0.934783
+random,3,3,nca_layers,level,27,Spearman rho,0.540982
+random,3,3,nca_seeds,As,27,Spearman rho,0.403973
+random,3,3,nca_seeds,Pb,27,Spearman rho,0.305344
+random,3,3,nca_seeds,CN,27,Spearman rho,0.679189
+random,3,3,nca_seeds,BaP,27,Spearman rho,0.19265
+random,3,3,nca_seeds,TPH,27,Spearman rho,0.0366861
+random,3,3,nca_seeds,asb_detected,27,AUC,0.616667
+random,3,3,nca_seeds,lev_ge_medium,27,AUC,0.814286
+random,3,3,nca_seeds,lev_high,27,AUC,0.945652
+random,3,3,nca_seeds,level,27,Spearman rho,0.510773
+random,3,4,site,As,26,Spearman rho,
+random,3,4,site,Pb,26,Spearman rho,
+random,3,4,site,CN,26,Spearman rho,
+random,3,4,site,BaP,26,Spearman rho,
+random,3,4,site,TPH,26,Spearman rho,
+random,3,4,site,asb_detected,26,AUC,
+random,3,4,site,lev_ge_medium,26,AUC,
+random,3,4,site,lev_high,26,AUC,
+random,3,4,site,level,26,Spearman rho,
+random,3,4,zone,As,26,Spearman rho,0.596799
+random,3,4,zone,Pb,26,Spearman rho,0.456992
+random,3,4,zone,CN,26,Spearman rho,0.81615
+random,3,4,zone,BaP,26,Spearman rho,0.147513
+random,3,4,zone,TPH,26,Spearman rho,0.344516
+random,3,4,zone,asb_detected,26,AUC,0.613095
+random,3,4,zone,lev_ge_medium,26,AUC,0.791667
+random,3,4,zone,lev_high,26,AUC,0.541667
+random,3,4,zone,level,26,Spearman rho,0.417828
+random,3,4,zone_infill,As,26,Spearman rho,0.52642
+random,3,4,zone_infill,Pb,26,Spearman rho,0.300092
+random,3,4,zone_infill,CN,26,Spearman rho,0.872063
+random,3,4,zone_infill,BaP,26,Spearman rho,0.0837518
+random,3,4,zone_infill,TPH,26,Spearman rho,0.240886
+random,3,4,zone_infill,asb_detected,26,AUC,0.642857
+random,3,4,zone_infill,lev_ge_medium,26,AUC,0.825
+random,3,4,zone_infill,lev_high,26,AUC,0.5625
+random,3,4,zone_infill,level,26,Spearman rho,0.467455
+random,3,4,voronoi_1nn,As,26,Spearman rho,0.553899
+random,3,4,voronoi_1nn,Pb,26,Spearman rho,0.317591
+random,3,4,voronoi_1nn,CN,26,Spearman rho,0.828631
+random,3,4,voronoi_1nn,BaP,26,Spearman rho,0.0460563
+random,3,4,voronoi_1nn,TPH,26,Spearman rho,-0.0340207
+random,3,4,voronoi_1nn,asb_detected,26,AUC,0.458333
+random,3,4,voronoi_1nn,lev_ge_medium,26,AUC,0.675
+random,3,4,voronoi_1nn,lev_high,26,AUC,0.479167
+random,3,4,voronoi_1nn,level,26,Spearman rho,0.366573
+random,3,4,rule_ca,As,26,Spearman rho,0.581451
+random,3,4,rule_ca,Pb,26,Spearman rho,0.383365
+random,3,4,rule_ca,CN,26,Spearman rho,0.754918
+random,3,4,rule_ca,BaP,26,Spearman rho,0.179572
+random,3,4,rule_ca,TPH,26,Spearman rho,0.310274
+random,3,4,rule_ca,asb_detected,26,AUC,0.607143
+random,3,4,rule_ca,lev_ge_medium,26,AUC,0.816667
+random,3,4,rule_ca,lev_high,26,AUC,0.520833
+random,3,4,rule_ca,level,26,Spearman rho,0.412546
+random,3,4,rf,As,26,Spearman rho,0.668378
+random,3,4,rf,Pb,26,Spearman rho,0.450034
+random,3,4,rf,CN,26,Spearman rho,0.800012
+random,3,4,rf,BaP,26,Spearman rho,0.3279
+random,3,4,rf,TPH,26,Spearman rho,0.451713
+random,3,4,rf,asb_detected,26,AUC,0.630952
+random,3,4,rf,lev_ge_medium,26,AUC,0.716667
+random,3,4,rf,lev_high,26,AUC,0.375
+random,3,4,rf,level,26,Spearman rho,0.289897
+random,3,4,nca,As,26,Spearman rho,0.632102
+random,3,4,nca,Pb,26,Spearman rho,0.434976
+random,3,4,nca,CN,26,Spearman rho,0.783102
+random,3,4,nca,BaP,26,Spearman rho,0.167212
+random,3,4,nca,TPH,26,Spearman rho,0.354795
+random,3,4,nca,asb_detected,26,AUC,0.535714
+random,3,4,nca,lev_ge_medium,26,AUC,0.766667
+random,3,4,nca,lev_high,26,AUC,0.4375
+random,3,4,nca,level,26,Spearman rho,0.370734
+random,3,4,nca_layers,As,26,Spearman rho,0.670774
+random,3,4,nca_layers,Pb,26,Spearman rho,0.394251
+random,3,4,nca_layers,CN,26,Spearman rho,0.771829
+random,3,4,nca_layers,BaP,26,Spearman rho,0.196397
+random,3,4,nca_layers,TPH,26,Spearman rho,0.478083
+random,3,4,nca_layers,asb_detected,26,AUC,0.60119
+random,3,4,nca_layers,lev_ge_medium,26,AUC,0.766667
+random,3,4,nca_layers,lev_high,26,AUC,0.4375
+random,3,4,nca_layers,level,26,Spearman rho,0.373521
+random,3,4,nca_seeds,As,26,Spearman rho,0.345996
+random,3,4,nca_seeds,Pb,26,Spearman rho,0.372348
+random,3,4,nca_seeds,CN,26,Spearman rho,0.729956
+random,3,4,nca_seeds,BaP,26,Spearman rho,0.13219
+random,3,4,nca_seeds,TPH,26,Spearman rho,0.369521
+random,3,4,nca_seeds,asb_detected,26,AUC,0.613095
+random,3,4,nca_seeds,lev_ge_medium,26,AUC,0.808333
+random,3,4,nca_seeds,lev_high,26,AUC,0.6875
+random,3,4,nca_seeds,level,26,Spearman rho,0.429271
+random,3,5,site,As,26,Spearman rho,
+random,3,5,site,Pb,26,Spearman rho,
+random,3,5,site,CN,26,Spearman rho,
+random,3,5,site,BaP,26,Spearman rho,
+random,3,5,site,TPH,26,Spearman rho,
+random,3,5,site,asb_detected,26,AUC,
+random,3,5,site,lev_ge_medium,26,AUC,
+random,3,5,site,lev_high,26,AUC,
+random,3,5,site,level,26,Spearman rho,
+random,3,5,zone,As,26,Spearman rho,0.211925
+random,3,5,zone,Pb,26,Spearman rho,0.370657
+random,3,5,zone,CN,26,Spearman rho,0.605641
+random,3,5,zone,BaP,26,Spearman rho,0.180399
+random,3,5,zone,TPH,26,Spearman rho,0.362268
+random,3,5,zone,asb_detected,26,AUC,0.6
+random,3,5,zone,lev_ge_medium,26,AUC,0.926136
+random,3,5,zone,lev_high,26,AUC,0.891304
+random,3,5,zone,level,26,Spearman rho,0.556986
+random,3,5,zone_infill,As,26,Spearman rho,0.566044
+random,3,5,zone_infill,Pb,26,Spearman rho,0.281598
+random,3,5,zone_infill,CN,26,Spearman rho,0.657136
+random,3,5,zone_infill,BaP,26,Spearman rho,0.197001
+random,3,5,zone_infill,TPH,26,Spearman rho,0.385666
+random,3,5,zone_infill,asb_detected,26,AUC,0.5375
+random,3,5,zone_infill,lev_ge_medium,26,AUC,0.954545
+random,3,5,zone_infill,lev_high,26,AUC,0.92029
+random,3,5,zone_infill,level,26,Spearman rho,0.593455
+random,3,5,voronoi_1nn,As,26,Spearman rho,0.247688
+random,3,5,voronoi_1nn,Pb,26,Spearman rho,0.114247
+random,3,5,voronoi_1nn,CN,26,Spearman rho,0.600904
+random,3,5,voronoi_1nn,BaP,26,Spearman rho,0.465391
+random,3,5,voronoi_1nn,TPH,26,Spearman rho,-0.0486718
+random,3,5,voronoi_1nn,asb_detected,26,AUC,0.4875
+random,3,5,voronoi_1nn,lev_ge_medium,26,AUC,0.761364
+random,3,5,voronoi_1nn,lev_high,26,AUC,0.601449
+random,3,5,voronoi_1nn,level,26,Spearman rho,0.390721
+random,3,5,rule_ca,As,26,Spearman rho,0.227016
+random,3,5,rule_ca,Pb,26,Spearman rho,0.364786
+random,3,5,rule_ca,CN,26,Spearman rho,0.509762
+random,3,5,rule_ca,BaP,26,Spearman rho,0.222681
+random,3,5,rule_ca,TPH,26,Spearman rho,0.369141
+random,3,5,rule_ca,asb_detected,26,AUC,0.675
+random,3,5,rule_ca,lev_ge_medium,26,AUC,0.943182
+random,3,5,rule_ca,lev_high,26,AUC,0.898551
+random,3,5,rule_ca,level,26,Spearman rho,0.553419
+random,3,5,rf,As,26,Spearman rho,0.62866
+random,3,5,rf,Pb,26,Spearman rho,0.49812
+random,3,5,rf,CN,26,Spearman rho,0.689579
+random,3,5,rf,BaP,26,Spearman rho,0.178763
+random,3,5,rf,TPH,26,Spearman rho,-0.0147109
+random,3,5,rf,asb_detected,26,AUC,0.50625
+random,3,5,rf,lev_ge_medium,26,AUC,0.977273
+random,3,5,rf,lev_high,26,AUC,0.898551
+random,3,5,rf,level,26,Spearman rho,0.576319
+random,3,5,nca,As,26,Spearman rho,0.345147
+random,3,5,nca,Pb,26,Spearman rho,0.459829
+random,3,5,nca,CN,26,Spearman rho,0.522307
+random,3,5,nca,BaP,26,Spearman rho,0.274835
+random,3,5,nca,TPH,26,Spearman rho,0.0393431
+random,3,5,nca,asb_detected,26,AUC,0.6125
+random,3,5,nca,lev_ge_medium,26,AUC,0.965909
+random,3,5,nca,lev_high,26,AUC,0.927536
+random,3,5,nca,level,26,Spearman rho,0.576319
+random,3,5,nca_layers,As,26,Spearman rho,0.52765
+random,3,5,nca_layers,Pb,26,Spearman rho,0.377778
+random,3,5,nca_layers,CN,26,Spearman rho,0.593816
+random,3,5,nca_layers,BaP,26,Spearman rho,0.0325959
+random,3,5,nca_layers,TPH,26,Spearman rho,0.0345535
+random,3,5,nca_layers,asb_detected,26,AUC,0.4125
+random,3,5,nca_layers,lev_ge_medium,26,AUC,0.965909
+random,3,5,nca_layers,lev_high,26,AUC,0.913043
+random,3,5,nca_layers,level,26,Spearman rho,0.576319
+random,3,5,nca_seeds,As,26,Spearman rho,0.479028
+random,3,5,nca_seeds,Pb,26,Spearman rho,0.303248
+random,3,5,nca_seeds,CN,26,Spearman rho,0.304017
+random,3,5,nca_seeds,BaP,26,Spearman rho,0.316694
+random,3,5,nca_seeds,TPH,26,Spearman rho,0.0215532
+random,3,5,nca_seeds,asb_detected,26,AUC,0.6125
+random,3,5,nca_seeds,lev_ge_medium,26,AUC,0.920455
+random,3,5,nca_seeds,lev_high,26,AUC,0.768116
+random,3,5,nca_seeds,level,26,Spearman rho,0.502712
+block,1,1,site,As,27,Spearman rho,
+block,1,1,site,Pb,27,Spearman rho,
+block,1,1,site,CN,27,Spearman rho,
+block,1,1,site,BaP,27,Spearman rho,
+block,1,1,site,TPH,27,Spearman rho,
+block,1,1,site,asb_detected,27,AUC,
+block,1,1,site,lev_ge_medium,27,AUC,
+block,1,1,site,lev_high,27,AUC,
+block,1,1,site,level,27,Spearman rho,
+block,1,1,zone,As,27,Spearman rho,0.816514
+block,1,1,zone,Pb,27,Spearman rho,0.0794072
+block,1,1,zone,CN,27,Spearman rho,0.681292
+block,1,1,zone,BaP,27,Spearman rho,0.502564
+block,1,1,zone,TPH,27,Spearman rho,0.522642
+block,1,1,zone,asb_detected,27,AUC,0.705882
+block,1,1,zone,lev_ge_medium,27,AUC,0.892857
+block,1,1,zone,lev_high,27,AUC,0.775
+block,1,1,zone,level,27,Spearman rho,0.73297
+block,1,1,zone_infill,As,27,Spearman rho,0.816514
+block,1,1,zone_infill,Pb,27,Spearman rho,0.0794072
+block,1,1,zone_infill,CN,27,Spearman rho,0.681292
+block,1,1,zone_infill,BaP,27,Spearman rho,0.502564
+block,1,1,zone_infill,TPH,27,Spearman rho,0.522642
+block,1,1,zone_infill,asb_detected,27,AUC,0.705882
+block,1,1,zone_infill,lev_ge_medium,27,AUC,0.892857
+block,1,1,zone_infill,lev_high,27,AUC,0.775
+block,1,1,zone_infill,level,27,Spearman rho,0.73297
+block,1,1,voronoi_1nn,As,27,Spearman rho,0.441996
+block,1,1,voronoi_1nn,Pb,27,Spearman rho,0.49123
+block,1,1,voronoi_1nn,CN,27,Spearman rho,0.442402
+block,1,1,voronoi_1nn,BaP,27,Spearman rho,0.228753
+block,1,1,voronoi_1nn,TPH,27,Spearman rho,0.30355
+block,1,1,voronoi_1nn,asb_detected,27,AUC,0.602941
+block,1,1,voronoi_1nn,lev_ge_medium,27,AUC,0.631868
+block,1,1,voronoi_1nn,lev_high,27,AUC,0.778571
+block,1,1,voronoi_1nn,level,27,Spearman rho,0.455808
+block,1,1,rule_ca,As,27,Spearman rho,0.743582
+block,1,1,rule_ca,Pb,27,Spearman rho,0.12074
+block,1,1,rule_ca,CN,27,Spearman rho,0.604308
+block,1,1,rule_ca,BaP,27,Spearman rho,0.526976
+block,1,1,rule_ca,TPH,27,Spearman rho,0.473789
+block,1,1,rule_ca,asb_detected,27,AUC,0.738235
+block,1,1,rule_ca,lev_ge_medium,27,AUC,0.895604
+block,1,1,rule_ca,lev_high,27,AUC,0.857143
+block,1,1,rule_ca,level,27,Spearman rho,0.698865
+block,1,1,rf,As,27,Spearman rho,0.666871
+block,1,1,rf,Pb,27,Spearman rho,0.542678
+block,1,1,rf,CN,27,Spearman rho,0.80996
+block,1,1,rf,BaP,27,Spearman rho,0.40691
+block,1,1,rf,TPH,27,Spearman rho,0.409896
+block,1,1,rf,asb_detected,27,AUC,0.788235
+block,1,1,rf,lev_ge_medium,27,AUC,0.912088
+block,1,1,rf,lev_high,27,AUC,0.9
+block,1,1,rf,level,27,Spearman rho,0.771544
+block,1,1,nca,As,27,Spearman rho,0.792119
+block,1,1,nca,Pb,27,Spearman rho,0.483127
+block,1,1,nca,CN,27,Spearman rho,0.529556
+block,1,1,nca,BaP,27,Spearman rho,0.395232
+block,1,1,nca,TPH,27,Spearman rho,0.609652
+block,1,1,nca,asb_detected,27,AUC,0.823529
+block,1,1,nca,lev_ge_medium,27,AUC,0.901099
+block,1,1,nca,lev_high,27,AUC,0.914286
+block,1,1,nca,level,27,Spearman rho,0.744675
+block,1,1,nca_layers,As,27,Spearman rho,0.712388
+block,1,1,nca_layers,Pb,27,Spearman rho,0.744847
+block,1,1,nca_layers,CN,27,Spearman rho,0.502234
+block,1,1,nca_layers,BaP,27,Spearman rho,0.526976
+block,1,1,nca_layers,TPH,27,Spearman rho,0.548565
+block,1,1,nca_layers,asb_detected,27,AUC,0.776471
+block,1,1,nca_layers,lev_ge_medium,27,AUC,0.879121
+block,1,1,nca_layers,lev_high,27,AUC,0.628571
+block,1,1,nca_layers,level,27,Spearman rho,0.656732
+block,1,1,nca_seeds,As,27,Spearman rho,0.578737
+block,1,1,nca_seeds,Pb,27,Spearman rho,0.119545
+block,1,1,nca_seeds,CN,27,Spearman rho,0.514643
+block,1,1,nca_seeds,BaP,27,Spearman rho,-0.310594
+block,1,1,nca_seeds,TPH,27,Spearman rho,-0.509684
+block,1,1,nca_seeds,asb_detected,27,AUC,0.473529
+block,1,1,nca_seeds,lev_ge_medium,27,AUC,0.60989
+block,1,1,nca_seeds,lev_high,27,AUC,0.828571
+block,1,1,nca_seeds,level,27,Spearman rho,0.461079
+block,1,2,site,As,27,Spearman rho,
+block,1,2,site,Pb,27,Spearman rho,
+block,1,2,site,CN,27,Spearman rho,
+block,1,2,site,BaP,27,Spearman rho,
+block,1,2,site,TPH,27,Spearman rho,
+block,1,2,site,asb_detected,27,AUC,
+block,1,2,site,lev_ge_medium,27,AUC,
+block,1,2,site,lev_high,27,AUC,
+block,1,2,site,level,27,Spearman rho,
+block,1,2,zone,As,27,Spearman rho,0.513868
+block,1,2,zone,Pb,27,Spearman rho,0.3452
+block,1,2,zone,CN,27,Spearman rho,0.596388
+block,1,2,zone,BaP,27,Spearman rho,-0.0842826
+block,1,2,zone,TPH,27,Spearman rho,0.0707974
+block,1,2,zone,asb_detected,27,AUC,0.585526
+block,1,2,zone,lev_ge_medium,27,AUC,0.463636
+block,1,2,zone,lev_high,27,AUC,0.304348
+block,1,2,zone,level,27,Spearman rho,-0.0563857
+block,1,2,zone_infill,As,27,Spearman rho,0.513868
+block,1,2,zone_infill,Pb,27,Spearman rho,0.3452
+block,1,2,zone_infill,CN,27,Spearman rho,0.596388
+block,1,2,zone_infill,BaP,27,Spearman rho,-0.0842826
+block,1,2,zone_infill,TPH,27,Spearman rho,0.0707974
+block,1,2,zone_infill,asb_detected,27,AUC,0.585526
+block,1,2,zone_infill,lev_ge_medium,27,AUC,0.463636
+block,1,2,zone_infill,lev_high,27,AUC,0.304348
+block,1,2,zone_infill,level,27,Spearman rho,-0.0563857
+block,1,2,voronoi_1nn,As,27,Spearman rho,0.0149766
+block,1,2,voronoi_1nn,Pb,27,Spearman rho,-0.278298
+block,1,2,voronoi_1nn,CN,27,Spearman rho,0.47123
+block,1,2,voronoi_1nn,BaP,27,Spearman rho,0.00903921
+block,1,2,voronoi_1nn,TPH,27,Spearman rho,0.0342696
+block,1,2,voronoi_1nn,asb_detected,27,AUC,0.450658
+block,1,2,voronoi_1nn,lev_ge_medium,27,AUC,0.477273
+block,1,2,voronoi_1nn,lev_high,27,AUC,
+block,1,2,voronoi_1nn,level,27,Spearman rho,-0.0931815
+block,1,2,rule_ca,As,27,Spearman rho,0.561334
+block,1,2,rule_ca,Pb,27,Spearman rho,0.368453
+block,1,2,rule_ca,CN,27,Spearman rho,0.455227
+block,1,2,rule_ca,BaP,27,Spearman rho,0.0292436
+block,1,2,rule_ca,TPH,27,Spearman rho,0.190795
+block,1,2,rule_ca,asb_detected,27,AUC,0.631579
+block,1,2,rule_ca,lev_ge_medium,27,AUC,0.418182
+block,1,2,rule_ca,lev_high,27,AUC,0.293478
+block,1,2,rule_ca,level,27,Spearman rho,-0.109351
+block,1,2,rf,As,27,Spearman rho,0.373281
+block,1,2,rf,Pb,27,Spearman rho,0.522137
+block,1,2,rf,CN,27,Spearman rho,0.446838
+block,1,2,rf,BaP,27,Spearman rho,0.425152
+block,1,2,rf,TPH,27,Spearman rho,0.338858
+block,1,2,rf,asb_detected,27,AUC,0.539474
+block,1,2,rf,lev_ge_medium,27,AUC,0.627273
+block,1,2,rf,lev_high,27,AUC,0.641304
+block,1,2,rf,level,27,Spearman rho,0.190686
+block,1,2,nca,As,27,Spearman rho,0.464996
+block,1,2,nca,Pb,27,Spearman rho,0.414351
+block,1,2,nca,CN,27,Spearman rho,0.531843
+block,1,2,nca,BaP,27,Spearman rho,0.278799
+block,1,2,nca,TPH,27,Spearman rho,0.224746
+block,1,2,nca,asb_detected,27,AUC,0.585526
+block,1,2,nca,lev_ge_medium,27,AUC,0.627273
+block,1,2,nca,lev_high,27,AUC,0.619565
+block,1,2,nca,level,27,Spearman rho,0.112514
+block,1,2,nca_layers,As,27,Spearman rho,0.487008
+block,1,2,nca_layers,Pb,27,Spearman rho,0.378321
+block,1,2,nca_layers,CN,27,Spearman rho,0.51227
+block,1,2,nca_layers,BaP,27,Spearman rho,0.195033
+block,1,2,nca_layers,TPH,27,Spearman rho,0.0338225
+block,1,2,nca_layers,asb_detected,27,AUC,0.598684
+block,1,2,nca_layers,lev_ge_medium,27,AUC,0.790909
+block,1,2,nca_layers,lev_high,27,AUC,0.76087
+block,1,2,nca_layers,level,27,Spearman rho,0.376402
+block,1,2,nca_seeds,As,27,Spearman rho,0.133293
+block,1,2,nca_seeds,Pb,27,Spearman rho,0.187481
+block,1,2,nca_seeds,CN,27,Spearman rho,0.178986
+block,1,2,nca_seeds,BaP,27,Spearman rho,-0.541477
+block,1,2,nca_seeds,TPH,27,Spearman rho,0.266986
+block,1,2,nca_seeds,asb_detected,27,AUC,0.506579
+block,1,2,nca_seeds,lev_ge_medium,27,AUC,0.445455
+block,1,2,nca_seeds,lev_high,27,AUC,0.565217
+block,1,2,nca_seeds,level,27,Spearman rho,-0.0488013
+block,1,3,site,As,27,Spearman rho,
+block,1,3,site,Pb,27,Spearman rho,
+block,1,3,site,CN,27,Spearman rho,
+block,1,3,site,BaP,27,Spearman rho,
+block,1,3,site,TPH,27,Spearman rho,
+block,1,3,site,asb_detected,27,AUC,
+block,1,3,site,lev_ge_medium,27,AUC,
+block,1,3,site,lev_high,27,AUC,
+block,1,3,site,level,27,Spearman rho,
+block,1,3,zone,As,27,Spearman rho,0.281236
+block,1,3,zone,Pb,27,Spearman rho,0.194364
+block,1,3,zone,CN,27,Spearman rho,0.731465
+block,1,3,zone,BaP,27,Spearman rho,0.188296
+block,1,3,zone,TPH,27,Spearman rho,0.215813
+block,1,3,zone,asb_detected,27,AUC,0.570988
+block,1,3,zone,lev_ge_medium,27,AUC,0.814286
+block,1,3,zone,lev_high,27,AUC,0.690217
+block,1,3,zone,level,27,Spearman rho,0.486499
+block,1,3,zone_infill,As,27,Spearman rho,0.378014
+block,1,3,zone_infill,Pb,27,Spearman rho,0.279829
+block,1,3,zone_infill,CN,27,Spearman rho,0.748577
+block,1,3,zone_infill,BaP,27,Spearman rho,0.122515
+block,1,3,zone_infill,TPH,27,Spearman rho,0.260597
+block,1,3,zone_infill,asb_detected,27,AUC,0.598765
+block,1,3,zone_infill,lev_ge_medium,27,AUC,0.878571
+block,1,3,zone_infill,lev_high,27,AUC,0.733696
+block,1,3,zone_infill,level,27,Spearman rho,0.580559
+block,1,3,voronoi_1nn,As,27,Spearman rho,0.327562
+block,1,3,voronoi_1nn,Pb,27,Spearman rho,0.41937
+block,1,3,voronoi_1nn,CN,27,Spearman rho,0.259099
+block,1,3,voronoi_1nn,BaP,27,Spearman rho,-0.0358898
+block,1,3,voronoi_1nn,TPH,27,Spearman rho,-0.00647479
+block,1,3,voronoi_1nn,asb_detected,27,AUC,0.555556
+block,1,3,voronoi_1nn,lev_ge_medium,27,AUC,0.735714
+block,1,3,voronoi_1nn,lev_high,27,AUC,0.581522
+block,1,3,voronoi_1nn,level,27,Spearman rho,0.472866
+block,1,3,rule_ca,As,27,Spearman rho,0.359077
+block,1,3,rule_ca,Pb,27,Spearman rho,0.327834
+block,1,3,rule_ca,CN,27,Spearman rho,0.731051
+block,1,3,rule_ca,BaP,27,Spearman rho,0.324423
+block,1,3,rule_ca,TPH,27,Spearman rho,0.316031
+block,1,3,rule_ca,asb_detected,27,AUC,0.580247
+block,1,3,rule_ca,lev_ge_medium,27,AUC,0.9
+block,1,3,rule_ca,lev_high,27,AUC,0.771739
+block,1,3,rule_ca,level,27,Spearman rho,0.59822
+block,1,3,rf,As,27,Spearman rho,0.394496
+block,1,3,rf,Pb,27,Spearman rho,0.315002
+block,1,3,rf,CN,27,Spearman rho,0.510288
+block,1,3,rf,BaP,27,Spearman rho,0.364136
+block,1,3,rf,TPH,27,Spearman rho,0.200275
+block,1,3,rf,asb_detected,27,AUC,0.574074
+block,1,3,rf,lev_ge_medium,27,AUC,0.785714
+block,1,3,rf,lev_high,27,AUC,0.684783
+block,1,3,rf,level,27,Spearman rho,0.424915
+block,1,3,nca,As,27,Spearman rho,0.450459
+block,1,3,nca,Pb,27,Spearman rho,0.314085
+block,1,3,nca,CN,27,Spearman rho,0.671172
+block,1,3,nca,BaP,27,Spearman rho,0.10753
+block,1,3,nca,TPH,27,Spearman rho,0.14929
+block,1,3,nca,asb_detected,27,AUC,0.592593
+block,1,3,nca,lev_ge_medium,27,AUC,0.892857
+block,1,3,nca,lev_high,27,AUC,0.75
+block,1,3,nca,level,27,Spearman rho,0.550521
+block,1,3,nca_layers,As,27,Spearman rho,0.493273
+block,1,3,nca_layers,Pb,27,Spearman rho,0.356554
+block,1,3,nca_layers,CN,27,Spearman rho,0.670514
+block,1,3,nca_layers,BaP,27,Spearman rho,0.0216893
+block,1,3,nca_layers,TPH,27,Spearman rho,0.117845
+block,1,3,nca_layers,asb_detected,27,AUC,0.598765
+block,1,3,nca_layers,lev_ge_medium,27,AUC,0.821429
+block,1,3,nca_layers,lev_high,27,AUC,0.804348
+block,1,3,nca_layers,level,27,Spearman rho,0.481756
+block,1,3,nca_seeds,As,27,Spearman rho,0.376511
+block,1,3,nca_seeds,Pb,27,Spearman rho,0.302368
+block,1,3,nca_seeds,CN,27,Spearman rho,0.417179
+block,1,3,nca_seeds,BaP,27,Spearman rho,-0.175959
+block,1,3,nca_seeds,TPH,27,Spearman rho,0.0369691
+block,1,3,nca_seeds,asb_detected,27,AUC,0.635802
+block,1,3,nca_seeds,lev_ge_medium,27,AUC,0.771429
+block,1,3,nca_seeds,lev_high,27,AUC,0.673913
+block,1,3,nca_seeds,level,27,Spearman rho,0.38284
+block,1,4,site,As,26,Spearman rho,
+block,1,4,site,Pb,26,Spearman rho,
+block,1,4,site,CN,26,Spearman rho,
+block,1,4,site,BaP,26,Spearman rho,
+block,1,4,site,TPH,26,Spearman rho,
+block,1,4,site,asb_detected,26,AUC,
+block,1,4,site,lev_ge_medium,26,AUC,
+block,1,4,site,lev_high,26,AUC,
+block,1,4,site,level,26,Spearman rho,
+block,1,4,zone,As,26,Spearman rho,0.0893777
+block,1,4,zone,Pb,26,Spearman rho,0.0325888
+block,1,4,zone,CN,26,Spearman rho,-0.104026
+block,1,4,zone,BaP,26,Spearman rho,0.115129
+block,1,4,zone,TPH,26,Spearman rho,0.109366
+block,1,4,zone,asb_detected,26,AUC,0.583333
+block,1,4,zone,lev_ge_medium,26,AUC,0.521739
+block,1,4,zone,lev_high,26,AUC,
+block,1,4,zone,level,26,Spearman rho,0.0310041
+block,1,4,zone_infill,As,26,Spearman rho,0.0893777
+block,1,4,zone_infill,Pb,26,Spearman rho,-0.261591
+block,1,4,zone_infill,CN,26,Spearman rho,-0.104026
+block,1,4,zone_infill,BaP,26,Spearman rho,0.115129
+block,1,4,zone_infill,TPH,26,Spearman rho,0.109366
+block,1,4,zone_infill,asb_detected,26,AUC,0.583333
+block,1,4,zone_infill,lev_ge_medium,26,AUC,0.521739
+block,1,4,zone_infill,lev_high,26,AUC,
+block,1,4,zone_infill,level,26,Spearman rho,0.0310041
+block,1,4,voronoi_1nn,As,26,Spearman rho,0.0697425
+block,1,4,voronoi_1nn,Pb,26,Spearman rho,0.387388
+block,1,4,voronoi_1nn,CN,26,Spearman rho,-0.153255
+block,1,4,voronoi_1nn,BaP,26,Spearman rho,0.291194
+block,1,4,voronoi_1nn,TPH,26,Spearman rho,0.00436367
+block,1,4,voronoi_1nn,asb_detected,26,AUC,0.761905
+block,1,4,voronoi_1nn,lev_ge_medium,26,AUC,0.623188
+block,1,4,voronoi_1nn,lev_high,26,AUC,
+block,1,4,voronoi_1nn,level,26,Spearman rho,0.231497
+block,1,4,rule_ca,As,26,Spearman rho,0.0253686
+block,1,4,rule_ca,Pb,26,Spearman rho,0.13648
+block,1,4,rule_ca,CN,26,Spearman rho,-0.00677591
+block,1,4,rule_ca,BaP,26,Spearman rho,0.342094
+block,1,4,rule_ca,TPH,26,Spearman rho,0.20274
+block,1,4,rule_ca,asb_detected,26,AUC,0.732143
+block,1,4,rule_ca,lev_ge_medium,26,AUC,0.449275
+block,1,4,rule_ca,lev_high,26,AUC,
+block,1,4,rule_ca,level,26,Spearman rho,-0.0561801
+block,1,4,rf,As,26,Spearman rho,0.249187
+block,1,4,rf,Pb,26,Spearman rho,0.427497
+block,1,4,rf,CN,26,Spearman rho,0.434274
+block,1,4,rf,BaP,26,Spearman rho,0.166732
+block,1,4,rf,TPH,26,Spearman rho,0.241781
+block,1,4,rf,asb_detected,26,AUC,0.60119
+block,1,4,rf,lev_ge_medium,26,AUC,0.405797
+block,1,4,rf,lev_high,26,AUC,
+block,1,4,rf,level,26,Spearman rho,-0.088283
+block,1,4,nca,As,26,Spearman rho,0.29306
+block,1,4,nca,Pb,26,Spearman rho,0.314296
+block,1,4,nca,CN,26,Spearman rho,-0.102871
+block,1,4,nca,BaP,26,Spearman rho,0.00793962
+block,1,4,nca,TPH,26,Spearman rho,-0.364384
+block,1,4,nca,asb_detected,26,AUC,0.410714
+block,1,4,nca,lev_ge_medium,26,AUC,0.521739
+block,1,4,nca,lev_high,26,AUC,
+block,1,4,nca,level,26,Spearman rho,0.00802572
+block,1,4,nca_layers,As,26,Spearman rho,0.118938
+block,1,4,nca_layers,Pb,26,Spearman rho,0.336525
+block,1,4,nca_layers,CN,26,Spearman rho,-0.0954787
+block,1,4,nca_layers,BaP,26,Spearman rho,0.486388
+block,1,4,nca_layers,TPH,26,Spearman rho,0.0787672
+block,1,4,nca_layers,asb_detected,26,AUC,0.589286
+block,1,4,nca_layers,lev_ge_medium,26,AUC,0.550725
+block,1,4,nca_layers,lev_high,26,AUC,
+block,1,4,nca_layers,level,26,Spearman rho,0.0722315
+block,1,4,nca_seeds,As,26,Spearman rho,0.246613
+block,1,4,nca_seeds,Pb,26,Spearman rho,0.18104
+block,1,4,nca_seeds,CN,26,Spearman rho,-0.101639
+block,1,4,nca_seeds,BaP,26,Spearman rho,0.0749086
+block,1,4,nca_seeds,TPH,26,Spearman rho,0.147907
+block,1,4,nca_seeds,asb_detected,26,AUC,0.505952
+block,1,4,nca_seeds,lev_ge_medium,26,AUC,0.65942
+block,1,4,nca_seeds,lev_high,26,AUC,
+block,1,4,nca_seeds,level,26,Spearman rho,0.176596
+block,1,5,site,As,26,Spearman rho,
+block,1,5,site,Pb,26,Spearman rho,
+block,1,5,site,CN,26,Spearman rho,
+block,1,5,site,BaP,26,Spearman rho,
+block,1,5,site,TPH,26,Spearman rho,
+block,1,5,site,asb_detected,26,AUC,
+block,1,5,site,lev_ge_medium,26,AUC,
+block,1,5,site,lev_high,26,AUC,
+block,1,5,site,level,26,Spearman rho,
+block,1,5,zone,As,26,Spearman rho,-0.154394
+block,1,5,zone,Pb,26,Spearman rho,-0.0232447
+block,1,5,zone,CN,26,Spearman rho,0.366068
+block,1,5,zone,BaP,26,Spearman rho,0.0749136
+block,1,5,zone,TPH,26,Spearman rho,0.291798
+block,1,5,zone,asb_detected,26,AUC,0.455357
+block,1,5,zone,lev_ge_medium,26,AUC,0.8125
+block,1,5,zone,lev_high,26,AUC,0.92
+block,1,5,zone,level,26,Spearman rho,0.323738
+block,1,5,zone_infill,As,26,Spearman rho,-0.238791
+block,1,5,zone_infill,Pb,26,Spearman rho,-0.039374
+block,1,5,zone_infill,CN,26,Spearman rho,0.409125
+block,1,5,zone_infill,BaP,26,Spearman rho,0.0137668
+block,1,5,zone_infill,TPH,26,Spearman rho,0.2907
+block,1,5,zone_infill,asb_detected,26,AUC,0.470238
+block,1,5,zone_infill,lev_ge_medium,26,AUC,0.90625
+block,1,5,zone_infill,lev_high,26,AUC,0.98
+block,1,5,zone_infill,level,26,Spearman rho,0.416857
+block,1,5,voronoi_1nn,As,26,Spearman rho,0.204477
+block,1,5,voronoi_1nn,Pb,26,Spearman rho,0.0973529
+block,1,5,voronoi_1nn,CN,26,Spearman rho,0.41628
+block,1,5,voronoi_1nn,BaP,26,Spearman rho,-0.0214556
+block,1,5,voronoi_1nn,TPH,26,Spearman rho,0.312663
+block,1,5,voronoi_1nn,asb_detected,26,AUC,0.529762
+block,1,5,voronoi_1nn,lev_ge_medium,26,AUC,0.958333
+block,1,5,voronoi_1nn,lev_high,26,AUC,
+block,1,5,voronoi_1nn,level,26,Spearman rho,0.676461
+block,1,5,rule_ca,As,26,Spearman rho,-0.170949
+block,1,5,rule_ca,Pb,26,Spearman rho,0.00239398
+block,1,5,rule_ca,CN,26,Spearman rho,0.182745
+block,1,5,rule_ca,BaP,26,Spearman rho,0.170147
+block,1,5,rule_ca,TPH,26,Spearman rho,0.278282
+block,1,5,rule_ca,asb_detected,26,AUC,0.392857
+block,1,5,rule_ca,lev_ge_medium,26,AUC,0.833333
+block,1,5,rule_ca,lev_high,26,AUC,0.96
+block,1,5,rule_ca,level,26,Spearman rho,0.312851
+block,1,5,rf,As,26,Spearman rho,0.316727
+block,1,5,rf,Pb,26,Spearman rho,-0.119679
+block,1,5,rf,CN,26,Spearman rho,0.45038
+block,1,5,rf,BaP,26,Spearman rho,0.252952
+block,1,5,rf,TPH,26,Spearman rho,0.342857
+block,1,5,rf,asb_detected,26,AUC,0.386905
+block,1,5,rf,lev_ge_medium,26,AUC,0.791667
+block,1,5,rf,lev_high,26,AUC,0.88
+block,1,5,rf,level,26,Spearman rho,0.275871
+block,1,5,nca,As,26,Spearman rho,-0.0236221
+block,1,5,nca,Pb,26,Spearman rho,-0.0495811
+block,1,5,nca,CN,26,Spearman rho,0.338726
+block,1,5,nca,BaP,26,Spearman rho,0.178333
+block,1,5,nca,TPH,26,Spearman rho,0.179983
+block,1,5,nca,asb_detected,26,AUC,0.321429
+block,1,5,nca,lev_ge_medium,26,AUC,0.729167
+block,1,5,nca,lev_high,26,AUC,0.96
+block,1,5,nca,level,26,Spearman rho,0.220401
+block,1,5,nca_layers,As,26,Spearman rho,0.277645
+block,1,5,nca_layers,Pb,26,Spearman rho,0.0253035
+block,1,5,nca_layers,CN,26,Spearman rho,0.525653
+block,1,5,nca_layers,BaP,26,Spearman rho,0.134178
+block,1,5,nca_layers,TPH,26,Spearman rho,0.0680924
+block,1,5,nca_layers,asb_detected,26,AUC,0.422619
+block,1,5,nca_layers,lev_ge_medium,26,AUC,0.645833
+block,1,5,nca_layers,lev_high,26,AUC,0.96
+block,1,5,nca_layers,level,26,Spearman rho,0.164931
+block,1,5,nca_seeds,As,26,Spearman rho,0.144814
+block,1,5,nca_seeds,Pb,26,Spearman rho,0.216105
+block,1,5,nca_seeds,CN,26,Spearman rho,0.33329
+block,1,5,nca_seeds,BaP,26,Spearman rho,0.293343
+block,1,5,nca_seeds,TPH,26,Spearman rho,-0.0372968
+block,1,5,nca_seeds,asb_detected,26,AUC,0.535714
+block,1,5,nca_seeds,lev_ge_medium,26,AUC,0.979167
+block,1,5,nca_seeds,lev_high,26,AUC,1
+block,1,5,nca_seeds,level,26,Spearman rho,0.44376
