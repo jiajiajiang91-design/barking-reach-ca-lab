@@ -1,0 +1,50 @@
+C4SL values used (England Policy Companion Document p.13, final C4SLs; all 18 compared)
+  Arsenic            POSpark      170.0
+  Arsenic            POSresi      79.0
+  Arsenic            commercial   640.0
+  Benzene            POSpark      230.0
+  Benzene            POSresi      140.0
+  Benzene            commercial   98.0
+  Benzo(a)pyrene     POSpark      21.0
+  Benzo(a)pyrene     POSresi      10.0
+  Benzo(a)pyrene     commercial   77.0
+  Cadmium            POSpark      880.0
+  Cadmium            POSresi      220.0
+  Cadmium            commercial   410.0
+  Chromium VI        POSpark      250.0
+  Chromium VI        POSresi      21.0
+  Chromium VI        commercial   49.0
+  Lead               POSpark      1300.0
+  Lead               POSresi      630.0
+  Lead               commercial   2300.0
+
+SOM caveat:
+  C4SL values assume sandy loam with 6% SOM (Policy Companion p.13 note 9).
+  Arup commercial GACs were derived using CLEA 1.07 at 1% SOM (Seg001 p.38).
+  For organic substances (Benzo(a)pyrene, Benzene), 6% SOM C4SLs are less stringent than 1% SOM equivalents.
+
+A085 source-table bug verification:
+  A085 == sum(A063..A084 incl. subtotals) within 1%: 168/169 detected samples.
+  TRUE Total TPH (A073+A084) max: 6300 mg/kg at TP055 2.9 m (A085 prints 18315).
+
+Results by phase/substance:
+  ('P1', 'Arsenic'): 303 numeric results
+  ('P1', 'Benzene'): 303 numeric results
+  ('P1', 'Benzo(a)pyrene'): 303 numeric results
+  ('P1', 'Cadmium'): 303 numeric results
+  ('P1', 'Chromium VI'): 302 numeric results
+  ('P1', 'Lead'): 303 numeric results
+  ('P1', 'Total Cyanide'): 303 numeric results
+  ('P2', 'Arsenic'): 53 numeric results
+  ('P2', 'Benzene'): 53 numeric results
+  ('P2', 'Benzo(a)pyrene'): 53 numeric results
+  ('P2', 'Cadmium'): 53 numeric results
+  ('P2', 'Chromium VI'): 13 numeric results
+  ('P2', 'Lead'): 53 numeric results
+  ('P2', 'Total Cyanide'): 53 numeric results
+
+Asbestos:
+  A004 n=72 det=72 strata=(MG=72) Amosite=12; Amosite &=1; Chrysotile=41; Chrysotile &=1; Chrysotile & Amosite=5; Chrysotile & Amosite & Crocidolite=2; Chrysotile & Anthophyllite=1; Chrysotile & Crocidolite=3; Chrysotile & Crocidolite & Amosite=1; Chrysotile,=1; Chrysotile- Loose Fibres=1; Chrysotile- Loose Fibrous Debris=1; Crocidolite=2
+  A005 n=164 det=72 strata=(MG=164) Detected=72; Not-detected=92
+  A006 n=72 det=32 strata=(MG=72) detected=32; below_lod(<0.001)=40; >0.001%=29; >0.01%=13; >0.1%=9
+  A007 n=72 det=32 strata=(MG=72) detected=32; below_lod(<0.001)=40; >0.001%=29; >0.01%=13; >0.1%=9

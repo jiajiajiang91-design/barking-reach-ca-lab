@@ -1,0 +1,41 @@
+sheet,drawing_no,title,n_labels,n_symbols_matched,labels_subset_of_symbols,in_labels_not_in_symbols,in_symbols_not_in_labels
+GW_S2p01,10,Ammoniacal nitrogen: / Made Ground / Round 1,8,8,True,BH036A,BH036
+GW_S2p02,11,Ammoniacal nitrogen: / Alluvium / Round 2,6,4,False,BH002 BH009,
+GW_S2p03,12,Ammoniacal nitrogen: / RTD / Round 1,15,14,False,BH026,
+GW_S2p04,13,Ammoniacal nitrogen: / Thanet Formation / Round 1,5,5,True,,
+GW_S2p05,14,Ammoniacal nitrogen: / Thanet Formation / Round 2,5,5,True,,
+GW_S2p06,15,Ammoniacal nitrogen: / Chalk / Round 2,5,5,True,,
+GW_S2p07,16,Cyanide: / Made Ground / Round 1,6,8,True,,BH004 BH036
+GW_S2p08,17,Cyanide: / RTD / Round 1,10,15,True,,BH005 BH006 BH012 BH039 BH044
+GW_S2p09,18,Cyanide: / RTD / Round 2,8,15,True,,BH005 BH006 BH012 BH014 BH021 BH039 BH044
+GW_S2p10,19,Cyanide: / RTD / Round 3,6,15,True,,BH012 BH014 BH019 BH021 BH031 BH039 BH042 BH044 BH046
+GW_S2p11,20,Cyanide: / Thanet Formation / Round 1,1,5,True,,BH007 BH015 BH024 BH041
+GW_S2p12,21,Cyanide: / Thanet Formation / Round 2,1,5,True,,BH007 BH015 BH024 BH041
+GW_S2p13,22,Cyanide: / Thanet Formation / Round 3,1,5,True,,BH007 BH015 BH024 BH041
+GW_S2p14,23,Cyanide: / Chalk / Round 1,2,3,False,BH051,BH008 BH018
+GW_S2p15,24,Total phenol: / Made Ground / Round 1,2,8,True,,BH004 BH036 BH037 BH043 BH048 BH050
+GW_S2p16,25,Total phenol: / RTD / Round 1,10,14,False,BH026,BH005 BH006 BH011 BH012 BH021
+GW_S2p17,26,Total phenol: / RTD / Round 2,2,14,True,,BH005 BH006 BH011 BH012 BH014 BH019 BH021 BH031 BH039 BH042 BH044 BH045
+GW_S3p01,27,Total phenol: / RTD / Round 3,4,14,True,,BH005 BH006 BH011 BH012 BH014 BH019 BH021 BH031 BH045 BH046
+GW_S3p02,28,Total phenol: / Thanet Formation / Round 1,4,5,True,,BH041
+GW_S3p03,29,Total phenol: / Thanet Formation / Round 2,1,5,True,,BH015 BH024 BH038 BH041
+GW_S3p04,30,Total phenol: / Thanet Formation / Round 3,2,5,True,,BH007 BH015 BH038
+GW_S3p05,31,Total phenol: / Chalk / Round 1,2,5,True,,BH018 BH051 BH052
+GW_S3p06,32,Total phenol: / Chalk / Round 2,1,5,True,,BH008 BH018 BH051 BH052
+GW_S3p07,33,Total phenol: / Chalk / Round 3,3,5,True,,BH008 BH025
+GW_S3p08,34,,8,8,True,BH036A,BH036
+GW_S3p09,35,,11,8,False,BH002 BH009 BH027,
+GW_S3p10,36,,15,14,False,BH026,
+GW_S3p11,37,,5,5,True,,
+GW_S3p12,38,,6,8,True,BH036A,BH030 BH036 BH050
+GW_S3p13,39,,14,14,False,BH026,BH046
+GW_S3p14,40,,7,8,True,BH036A,BH030 BH036
+GW_S3p15,41,,8,8,True,BH036A,BH036
+GW_S3p16,42,,15,14,False,BH026,
+GW_S4p01,43,,5,4,False,BH025,
+GW_S4p02,44,,4,8,True,BH036A,BH036 BH037 BH043 BH048 BH050
+GW_S4p03,45,,7,8,True,BH036A,BH030 BH036
+GW_S4p04,46,,11,7,False,BH002 BH009 BH027 BH028,
+GW_S4p05,47,,15,14,False,BH026,
+GW_S4p06,48,,4,4,True,,
+GW_S4p07,49,,5,3,False,BH008 BH025,

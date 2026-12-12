@@ -1,0 +1,315 @@
+start 2026-12-11 06:29:18
+python 3.14.0 (C:\Users\jiang\AppData\Local\Python\pythoncore-3.14-64\python.exe)
+pypdf 6.12.1
+platform Windows-11-10.0.26300-SP0
+
+--- 01_parse_phase1.py (exit 0, 6.0s) ---
+source: GCRA_InitialRemediationStrategy_Seg005.pdf pages 28-63
+blocks: 12; sample columns: 304; distinct hole IDs: 122
+strata counts: {'MG': 167, 'ALV': 49, 'PEAT': 32, 'RTD': 27, 'LMBE': 13, 'TS': 12, 'CHALK': 4}
+table rows: 269: determinand rows (have a unit) 254, unit-less rows with sample cells 3, headings 12
+long-format rows written (cells with a result, '-' and blanks excluded): 29162
+non-numeric results kept as text: 251
+log messages: 3
+
+--- 02_checksum_phase1.py (exit 0, 0.1s) ---
+determinand rows checked: 257
+match (all available comparisons agree): 194
+mismatch: 59 (explained by E1-E3: 58; unexplained: 1)
+no printed statistics to compare: 4
+
+mismatches:
+  A001 Stone Content [%] mismatch_unexplained failed=max | LOD printed - / parsed 1 out of 304 | GAC printed - / parsed  | min < 0.1 / < 0.1 | max < 0.1 / 25 | unexplained max: parsed maximum 25 at BH053 11.5 m (sample col 275, p58); printed max < 0.1
+  A042 Chromium (hexavalent) [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 302 out of 302 / parsed 1 out of 302 | GAC printed 0 out of 302 / parsed 0 out of 302 | min < 1.2 or < 4.0 / < 1.2 | max 1.3 / 1.3 | E3 n_above_lod: printed min is '<' but printed n above LOD = n tested (source table internally inconsistent)
+  A045 Lead (aqua regia extractable) [mg/kg] mismatch_explained failed=n_above_lod;n_above_gac | LOD printed 303 out of 303 / parsed 302 out of 303 | GAC printed 17 out of 303 / parsed 16 out of 303 | min < 1 / < 1 | max 18000 / 18000 | E3 n_above_lod: printed min is '<' but printed n above LOD = n tested (source table internally inconsistent) | E2 n_above_gac: printed count equals parsed count of results >= GAC; result(s) equal to GAC: TP053 2.8 m = 2300
+  B008 Chloromethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B009 Chloroethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B010 Bromomethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B011 Vinyl Chloride [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B012 Trichlorofluoromethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B013 1,1-Dichloroethene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B014 1,1,2-Trichloro 1,2,2-Trifluoroethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B015 Cis-1,2-dichloroethene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B016 MTBE (Methyl Tertiary Butyl Ether) [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B017 1,1-Dichloroethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B018 2,2-Dichloropropane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B019 Trichloromethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B020 1,1,1-Trichloroethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B021 1,2-Dichloroethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B022 1,1-Dichloropropene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B023 Trans-1,2-dichloroethene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B024 Benzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B025 Tetrachloromethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B026 1,2-Dichloropropane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B027 Trichloroethene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B028 Dibromomethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B029 Bromodichloromethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B030 Cis-1,3-dichloropropene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B031 Trans-1,3-dichloropropene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B032 Toluene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 3 out of 70 / parsed 1 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max 0.022 / 0.022 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B033 1,1,2-Trichloroethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B034 1,3-Dichloropropane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B035 Dibromochloromethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B036 Tetrachloroethene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B037 1,2-Dibromoethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B038 Chlorobenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B039 1,1,1,2-Tetrachloroethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B040 Ethylbenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 3 out of 70 / parsed 1 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max 0.74 / 0.74 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B041 p & m-Xylene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 4 out of 70 / parsed 2 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max 0.72 / 0.72 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B042 Styrene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B043 Tribromomethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B044 o-Xylene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 4 out of 70 / parsed 2 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max 0.43 / 0.43 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B045 1,1,2,2-Tetrachloroethane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B046 Isopropylbenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 3 out of 70 / parsed 1 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max 0.15 / 0.15 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B047 Bromobenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B048 n-Propylbenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 4 out of 70 / parsed 2 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max 0.038 / 0.038 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B049 2-Chlorotoluene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B050 4-Chlorotoluene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B051 1,3,5-Trimethylbenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 4 out of 70 / parsed 2 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max 0.26 / 0.26 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B052 tert-Butylbenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B053 1,2,4-Trimethylbenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 5 out of 70 / parsed 3 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max 0.98 / 0.98 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B054 sec-Butylbenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B055 1,3-Dichlorobenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B056 p-Isopropyltoluene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 3 out of 70 / parsed 1 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max 0.067 / 0.067 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B057 1,2-Dichlorobenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B058 1,4-Dichlorobenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B059 Butylbenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B060 1,2-Dibromo-3-chloropropane [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed - / parsed  | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B061 1,2,4-Trichlorobenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B062 Hexachlorobutadiene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+  B063 1,2,3-Trichlorobenzene [mg/kg] mismatch_explained failed=n_above_lod | LOD printed 2 out of 70 / parsed 0 out of 70 | GAC printed 0 out of 70 / parsed 0 out of 70 | min < 0.0010 / < 0.001 | max < 0.0010 / < 1 | E1 n_above_lod: 2 results reported at a raised limit (< 1) counted as detections in the source
+
+rows with no printed statistics:
+  A004 Asbestos in Soil Screen / Identification Name [Type] parsed n=0 out of 72
+  A059 TIC [] parsed n=0 out of 3
+  C038 PCBs by GC-MS [] parsed n=0 out of 0
+  C046 Total PCBs by GC-MS [] parsed n=0 out of 0
+
+--- 03_phase1_second_route.py (exit 0, 5.5s) ---
+determinand rows: 257
+rows fully compared over all 304 sample columns with zero disagreement: 255
+result cells compared: 29087; disagreements: 0
+rows with at least one block not comparable by route 2: 2
+
+focus determinands (route 1 results / compared / agree / disagree / columns not comparable):
+  A005 [] Asbestos in Soil: 164 / 164 / 164 / 0 / 0
+  A010 [General Inorganics] Total Cyanide: 303 / 303 / 303 / 0 / 0
+  A030 [Speciated PAHs] Benzo(a)pyrene: 303 / 303 / 303 / 0 / 0
+  A038 [Heavy Metals / Metalloids] Arsenic (aqua regia extractable): 303 / 303 / 303 / 0 / 0
+  A045 [Heavy Metals / Metalloids] Lead (aqua regia extractable): 303 / 303 / 303 / 0 / 0
+  A052 [Monoaromatics & Oxygenates] Benzene: 303 / 303 / 303 / 0 / 0
+  A063 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC5 - EC6: 303 / 303 / 303 / 0 / 0
+  A064 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC6 - EC8: 303 / 303 / 303 / 0 / 0
+  A065 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC8 - EC10: 303 / 303 / 303 / 0 / 0
+  A066 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC10 - EC12: 303 / 303 / 303 / 0 / 0
+  A067 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC12 - EC16: 303 / 303 / 303 / 0 / 0
+  A068 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC16 - EC21: 303 / 303 / 303 / 0 / 0
+  A069 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC21 - EC35: 303 / 303 / 303 / 0 / 0
+  A070 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC35 - EC40: 5 / 5 / 5 / 0 / 0
+  A071 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic > EC35 - EC44: 303 / 303 / 303 / 0 / 0
+  A072 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic (EC5 - EC35): 303 / 303 / 303 / 0 / 0
+  A073 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic (EC5 - EC44): 303 / 303 / 303 / 0 / 0
+  A074 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC5 - EC7: 303 / 303 / 303 / 0 / 0
+  A075 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC7 - EC8: 303 / 303 / 303 / 0 / 0
+  A076 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC8 - EC10: 303 / 303 / 303 / 0 / 0
+  A077 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC10 - EC12: 303 / 303 / 303 / 0 / 0
+  A078 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC12 - EC16: 303 / 303 / 303 / 0 / 0
+  A079 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC16 - EC21: 303 / 303 / 303 / 0 / 0
+  A080 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC21 - EC35: 303 / 303 / 303 / 0 / 0
+  A081 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC35 - EC40: 5 / 5 / 5 / 0 / 0
+  A082 [Petroleum Hydrocarbons] TPH-CWG - Aromatic > EC35 - EC44: 303 / 303 / 303 / 0 / 0
+  A083 [Petroleum Hydrocarbons] TPH-CWG - Aromatic (EC5 - EC35): 303 / 303 / 303 / 0 / 0
+  A084 [Petroleum Hydrocarbons] TPH-CWG - Aromatic (EC5 - EC44): 303 / 303 / 303 / 0 / 0
+  A085 [Petroleum Hydrocarbons] Total TPH - Aliphatic and Aromatic: 303 / 303 / 303 / 0 / 0
+  B024 [VOCs] Benzene: 70 / 70 / 70 / 0 / 0
+  C020 [SVOCs] Benzo(a)pyrene: 70 / 70 / 70 / 0 / 0
+
+rows not fully comparable by route 2:
+  A004 Asbestos in Soil Screen / Identification Name: 180 sample columns (pages 28,31,34,37,40,43,46)
+  A059 TIC: 27 sample columns (pages 34)
+
+notes:
+
+disagreements:
+... notes: 0 disagreements: 0
+
+--- 04_parse_phase2.py (exit 0, 21.0s) ---
+sample blocks: 53; distinct hole IDs: 18
+determinand rows: 2159
+recalculation check (entered x factor x moisture = compound conc.): {'na': 52, 'ok': 2107}
+rows per sample: {44: 13, 40: 10, 39: 26, 38: 1, 45: 3}
+units: {'pH': 52, 'mg/kg': 2107}
+rows whose printed name is not in the PLAIN mapping: 0
+log messages: 0
+
+--- 05_phase2_holes_coverage.py (exit 0, 36.0s) ---
+   p63: BH060C paired by order only: ID line is 23.5 pt from the coordinate line (merged table cell)
+1. COORDINATES (Delta-Simons Table 1)
+   holes with coordinates: 22: BH054, BH055, BH056, BH057, BH058, BH059, BH060, BH060A, BH060B, BH060C, BH061, BH062, BH063, BH064, BH065, BH066, BH067, BH068A, BH068, BH069, BH070A, BH070
+   known check value BH054 ('549021.007', '182745.298'): CONFIRMED
+   known check value BH065 ('548964.38', '182199.74'): CONFIRMED
+   known check value BH057 ('549090.272', '182627.738'): CONFIRMED
+   sampled holes without coordinates: none
+   identical coordinates as printed for ['BH068A', 'BH068']: ('549212.94', '182292.138')
+   identical coordinates as printed for ['BH070A', 'BH070']: ('549202.127', '182200.539')
+
+2. SAMPLE LIST (HazWasteOnline 'Job summary' index vs parsed sample blocks)
+   index rows: 53; parsed sample blocks: 53
+   (sample name, depth) pairs identical in both: True
+   classification in index: {'Non Hazardous': 50, 'Hazardous': 3}; in blocks: {'Non Hazardous Waste': 50, 'Hazardous Waste': 3}
+
+3. COVERAGE of the Phase 1 screening-table rows by the Phase 2 HazWasteOnline data
+   Phase 1 rows: 257; present in Phase 2: 47; absent: 210
+   (no group: sample properties and asbestos): present 0, absent 7
+   General Inorganics: present 2, absent 4
+   Total Phenols: present 1, absent 0
+   Speciated PAHs: present 16, absent 0
+   Total PAH: present 0, absent 1
+   Heavy Metals / Metalloids: present 14, absent 0
+   Monoaromatics & Oxygenates: present 6, absent 0
+   Petroleum Hydrocarbons: present 1, absent 31
+   Miscellaneous Organics: present 0, absent 1
+   VOCs: present 5, absent 51
+   SVOCs: present 2, absent 53
+   PCBs: present 0, absent 23
+   PFAS Suite 3: present 0, absent 39
+   present rows with equivalence 'approximate':
+     A016 Total Phenols (monohydric)  <-  phenol
+     A040 Boron (water soluble)  <-  boron
+     A043 Chromium (aqua regia extractable)  <-  chromium in chromium(III) compounds
+     A055 p & m-xylene  <-  xylene
+     A056 o-xylene  <-  xylene
+     A085 Total TPH - Aliphatic and Aromatic  <-  TPH (C6 to C40) petroleum group
+     B017 1,1-Dichloroethane  <-  1,1-dichloroethane and 1,2-dichloroethane (combined)
+     B021 1,2-Dichloroethane  <-  1,1-dichloroethane and 1,2-dichloroethane (combined)
+   absent rows in the groups General Inorganics / Heavy Metals / Monoaromatics / Petroleum Hydrocarbons and the asbestos rows:
+     A004 Asbestos in Soil Screen / Identification Name
+     A005 Asbestos in Soil
+     A006 Asbestos Quantification (Stage 2)
+     A007 Asbestos Quantification Total
+     A011 Complex Cyanide
+     A012 Free Cyanide
+     A013 Thiocyanate as SCN
+     A014 Total Organic Carbon (TOC)
+     A059 TIC
+     A060 Mineral Oil (C10 - C40)
+     A061 Petroleum Range Organics (C6 - C10)
+     A062 TPH C10 - C40
+     A063 TPH-CWG - Aliphatic >EC5 - EC6
+     A064 TPH-CWG - Aliphatic >EC6 - EC8
+     A065 TPH-CWG - Aliphatic >EC8 - EC10
+     A066 TPH-CWG - Aliphatic >EC10 - EC12
+     A067 TPH-CWG - Aliphatic >EC12 - EC16
+     A068 TPH-CWG - Aliphatic >EC16 - EC21
+     A069 TPH-CWG - Aliphatic >EC21 - EC35
+     A070 TPH-CWG - Aliphatic >EC35 - EC40
+     A071 TPH-CWG - Aliphatic > EC35 - EC44
+     A072 TPH-CWG - Aliphatic (EC5 - EC35)
+     A073 TPH-CWG - Aliphatic (EC5 - EC44)
+     A074 TPH-CWG - Aromatic >EC5 - EC7
+     A075 TPH-CWG - Aromatic >EC7 - EC8
+     A076 TPH-CWG - Aromatic >EC8 - EC10
+     A077 TPH-CWG - Aromatic >EC10 - EC12
+     A078 TPH-CWG - Aromatic >EC12 - EC16
+     A079 TPH-CWG - Aromatic >EC16 - EC21
+     A080 TPH-CWG - Aromatic >EC21 - EC35
+     A081 TPH-CWG - Aromatic >EC35 - EC40
+     A082 TPH-CWG - Aromatic > EC35 - EC44
+     A083 TPH-CWG - Aromatic (EC5 - EC35)
+     A084 TPH-CWG - Aromatic (EC5 - EC44)
+     A086 TPH (C8 - C10)
+     B001 TPH (C5 - C10)
+     B002 TPH (C8 - C40)
+     B003 TPH (C35 - C40)
+     B004 TPH (C10 - C25)
+   Phase 2 determinand counts (samples with the determinand / all 53):
+     1,1- and 1,2-dichloroethane (combined) 53; MTBE 53; TPH C6-C40 (single total) 53; acenaphthene 53; acenaphthylene 53; anthracene 53; antimony 53; arsenic 53; benzene 53; benzo(a)anthracene 53; benzo(a)pyrene 53; benzo(b)fluoranthene 53; benzo(ghi)perylene 53; benzo(k)fluoranthene 53; beryllium 53; boron 53; cadmium 53; chromium (III) 53; chromium (VI) 13; chrysene 53; copper 53; cyanide (total, see README) 53; dibenz(a,h)anthracene 53; dibenzofuran 16; ethylbenzene 53; fluoranthene 53; fluorene 53; hexachlorobenzene 16; indeno(1,2,3-cd)pyrene 53; lead 53; mercury 53; naphthalene 53; nickel 53; pH 52; phenanthrene 53; phenol 53; pyrene 53; selenium 53; tetrachloromethane 16; toluene 53; trichloroethene 16; vanadium 53; vinyl chloride 16; xylene (total) 53; zinc 53
+
+4. CROSS-CHECK against the Phase 2 main text (Phase2_GCRA_p0001-0100.pdf)
+   '53 samples were tested for a range of inorganics' found on PDF page(s) [21]; parsed sample blocks = 53
+   '560mg/l at BH068' / '220mg/l at BH070A' found on PDF page(s) [21] (the text prints the unit as mg/l; Table 7 heads the column mg/kg)
+   parsed cyanide: BH068 4.3 m = 560; BH070A[3] 2.5 m = 220; all parsed cyanide results above 168 mg/kg: [('BH068', '4.3', '560'), ('BH070A[3]', '2.5', '220')]
+   Table 7 line 'Total cyanide MG 168 560 53 2' found on PDF page(s) [22]
+   parsed arsenic maximum: (630.0, 'BH070', '3.2'); the figure '630' appears in the main text on PDF page(s) []
+   parsed lead maximum: (1700.0, 'BH070', '3.2'); the figure '1,700' or '1700' appears in the main text on PDF page(s) []
+   strata split quoted in the main text: 'of these 41 were from the Made Ground, ten were from Alluvium and two were from peat' found on PDF page(s) [21]
+   NOTE: the HazWasteOnline blocks do not state the stratum of a sample, so the 41 / 10 / 2 split cannot be reproduced at sample level from the machine-readable data.
+
+--- 06_crosscheck_phase1_main_text.py (exit 0, 0.5s) ---
+confirmed    | Table 11 cyanide, Made Ground: maximum | printed 900 | parsed 900
+DIFFERENT    | Table 11 cyanide, Made Ground: number tested | printed 165 | parsed 166
+confirmed    | Table 11 cyanide, Made Ground: number above criteria | printed 11 | parsed 11 (>) / 11 (>=)
+confirmed    | Table 12 arsenic, Made Ground: maximum | printed 14,000 | parsed 14000
+confirmed    | Table 12 arsenic, Made Ground: number tested | printed 166 | parsed 166
+confirmed    | Table 12 arsenic, Made Ground: number above criteria | printed 12 | parsed 12 (>) / 12 (>=)
+confirmed    | Text 5.2.2 arsenic, Made Ground: samples above criterion | printed 12 | parsed 12 (>) / 12 (>=)
+see note: TP064(1) and TP064(2) are separate IDs in the table | Text 5.2.2 arsenic: holes with a Made Ground sample above 635 (text says 'eight') | printed eight | parsed 10 hole IDs as printed in the table header
+confirmed    | Table 12 arsenic, Alluvium (table strata ALV + PEAT): maximum | printed 2,300 | parsed 2300
+DIFFERENT    | Table 12 arsenic, Alluvium (table strata ALV + PEAT): number tested | printed 80 | parsed 81
+confirmed    | Table 12 arsenic, Alluvium (table strata ALV + PEAT): number above criteria | printed 1 | parsed 1 (>) / 1 (>=)
+information only | Table 12 arsenic, Alluvium: number tested if only strata code ALV is used | printed 80 | parsed 49
+confirmed    | Table 12 lead, Made Ground: maximum | printed 18,000 | parsed 18000
+confirmed    | Table 12 lead, Made Ground: number tested | printed 166 | parsed 166
+confirmed only if results equal to the criterion are counted (>=) | Table 12 lead, Made Ground: number above criteria | printed 17 | parsed 16 (>) / 17 (>=)
+confirmed only if results equal to the criterion are counted (>=) | Text 5.2.2 lead, Made Ground: samples above criterion | printed 17 | parsed 16 (>) / 17 (>=)
+DIFFERENT    | Text 5.2.2 lead, Made Ground: holes | printed 13 | parsed 14 (>) / 14 (>=)
+confirmed    | Table 13 Benzo(a)anthracene, Made Ground: maximum | printed 170 | parsed 170
+confirmed    | Table 13 Benzo(a)anthracene, Made Ground: number tested | printed 167 | parsed 167
+confirmed    | Table 13 Benzo(a)anthracene, Made Ground: number above criteria | printed 1 | parsed 1 (>) / 1 (>=)
+confirmed    | Table 13 Benzo(b)fluoranthene, Made Ground: maximum | printed 170 | parsed 170
+confirmed    | Table 13 Benzo(b)fluoranthene, Made Ground: number tested | printed 167 | parsed 167
+confirmed    | Table 13 Benzo(b)fluoranthene, Made Ground: number above criteria | printed 3 | parsed 3 (>) / 3 (>=)
+confirmed    | Table 13 Benzo(a)pyrene, Made Ground: maximum | printed 130 | parsed 130
+confirmed    | Table 13 Benzo(a)pyrene, Made Ground: number tested | printed 167 | parsed 167
+confirmed    | Table 13 Benzo(a)pyrene, Made Ground: number above criteria | printed 3 | parsed 3 (>) / 3 (>=)
+confirmed    | Table 13 Di-benzo(a,h)anthracene, Made Ground: maximum | printed 18 | parsed 18
+confirmed    | Table 13 Di-benzo(a,h)anthracene, Made Ground: number tested | printed 167 | parsed 167
+confirmed    | Table 13 Di-benzo(a,h)anthracene, Made Ground: number above criteria | printed 4 | parsed 4 (>) / 4 (>=)
+confirmed    | Table 13 PCB congener 118, Made Ground (both PCB suites pooled): maximum | printed 0.025 | parsed 0.025
+confirmed    | Table 13 PCB congener 118, Made Ground (both PCB suites pooled): number tested | printed 45 | parsed 45
+confirmed    | Table 13 PCB congener 118, Made Ground (both PCB suites pooled): number above criteria | printed 9 | parsed 9 (>) / 9 (>=)
+confirmed    | Table 13 PCB congener 118, Alluvium (ALV + PEAT) (both PCB suites pooled): maximum | printed 0.008 | parsed 0.008
+DIFFERENT    | Table 13 PCB congener 118, Alluvium (ALV + PEAT) (both PCB suites pooled): number tested | printed 10 | parsed 11
+confirmed    | Table 13 PCB congener 118, Alluvium (ALV + PEAT) (both PCB suites pooled): number above criteria | printed 1 | parsed 1 (>) / 1 (>=)
+confirmed    | Text 5.2.5 asbestos detected in % of Made Ground samples: percent detected | printed 44 | parsed 44
+DIFFERENT    | Table 16 asbestos, Made Ground number tested: number tested | printed 183 | parsed 164
+confirmed    | Table 16 asbestos, Made Ground number tested: percent detected | printed 44 | parsed 44
+information only | Asbestos screen, Made Ground: parsed detected / screened | printed  | parsed 72 / 164 = 43.9%
+confirmed    | Asbestos screen, all strata: parsed detected / screened (table prints '72 out of 164') | printed 72 out of 164 | parsed 72 out of 164
+DIFFERENT: only in Table 15 []; only in the Appendix F1 table [0.012] | Table 15 asbestos quantification values over 0.01% (numeric values; one further Table 15 entry is 'Bulk') | printed 1.53; 1.375; 0.712; 0.658; 0.381; 0.345; 0.308; 0.194; 0.18; 0.029; 0.026; 0.015 | parsed 1.53; 1.38; 0.712; 0.658; 0.381; 0.345; 0.308; 0.194; 0.18; 0.029; 0.026; 0.015; 0.012
+information only | Table 15: locations of parsed values over 0.01% | printed  | parsed TP052 2.8 m = 1.53; BH026 0.9 m = 1.38; TP047 2.1 m = 0.712; BH051 0.35 m = 0.658; BH050 1.4 m = 0.381; BH034 2.5 m = 0.345; TP060(1) 0.55 m = 0.308; BH050 4.5 m = 0.194; TP065(1) 0.6 m = 0.18; TP041 1.5 m = 0.029; TP053 1.1 m = 0.026; BH014 1.1 m = 0.015; BH021 0.9 m = 0.012
+confirmed    | Sample columns in the table | printed 304 (expected by the brief) | parsed 304
+information only | Distinct hole IDs in the table header | printed about 122 (expected by the brief) | parsed 122
+information only | Arsenic >= 10,000 mg/kg (text: BH036 and BH036A up to 14,000) | printed BH036 / BH036A up to 14,000 | parsed BH036 0.9 m = 10000; BH036A 1.5 m = 14000
+confirmed    | Lead > 10,000 mg/kg (text: 'The only locations with lead above 10,000mg/kg were BH036A and TP006') | printed BH036A and TP006 | parsed BH036A 1.5 m = 14000; TP006 0.8 m = 18000
+
+--- 07_c4sl_values.py (exit 0, 3.1s) ---
+final C4SLs (policy companion document, PDF page 13):
+  Arsenic: commercial 640, POSresi (POS 1) 79, POSpark (POS 2) 170 mg/kg
+  Benzene: commercial 98, POSresi (POS 1) 140, POSpark (POS 2) 230 mg/kg
+  Benzo(a)pyrene: commercial 77, POSresi (POS 1) 10, POSpark (POS 2) 21 mg/kg
+  Cadmium: commercial 410, POSresi (POS 1) 220, POSpark (POS 2) 880 mg/kg
+  Chromium VI: commercial 49, POSresi (POS 1) 21, POSpark (POS 2) 250 mg/kg
+  Lead: commercial 2300, POSresi (POS 1) 630, POSpark (POS 2) 1300 mg/kg
+erratum entries that concern the same quantity as a final C4SL:
+  Arsenic POSpark: erratum 170 / policy 170 -> agree
+  Benzo(a)pyrene commercial: erratum 77 / policy 77 -> agree
+  Chromium VI POSresi: erratum 21 / policy 21 -> agree
+  Lead commercial: erratum 2200 / 2300 / 2700 / policy 2300 -> agree
+values written: 43; conditions written: 21
+
+--- 08_compare_standards.py (exit 0, 0.2s) ---
+C4SL lookup: 18 values (all 18 compared)
+sample-level rows: 2451
+exceedance_holes rows: 116
+summary rows: 75
+TPH+BTEX rows: 33
+A085 triple-count bug verified: 168/169 detected samples
+TRUE Total TPH (A073+A084) max: 6300 mg/kg (TP055 2.9 m)
+asbestos A006/A007: detected=32; below_lod(<0.001)=40; >0.001%=29; >0.01%=13; >0.1%=9
+
+--- 09_spot_checks.py (exit 0, 25.6s) ---
+checks: 60  match: 60  no match: 0
+  digest: 40/40  c4sl: 10/10  p1_raw: 10/10
+
+end 2026-12-11 06:30:56

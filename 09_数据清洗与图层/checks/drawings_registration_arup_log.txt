@@ -1,0 +1,16 @@
+reference: 255788_AdditionalGI_Buildings.pdf p6, boundary vertices 42 ; 18 Route D fit 'similarity' RMSE 0.107 m on 16 control points
+boundary polygon area: 17.53 ha (Arup states 17.9 ha)
+boundary page coordinates identical (<0.002 pt) on D03, D04, D05, D07, D08, D09, D10 -> one map frame
+frame_1to3000 (D04): similarity RMSE 0.1287 m, max 0.2139 m, scale 1.058814 m/pt (nominal 1.058333), rotation -0.0040 deg; affine RMSE 0.1274 m
+frame_1to4250 (D06): similarity RMSE 0.1448 m, max 0.2570 m, scale 1.499893 m/pt (nominal 1.499306), rotation -0.0055 deg; affine RMSE 0.1405 m
+note: these residuals only show that the boundary polyline has the same shape on both drawings; the absolute accuracy is inherited from the 18 Route D registration (RMSE 0.107 m) plus the checks below.
+
+Drawing 3: marker symbols in the map frame: 95 ; hole labels: 95
+label - marker centre offset (pt): median [0.023 6.055] ; labels within 0.5 pt of that offset: 88 of 95; max 18.17 pt
+labels displaced from the standard offset (paired with the nearest marker, flagged): [('EP14', 9.7), ('EC39C', 10.2), ('EB26A', 5.0), ('PB2', 18.1), ('EB27', 10.3), ('BH6', 8.8), ('EB20', 18.2)]
+holes matched by name to BGS '± METRE' rows: 39 of 95 symbols; with a displaced label (left out of the statistics): 5
+  dE mean -0.29 m, dN mean 0.89 m; RMSE 1.64 m; median 1.06 m; p90 2.70 m; max 3.59 m (EB11)
+  holes off by more than 5 m: 0 []
+  without those: n 34, dE mean -0.29, dN mean 0.89, RMSE 1.64 m
+
+grid cell centres inside the registered boundary: 6843 of 6843 (100.0 %)

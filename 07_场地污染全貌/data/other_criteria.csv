@@ -1,0 +1,6 @@
+indicator,determinand_regex,value,unit,basis,source
+Total cyanide,^Total Cyanide$,168,mg/kg,Arup commercial GAC (acute; free cyanide),Arup GCRA Seg001 p.39; 16/A_Arup两份报告正文摘录.md
+Benzo(a)anthracene,^Benzo\(a\)anthracene$,167,mg/kg,Arup commercial GAC,Arup GCRA Seg001 p.41
+Benzo(b)fluoranthene,^Benzo\(b\)fluoranthene$,44.3,mg/kg,Arup commercial GAC,Arup GCRA Seg001 p.41
+"Dibenz(a,h)anthracene","^Di-benzo\(a,h\)anthracene$",3.53,mg/kg,Arup commercial GAC,Arup GCRA Seg001 p.41
+PCB 118,^PCB Congener 118$,0.00017,mg/kg,Arup commercial GAC,Arup GCRA Seg001 p.41

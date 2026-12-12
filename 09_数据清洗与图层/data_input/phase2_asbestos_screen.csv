@@ -1,0 +1,59 @@
+hole_id,depth_m,stratum_printed,date_sampled,asbestos_screen_printed,asbestos_type_printed,asbestos_quant_printed,tph_aliphatic_total_printed,tph_aromatic_total_printed,source_file,source_page,note
+ACMW1,0,On Surface,24/01/22,Not-detected,,,,,Phase2_GCRA_p0601-0700.pdf,87,"Sample Ref=1 (suspected ACM); suspected-ACM column, not one of the 53 soil samples; metals/TPH cells blank"
+ACMW2,0,On Surface,24/01/22,Not-detected,,,,,Phase2_GCRA_p0601-0700.pdf,87,"Sample Ref=1 (suspected ACM); suspected-ACM column, not one of the 53 soil samples; metals/TPH cells blank"
+BH056,0.3,MADE GROUND (GRANULAR),26/01/22,Not-detected,,,,,Phase2_GCRA_p0601-0700.pdf,87,"Sample Ref=1 (suspected ACM); suspected-ACM column, not one of the 53 soil samples; metals/TPH cells blank"
+BH066,0.6,MADE GROUND (GRANULAR),24/01/22,Not-detected,,,,,Phase2_GCRA_p0601-0700.pdf,87,"Sample Ref=5 (suspected ACM); suspected-ACM column, not one of the 53 soil samples; metals/TPH cells blank"
+BH069,1.8,MADE GROUND (GRANULAR),27/01/22,Not-detected,,,,,Phase2_GCRA_p0601-0700.pdf,87,"Sample Ref=1 (suspected ACM); suspected-ACM column, not one of the 53 soil samples; metals/TPH cells blank"
+BH054,1.1,MADE GROUND (GRANULAR),02/02/22,Not-detected,,,120,280,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; Aliphatic EC5-EC35=80; Aromatic EC5-EC35=240; Arsenic=13
+BH055,0.7,MADE GROUND (GRANULAR),01/02/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=12
+BH055,1,MADE GROUND (GRANULAR),01/02/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=2; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=18
+BH056,0.7,MADE GROUND (GRANULAR),26/01/22,Not-detected,,,<10,34,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=34; Arsenic=9.1
+BH056,1,MADE GROUND (COHESIVE),26/01/22,Not-detected,,,<10,85,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=2; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=85; Arsenic=15
+BH056,1.3,MADE GROUND (COHESIVE),26/01/22,Detected,Chrysotile,<0.001,<10,72,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=3; ACM types row=Loose Fibres; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=72; Arsenic=16
+BH057,1.2,MADE GROUND (GRANULAR),02/02/22,Detected,Chrysotile,<0.001,130,130,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; ACM types row=Loose Fibres; Aliphatic EC5-EC35=94; Aromatic EC5-EC35=91; Arsenic=34
+BH057,2.2,MADE GROUND (GRANULAR),02/02/22,Detected,Chrysotile,<0.001,310,210,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=2; ACM types row=Loose Fibres; Aliphatic EC5-EC35=230; Aromatic EC5-EC35=150; Arsenic=35
+BH058,0.7,MADE GROUND (GRANULAR),01/02/22,Detected,Chrysotile,<0.001,290,430,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; ACM types row=Loose Fibres; Aliphatic EC5-EC35=160; Aromatic EC5-EC35=240; Arsenic=19
+BH058,1.2,MADE GROUND (GRANULAR),01/02/22,Detected,Chrysotile,<0.001,67,16,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=2; ACM types row=Loose Fibres; Aliphatic EC5-EC35=36; Aromatic EC5-EC35=16; Arsenic=24
+BH059,1.1,MADE GROUND (GRANULAR),01/02/22,Detected,Chrysotile,<0.001,300,270,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; ACM types row=Loose Fibres; Aliphatic EC5-EC35=180; Aromatic EC5-EC35=170; Arsenic=15
+BH059,3,MADE GROUND (GRANULAR),01/02/22,Detected,Amosite,<0.001,160,260,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=3; ACM types row=Loose Fibres; Aliphatic EC5-EC35=86; Aromatic EC5-EC35=160; Arsenic=14
+BH059,4,MADE GROUND (GRANULAR),01/02/22,Detected,Chrysotile,<0.001,490,690,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=4; ACM types row=Loose Fibres; Aliphatic EC5-EC35=260; Aromatic EC5-EC35=400; Arsenic=15
+BH061,1,MADE GROUND (GRANULAR),02/02/22,Not-detected,,,48,<10,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; Aliphatic EC5-EC35=34; Aromatic EC5-EC35=<10; Arsenic=18
+BH061,1.25,MADE GROUND (GRANULAR),02/02/22,Detected,Chrysotile,<0.001,<10,25,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=2; ACM types row=Loose Fibres; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=25; Arsenic=28
+BH062,0.9,MADE GROUND (GRANULAR),01/02/22,Detected,Amosite- Loose Fibres,<0.001,170,180,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; ACM types row=Loose Fibres; Aliphatic EC5-EC35=99; Aromatic EC5-EC35=100; Arsenic=15
+BH062,1.4,MADE GROUND (GRANULAR),01/02/22,Detected,Chrysotile,<0.001,120,21,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=2; ACM types row=Loose Fibres; Aliphatic EC5-EC35=69; Aromatic EC5-EC35=21; Arsenic=38
+BH063,0.3,MADE GROUND (GRANULAR),01/02/22,Not-detected,,,370,320,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; Aliphatic EC5-EC35=310; Aromatic EC5-EC35=240; Arsenic=16
+BH063,2.75,MADE GROUND (COHESIVE),01/02/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=35
+BH064,0.3,MADE GROUND (GRANULAR),31/01/22,Not-detected,,,190,110,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; Aliphatic EC5-EC35=150; Aromatic EC5-EC35=78; Arsenic=17
+BH064,2.2,MADE GROUND (GRANULAR),31/01/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=62
+BH065,0.55,MADE GROUND (GRANULAR),24/01/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=22
+BH065,0.8,MADE GROUND (COHESIVE),24/01/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=2; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=21
+BH066,0.6,MADE GROUND (GRANULAR),24/01/22,Detected,Chrysotile,<0.001,<10,57,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; ACM types row=Loose Fibres; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=57; Arsenic=23
+BH066,0.9,MADE GROUND (GRANULAR),24/01/22,Not-detected,,,<10,38,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=2; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=38; Arsenic=150
+BH066,1.4,MADE GROUND (GRANULAR),24/01/22,Not-detected,,,<10,28,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=28; Arsenic=120
+BH067,0.8,MADE GROUND (GRANULAR),27/01/22,Not-detected,,,180,74,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; Aliphatic EC5-EC35=150; Aromatic EC5-EC35=74; Arsenic=16
+BH067,1.3,MADE GROUND (COHESIVE),27/01/22,Not-detected,,,<10,52,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=2; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=52; Arsenic=42
+BH068A,0.2,MADE GROUND (GRANULAR),27/01/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=17
+BH068A,1,MADE GROUND (GRANULAR),27/01/22,Not-detected,,,<10,50,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=50; Arsenic=25
+BH068A,2.3,MADE GROUND (GRANULAR),27/01/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=4; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=200
+BH068,4.3,MADE GROUND (COHESIVE),31/01/22,Not-detected,,,100,83,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=7; Aliphatic EC5-EC35=72; Aromatic EC5-EC35=70; Arsenic=40
+BH069,0.3,MADE GROUND (GRANULAR),27/01/22,Not-detected,,,110,35,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=1; Aliphatic EC5-EC35=69; Aromatic EC5-EC35=35; Arsenic=20
+BH069,0.7,MADE GROUND (GRANULAR),27/01/22,Not-detected,,,87,65,Phase2_GCRA_p0601-0700.pdf,87,Sample Ref=2; Aliphatic EC5-EC35=63; Aromatic EC5-EC35=65; Arsenic=29
+BH069,1.7,MADE GROUND (GRANULAR),27/01/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=34
+BH069,2.6,MADE GROUND (COHESIVE),27/01/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=4; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=100
+BH070A,0.2,MADE GROUND (GRANULAR),27/01/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=1; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=19
+BH070A,1.5,MADE GROUND (GRANULAR),27/01/22,Detected,Amosite,<0.001,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=3; ACM types row=Loose Fibres; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=21
+BH070A,2.5,MADE GROUND (GRANULAR),27/01/22,Detected,Chrysotile & Amosite & Crocidolite,0.018,650,780,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=5; ACM types row=Bitumen & Loose Fibrous Debris & Loose Fibres; Aliphatic EC5-EC35=400; Aromatic EC5-EC35=450; Arsenic=220; two BH070A columns both print depth 2.5; by arsenic this one pairs with phase2_samples BH070A[3] (2.5 m)
+BH070A,2.5,MADE GROUND (GRANULAR),27/01/22,Detected,Chrysotile & Amosite & Crocidolite,0.004,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=4; ACM types row=Loose Fibres; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=190; two BH070A columns both print depth 2.5; by arsenic this one pairs with phase2_samples BH070A[4] (2.5009 m)
+BH070,3.2,MADE GROUND (COHESIVE),31/01/22,Detected,Chrysotile,<0.001,220,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=6; ACM types row=Loose Fibres; Aliphatic EC5-EC35=160; Aromatic EC5-EC35=<10; Arsenic=630
+BH054,1.9,(ALLUVIUM)-(ALLUVIUM),02/02/22,,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=2; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=14; asbestos cells blank (not tested)
+BH055,1.5,(ALLUVIUM)-(ALLUVIUM),01/02/22,,,,750,140,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=3; Aliphatic EC5-EC35=550; Aromatic EC5-EC35=140; Arsenic=16; asbestos cells blank (not tested)
+BH058,1.9,(ALLUVIUM)-(ALLUVIUM),01/02/22,,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=17; asbestos cells blank (not tested)
+BH061,1.5,(ALLUVIUM)-(ALLUVIUM),02/02/22,,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=15; asbestos cells blank (not tested)
+BH062,1.9,(ALLUVIUM)-(ALLUVIUM),01/02/22,,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=19; asbestos cells blank (not tested)
+BH063,3,(ALLUVIUM)-(ALLUVIUM),01/02/22,,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=4; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=39; asbestos cells blank (not tested)
+BH064,2.7,(ALLUVIUM)-(ALLUVIUM),31/01/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=4; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=65
+BH065,1.4,(ALLUVIUM)-(ALLUVIUM),24/01/22,,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=16; asbestos cells blank (not tested)
+BH066,2.2,(ALLUVIUM),24/01/22,Not-detected,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=4; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=160
+BH067,1.9,(ALLUVIUM)-(ALLUVIUM),27/01/22,,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=18; asbestos cells blank (not tested)
+BH057,3.5,(PEAT)-(PEAT),02/02/22,,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=3; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=4.8; asbestos cells blank (not tested)
+BH065,2.7,(PEAT)-(PEAT),24/01/22,,,,<10,<10,Phase2_GCRA_p0601-0700.pdf,88,Sample Ref=4; Aliphatic EC5-EC35=<10; Aromatic EC5-EC35=<10; Arsenic=11; asbestos cells blank (not tested)

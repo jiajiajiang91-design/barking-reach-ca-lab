@@ -1,0 +1,14 @@
+﻿name_table_id,text,easting,northing,in_grid_bbox,cell_id,nearest_line_feat_code,nearest_line_dist_m,used_for_ll2005_in_tank_ring,reason,ring_line_id,ring_feat_code,ring_vertices,ring_area_m2,ring_chg_date,ring_vertex_mean_e,ring_vertex_mean_n,ring_radius_min_m,ring_radius_max_m,label_offset_from_ring_centre_m
+34,Tank,549052.93,182744.26,yes,R165C044,0001,9.02,yes,,622.0,0001,59.0,477.2,050603,549055.5,182746.14,12.13,12.57,3.18
+35,Tank,549083.47,182741.89,yes,R165C050,0001,10.26,yes,,47.0,0001,59.0,477.3,050603,549085.64,182742.42,12.11,12.56,2.23
+36,Tank,549009.96,182657.01,yes,R148C035,0001,4.29,yes,,45.0,0001,49.0,231.7,050603,549013.83,182659.1,8.42,8.75,4.4
+37,Tank,549007.0,182632.9,yes,R143C035,0001,4.77,yes,,44.0,0001,49.0,229.8,050603,549010.42,182634.05,8.31,8.91,3.61
+50,Tank,549116.82,182489.88,yes,R114C057,0001,3.22,no,no closed LineString contains the label point,,,,,,,,,,
+52,Tank,549150.1,182144.8,yes,R045C064,0001,8.9,yes,,249.0,0001,38.0,384.8,940412,549148.38,182146.29,10.93,11.25,2.27
+53,Tank,549145.77,182098.38,yes,R036C063,0001,6.36,yes,,248.0,0001,38.0,365.9,940412,549142.9,182101.74,10.78,10.85,4.42
+56,Tank,549112.99,182410.98,yes,R099C056,0032,3.12,no,no closed LineString contains the label point,,,,,,,,,,
+23,Tanks,548944.0,182163.85,yes,R049C022,0032,2.4,no,plural label: which outlines it names is not given,,,,,,,,,,
+39,Tanks,549011.75,182685.27,yes,R154C036,0030,7.88,no,plural label: which outlines it names is not given,,,,,,,,,,
+40,Tanks,549165.23,182693.42,yes,R155C067,0030,1.7,no,plural label: which outlines it names is not given,,,,,,,,,,
+55,Tanks,549106.48,182211.25,yes,R059C055,0030,1.78,no,plural label: which outlines it names is not given,,,,,,,,,,
+57,Tanks,549261.18,182179.61,no,,0032,1.23,no,plural label: which outlines it names is not given,,,,,,,,,,

@@ -1,0 +1,53 @@
+layer,type,class,cells,area_ha
+d4_excav_depth_m,ordered,0.0,4974,12.435
+d4_excav_depth_m,ordered,0.5,973,2.433
+d4_excav_depth_m,ordered,1.0,444,1.11
+d4_excav_depth_m,ordered,5.0,227,0.568
+d4_excav_depth_m,ordered,3.0,162,0.405
+d4_excav_depth_m,ordered,14.0,63,0.158
+d4_excav_depth_max_m,ordered,0.0,4718,11.795
+d4_excav_depth_max_m,ordered,0.5,1065,2.663
+d4_excav_depth_max_m,ordered,1.0,496,1.24
+d4_excav_depth_max_m,ordered,5.0,281,0.703
+d4_excav_depth_max_m,ordered,3.0,209,0.522
+d4_excav_depth_max_m,ordered,14.0,74,0.185
+d5_structure,category,none,5552,13.88
+d5_structure,category,Power station structures,855,2.138
+d5_structure,category,"Fuel or oil tank bunds | External plant: fuel distillate transfer and lube oil skids,",206,0.515
+d5_structure,category,Transformer or generator bunds,44,0.11
+d5_structure,category,Fuel or oil tanks,39,0.098
+d5_structure,category,Raw water tank,35,0.087
+d5_structure,category,Chemical storage,33,0.083
+d5_structure,category,Chemical tanks,27,0.068
+d5_structure,category,Demin water tanks,18,0.045
+d5_structure,category,Electricity substations,15,0.037
+d5_structure,category,Transformers or generators,10,0.025
+d5_structure,category,Effluent tanks,6,0.015
+d5_structure,category,Hazardous waste store,2,0.005
+d5_structure,category,Chemical tank bunds,1,0.003
+d6_landuse,category,none,5378,13.445
+d6_landuse,category,"1962, Car manufactory expansion",644,1.61
+d6_landuse,category,"1939, Car manufactory",218,0.545
+d6_landuse,category,"1991, Texaco warehouse",203,0.507
+d6_landuse,category,"1939, Tank | 1939, Concrete blocks manufactory",135,0.338
+d6_landuse,category,"1988, Freight container depot",120,0.3
+d6_landuse,category,"1972, Depot",54,0.135
+d6_landuse,category,"1966, Concrete blocks manufactory expansion",49,0.122
+d6_landuse,category,"1916, Iron foundry",42,0.105
+d6_infilled,yes-no,0,5664,14.16
+d6_infilled,yes-no,1,1179,2.947
+d6_hatch_any,yes-no,0,5452,13.63
+d6_hatch_any,yes-no,1,1391,3.478
+d6_rail_1916,yes-no,0,6518,16.295
+d6_rail_1916,yes-no,1,325,0.812
+d6_rail_1939,yes-no,0,6318,15.795
+d6_rail_1939,yes-no,1,525,1.312
+d6_rail_1966,yes-no,0,6787,16.968
+d6_rail_1966,yes-no,1,56,0.14
+bb_fill_age,category,1st RECLAIMED 1897-1920,2700,6.75
+bb_fill_age,category,1st RECLAIMED 1920-1940,2052,5.13
+bb_fill_age,category,none,1344,3.36
+bb_fill_age,category,1st RECLAIMED 1721-1862,644,1.61
+bb_fill_age,category,1st RECLAIMED POST 1940,103,0.258
+bb_excav_2_4m,yes-no,0,6626,16.565
+bb_excav_2_4m,yes-no,1,217,0.542

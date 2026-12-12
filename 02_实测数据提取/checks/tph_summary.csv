@@ -1,0 +1,34 @@
+phase,det_id,determinand,unit,n_tested,n_detected,n_below_lod,min_detected,median_detected,p90_detected,p95_detected,max_detected,gac,n_ge_gac,max_sample,audit_note
+P1,CALC_TPH_EC5_EC44,Calculated Total TPH (A073 Aliphatic EC5-EC44 + A084 Aromatic EC5-EC44),mg/kg,303,169,134,14,290,1052,2280,6300,,,TP055 2.9 m,Recommended total TPH (sum of detected A073 + A084); avoids A085 triple-count bug.
+P1,A085,Total TPH - Aliphatic and Aromatic,mg/kg,303,171,132,0.35,779,3031.083,6332.8,18315,,,TP055 2.9 m,SOURCE TABLE BUG: sums individual bands + EC5-EC35 + EC5-EC44 (~3x inflated; verified on 168/169 detected samples). Do NOT cite as total TPH.
+P1,A063,TPH-CWG - Aliphatic >EC5 - EC6,mg/kg,303,0,303,,,,,,3190,0,,
+P1,A064,TPH-CWG - Aliphatic >EC6 - EC8,mg/kg,303,0,303,,,,,,7780,0,,
+P1,A065,TPH-CWG - Aliphatic >EC8 - EC10,mg/kg,303,5,298,0.04,0.35,1.552,1.876,2.2,2000,0,BH015 3.3 m,
+P1,A066,TPH-CWG - Aliphatic >EC10 - EC12,mg/kg,303,88,215,1,5.25,14,17.3,180,6960,0,TP004 1.1 m,
+P1,A067,TPH-CWG - Aliphatic >EC12 - EC16,mg/kg,303,110,193,2.2,12.5,59.6,110,450,58800,0,TP038A 1.8 m,
+P1,A068,TPH-CWG - Aliphatic >EC16 - EC21,mg/kg,303,116,187,8.2,30,110,152.5,600,648000,0,TP038A 1.8 m,
+P1,A069,TPH-CWG - Aliphatic >EC21 - EC35,mg/kg,303,132,171,9.4,90,339,474.5,2500,648000,0,TP055 2.9 m,
+P1,A071,TPH-CWG - Aliphatic > EC35 - EC44,mg/kg,303,98,205,8.5,29.5,100.9,203,800,648000,0,TP040 2.8 m,
+P1,A072,TPH-CWG - Aliphatic (EC5 - EC35),mg/kg,303,133,170,14,130,556,620,2900,,,TP055 2.9 m,
+P1,A073,TPH-CWG - Aliphatic (EC5 - EC44),mg/kg,303,133,170,14,160,610,760,3200,,,TP055 2.9 m,
+P1,A074,TPH-CWG - Aromatic >EC5 - EC7,mg/kg,303,0,303,,,,,,,,,
+P1,A075,TPH-CWG - Aromatic >EC7 - EC8,mg/kg,303,2,301,0.013,0.017,0.0202,0.0206,0.021,56294,0,TP061(2) 2.9 m,
+P1,A076,TPH-CWG - Aromatic >EC8 - EC10,mg/kg,303,8,295,0.017,0.08,1.686,3.443,5.2,3460,0,TP061(2) 2.9 m,
+P1,A077,TPH-CWG - Aromatic >EC10 - EC12,mg/kg,303,33,270,1,3.5,26.4,35.8,92,16200,0,TP061(2) 2.9 m,
+P1,A078,TPH-CWG - Aromatic >EC12 - EC16,mg/kg,303,101,202,2,7.9,47,110,790,36200,0,TP061(2) 2.9 m,
+P1,A079,TPH-CWG - Aromatic >EC16 - EC21,mg/kg,303,125,178,10,37,160,270,1200,26600,0,TP038A 1.8 m,
+P1,A080,TPH-CWG - Aromatic >EC21 - EC35,mg/kg,303,142,161,12,110,417,959,2400,28400,0,TP055 2.9 m,
+P1,A082,TPH-CWG - Aromatic > EC35 - EC44,mg/kg,303,99,204,8.6,37,144,271,820,28400,0,BH024 0.7 m,
+P1,A083,TPH-CWG - Aromatic (EC5 - EC35),mg/kg,303,147,156,11,150,574,1200,3200,,,TP061(2) 2.9 m,
+P1,A084,TPH-CWG - Aromatic (EC5 - EC44),mg/kg,303,147,156,14,190,680,1600,3200,,,TP061(2) 2.9 m,
+P1,A070,TPH-CWG - Aliphatic >EC35 - EC40,mg/kg,5,0,5,,,,,,,,,Only 5 samples tested; no numeric GAC printed.
+P1,A081,TPH-CWG - Aromatic >EC35 - EC40,mg/kg,5,1,4,45,45,45,45,45,,,TP042 2 m,Only 5 samples tested; no numeric GAC printed.
+P1,A052,Benzene,mg/kg,303,0,303,,,,,,26.5979,0,,
+P1,A053,Toluene,mg/kg,303,2,301,0.013,0.017,0.0202,0.0206,0.021,56294,0,TP061(2) 2.9 m,
+P1,A054,Ethylbenzene,mg/kg,303,3,300,0.006,0.008,0.5936,0.6668,0.74,5706,0,TP061(2) 2.9 m,
+P1,A055,p & m-xylene,mg/kg,303,6,297,0.004,0.014,0.4025,0.5613,0.72,5923,0,TP061(2) 2.9 m,
+P1,A056,o-xylene,mg/kg,303,6,297,0.004,0.009,0.2455,0.3377,0.43,6603,0,TP061(2) 2.9 m,
+P2,P2_TPH_total,TPH (C6 to C40) petroleum group,mg/kg,53,29,24,35,142,572,678,850,,,BH070A 2.5 m,From Phase 2 HazWasteOnline single-total entry (not triple-counted).
+P2,P2_Benzene,Benzene,mg/kg,53,0,53,,,,,,,,,
+P2,P2_Toluene,Toluene,mg/kg,53,0,53,,,,,,,,,
+P2,P2_Ethylbenzene,Ethylbenzene,mg/kg,53,0,53,,,,,,,,,

@@ -1,0 +1,43 @@
+cover soil per cell: 15.0 m3; decay rate per year: slow 0.554, fast 0.805
+
+== locations by zone ==
+         locations  cover  pah  tph  share_cover  soil_cells  unsampled_cells  cover_cells_by_share  cover_m3_by_share
+zone                                                                                                                  
+Breach          27     24    2    9        0.889        1266             1239                1125.0            16875.0
+Central         46     18    2    6        0.391        3355             3309                1312.0            19680.0
+North           25     17    1    0        0.680        1395             1370                 949.0            14235.0
+Texaco          19     12    0    0        0.632         812              793                 513.0             7695.0
+cover soil by zone shares: 3899 cells, 58485 m3; every soil cell: 6828 cells, 102420 m3
+
+year 0, main map: cover 3473 cells (8.68 ha); shed 2; plant 3353 (of which petroleum hydrocarbons at the waste line, left in place: 3); cover cells that also have a PAH finding: 3
+
+year 0, nearest map: cover 3908 cells (9.77 ha); shed 110; plant 2810 (of which petroleum hydrocarbons at the waste line, left in place: 239); cover cells that also have a PAH finding: 142
+
+== locations with a PAH finding ==
+location  bap_max  also_cover_group  also_tph  years_slow  years_fast
+   BH002     23.0              True     False           1           1
+   BH048     61.0              True      True           2           2
+   TP018     22.0             False     False           1           1
+   TP039    130.0             False      True           4           3
+   TP048     50.0              True      True           2           2
+
+== runs ==
+-        baseline supply 5000   rate -    cover 6828 cells   102420 m3  shed   0 cells   0 shed-years  plant    0  finished: year 21; ha at end of year 1: 0.83
+-        baseline supply 10000  rate -    cover 6828 cells   102420 m3  shed   0 cells   0 shed-years  plant    0  finished: year 11; ha at end of year 1: 1.67
+-        baseline supply 20000  rate -    cover 6828 cells   102420 m3  shed   0 cells   0 shed-years  plant    0  finished: year 6; ha at end of year 1: 3.33
+-        baseline supply 50000  rate -    cover 6828 cells   102420 m3  shed   0 cells   0 shed-years  plant    0  finished: year 3; ha at end of year 1: 8.33
+-        baseline supply all    rate -    cover 6828 cells   102420 m3  shed   0 cells   0 shed-years  plant    0  finished: year 1; ha at end of year 1: 17.07
+main     design   supply 5000   rate slow cover 3473 cells    52095 m3  shed   2 cells   5 shed-years  plant 3353  finished: year 11; ha at end of year 1: 9.21
+main     design   supply 10000  rate slow cover 3473 cells    52095 m3  shed   2 cells   5 shed-years  plant 3353  finished: year 6; ha at end of year 1: 10.05
+main     design   supply 20000  rate slow cover 3473 cells    52095 m3  shed   2 cells   5 shed-years  plant 3353  finished: year 5; ha at end of year 1: 11.71
+main     design   supply 50000  rate slow cover 3473 cells    52095 m3  shed   2 cells   5 shed-years  plant 3353  finished: year 5; ha at end of year 1: 16.71
+main     design   supply all    rate slow cover 3473 cells    52095 m3  shed   2 cells   5 shed-years  plant 3353  finished: year 5; ha at end of year 1: 17.07
+main     design   supply all    rate fast cover 3473 cells    52095 m3  shed   2 cells   4 shed-years  plant 3353  finished: year 4; ha at end of year 1: 17.07
+nearest  design   supply 5000   rate slow cover 3908 cells    58620 m3  shed 110 cells 278 shed-years  plant 2810  finished: year 12; ha at end of year 1: 7.86
+nearest  design   supply 10000  rate slow cover 3908 cells    58620 m3  shed 110 cells 278 shed-years  plant 2810  finished: year 6; ha at end of year 1: 8.69
+nearest  design   supply 20000  rate slow cover 3908 cells    58620 m3  shed 110 cells 278 shed-years  plant 2810  finished: year 5; ha at end of year 1: 10.36
+nearest  design   supply 50000  rate slow cover 3908 cells    58620 m3  shed 110 cells 278 shed-years  plant 2810  finished: year 5; ha at end of year 1: 15.36
+nearest  design   supply all    rate slow cover 3908 cells    58620 m3  shed 110 cells 278 shed-years  plant 2810  finished: year 5; ha at end of year 1: 16.80
+nearest  design   supply all    rate fast cover 3908 cells    58620 m3  shed 110 cells 222 shed-years  plant 2810  finished: year 4; ha at end of year 1: 16.80
+
+soil cells: 6828; area 17.07 ha; runs: 17

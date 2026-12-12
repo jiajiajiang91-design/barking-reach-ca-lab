@@ -1,0 +1,17 @@
+== 1. pixels ==
+image 1193 x 2322 px; tinted pixels per zone: {'North': 184638, 'Central': 510425, 'Texaco': 97621, 'Breach': 164386}
+
+== 2. grid ==
+origin (SW corner) E 548830 N 181915; 102 columns x 196 rows of 5 m; pixels per cell: median 144
+connected blocks before keeping the largest: 25 sizes: [6843, 345, 69, 11, 9, 9]
+
+== 3. result ==
+cells in site: 6843 ; area 17.11 ha (Arup: 17.9 ha)
+cells per zone: {'Breach': 1266, 'Central': 3370, 'North': 1395, 'Texaco': 812} ; ha: {'Breach': 3.16, 'Central': 8.43, 'North': 3.49, 'Texaco': 2.03}
+cells flagged as pump station shaft: 15
+cells whose zone was filled from a neighbour (no clear tint): 155
+
+== 4. Phase 1 holes: zone from the grid against zone from the tint at the symbol ==
+holes: 122 ; agree: 121 ; outside grid: 0
+hole_id  zone grid_zone
+  TP043 North    Texaco

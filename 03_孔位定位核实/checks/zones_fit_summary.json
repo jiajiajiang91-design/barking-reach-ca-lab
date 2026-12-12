@@ -1,0 +1,268 @@
+{
+ "n_detected": 158,
+ "n_matched": 117,
+ "n_routeD": 119,
+ "rmse_m": 0.3278302062706221,
+ "p95_m": 0.5157398496548604,
+ "max_m": 1.9757081737573643,
+ "scale_m_per_pt": 0.8822606438089162,
+ "scale_nominal_1to2500": 0.8819444444444444,
+ "rotation_deg": -0.009390726455833396,
+ "pixel_size_m": 0.42332095530228964,
+ "matrix": [
+  [
+   0.8822606319588705,
+   -0.0001446017211402413
+  ],
+  [
+   0.0001446017211402413,
+   0.8822606319588705
+  ],
+  [
+   548796.3090161626,
+   181877.9938369399
+  ]
+ ],
+ "unmatched_detections": [
+  {
+   "cls": "BH_40m_Chalk",
+   "col": 700.2,
+   "row": 418.4,
+   "area": 60
+  },
+  {
+   "cls": "BH_40m_Chalk",
+   "col": 712.9,
+   "row": 418.1,
+   "area": 37
+  },
+  {
+   "cls": "BH_40m_Chalk",
+   "col": 830.8,
+   "row": 922.3,
+   "area": 32
+  },
+  {
+   "cls": "BH_40m_Chalk",
+   "col": 803.5,
+   "row": 1057.1,
+   "area": 62
+  },
+  {
+   "cls": "BH_40m_Chalk",
+   "col": 304.2,
+   "row": 1420.0,
+   "area": 39
+  },
+  {
+   "cls": "BH_20m_LambethGroup",
+   "col": 94.5,
+   "row": 862.0,
+   "area": 242
+  },
+  {
+   "cls": "BH_20m_LambethGroup",
+   "col": 163.2,
+   "row": 863.1,
+   "area": 152
+  },
+  {
+   "cls": "BH_20m_LambethGroup",
+   "col": 120.6,
+   "row": 865.8,
+   "area": 194
+  },
+  {
+   "cls": "BH_20m_LambethGroup",
+   "col": 145.1,
+   "row": 865.2,
+   "area": 200
+  },
+  {
+   "cls": "BH_20m_LambethGroup",
+   "col": 176.7,
+   "row": 864.4,
+   "area": 116
+  },
+  {
+   "cls": "BH_20m_LambethGroup",
+   "col": 197.2,
+   "row": 866.4,
+   "area": 202
+  },
+  {
+   "cls": "BH_20m_LambethGroup",
+   "col": 239.8,
+   "row": 866.5,
+   "area": 178
+  },
+  {
+   "cls": "BH_20m_LambethGroup",
+   "col": 262.5,
+   "row": 865.6,
+   "area": 194
+  },
+  {
+   "cls": "BH_20m_LambethGroup",
+   "col": 287.0,
+   "row": 864.7,
+   "area": 205
+  },
+  {
+   "cls": "BH_20m_LambethGroup",
+   "col": 309.6,
+   "row": 866.0,
+   "area": 192
+  },
+  {
+   "cls": "BH_Alluvium",
+   "col": 130.1,
+   "row": 364.9,
+   "area": 375
+  },
+  {
+   "cls": "BH_Alluvium",
+   "col": 208.8,
+   "row": 366.3,
+   "area": 245
+  },
+  {
+   "cls": "BH_Alluvium",
+   "col": 190.4,
+   "row": 365.9,
+   "area": 134
+  },
+  {
+   "cls": "BH_Alluvium",
+   "col": 312.3,
+   "row": 368.7,
+   "area": 204
+  },
+  {
+   "cls": "BH_Alluvium",
+   "col": 156.7,
+   "row": 369.2,
+   "area": 210
+  },
+  {
+   "cls": "BH_Alluvium",
+   "col": 175.8,
+   "row": 366.7,
+   "area": 116
+  },
+  {
+   "cls": "BH_Alluvium",
+   "col": 242.7,
+   "row": 369.1,
+   "area": 176
+  },
+  {
+   "cls": "BH_Alluvium",
+   "col": 265.3,
+   "row": 369.1,
+   "area": 206
+  },
+  {
+   "cls": "BH_Alluvium",
+   "col": 289.9,
+   "row": 368.2,
+   "area": 205
+  },
+  {
+   "cls": "BH_MadeGround",
+   "col": 91.9,
+   "row": 856.4,
+   "area": 72
+  },
+  {
+   "cls": "BH_MadeGround",
+   "col": 162.2,
+   "row": 859.8,
+   "area": 49
+  },
+  {
+   "cls": "Trial trench",
+   "col": 926.5,
+   "row": 1853.5,
+   "area": 210
+  },
+  {
+   "cls": "Trial trench",
+   "col": 979.7,
+   "row": 1860.4,
+   "area": 145
+  },
+  {
+   "cls": "Trial trench",
+   "col": 998.2,
+   "row": 1856.4,
+   "area": 127
+  },
+  {
+   "cls": "Trial trench",
+   "col": 1071.7,
+   "row": 1850.9,
+   "area": 37
+  },
+  {
+   "cls": "Trial trench",
+   "col": 1110.4,
+   "row": 1857.3,
+   "area": 76
+  },
+  {
+   "cls": "Trial trench",
+   "col": 1066.6,
+   "row": 1862.9,
+   "area": 46
+  },
+  {
+   "cls": "Trial trench",
+   "col": 968.8,
+   "row": 1897.9,
+   "area": 45
+  },
+  {
+   "cls": "Trial trench",
+   "col": 982.2,
+   "row": 1909.2,
+   "area": 63
+  },
+  {
+   "cls": "Trial trench",
+   "col": 1006.7,
+   "row": 1906.5,
+   "area": 45
+  },
+  {
+   "cls": "Trial trench",
+   "col": 963.8,
+   "row": 1906.3,
+   "area": 60
+  },
+  {
+   "cls": "Trial trench",
+   "col": 1027.2,
+   "row": 1913.5,
+   "area": 78
+  },
+  {
+   "cls": "Trial trench",
+   "col": 1048.7,
+   "row": 1916.2,
+   "area": 50
+  },
+  {
+   "cls": "Trial pit",
+   "col": 481.9,
+   "row": 450.8,
+   "area": 71
+  },
+  {
+   "cls": "Trial pit",
+   "col": 342.1,
+   "row": 1874.2,
+   "area": 74
+  }
+ ]
+}

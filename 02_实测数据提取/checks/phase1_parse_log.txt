@@ -1,0 +1,11 @@
+source: GCRA_InitialRemediationStrategy_Seg005.pdf pages 28-63
+blocks: 12; sample columns: 304; distinct hole IDs: 122
+strata counts: {'MG': 167, 'ALV': 49, 'PEAT': 32, 'RTD': 27, 'LMBE': 13, 'TS': 12, 'CHALK': 4}
+table rows: 269: determinand rows (have a unit) 254, unit-less rows with sample cells 3, headings 12
+long-format rows written (cells with a result, '-' and blanks excluded): 29162
+non-numeric results kept as text: 251
+log messages: 3
+
+left column header centres: Units=249.1, Limit of=292.5, GAC=338.7, GAC=389.9, >LOD=445.4, >Criteria=504.9, Min.=562.0, Max.=610.2
+p40: sample col 103 (TP022): header field depth_mOD is empty in the PDF
+p49: sample col 203 (TP022): header field depth_mOD is empty in the PDF

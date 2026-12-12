@@ -1,0 +1,41 @@
+sheet,drawing_no,title,source_pdf,page,shift_x_pt,shift_y_pt,boundary_rmse_pt,boundary_max_pt,boundary_rmse_m,free_scale,free_rotation_deg
+GW_S2p01,10,Ammoniacal nitrogen: / Made Ground / Round 1,GCRA_InitialRemediationStrategy_Seg002.pdf,1,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p02,11,Ammoniacal nitrogen: / Alluvium / Round 2,GCRA_InitialRemediationStrategy_Seg002.pdf,2,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p03,12,Ammoniacal nitrogen: / RTD / Round 1,GCRA_InitialRemediationStrategy_Seg002.pdf,3,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p04,13,Ammoniacal nitrogen: / Thanet Formation / Round 1,GCRA_InitialRemediationStrategy_Seg002.pdf,4,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p05,14,Ammoniacal nitrogen: / Thanet Formation / Round 2,GCRA_InitialRemediationStrategy_Seg002.pdf,5,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p06,15,Ammoniacal nitrogen: / Chalk / Round 2,GCRA_InitialRemediationStrategy_Seg002.pdf,6,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p07,16,Cyanide: / Made Ground / Round 1,GCRA_InitialRemediationStrategy_Seg002.pdf,7,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p08,17,Cyanide: / RTD / Round 1,GCRA_InitialRemediationStrategy_Seg002.pdf,8,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p09,18,Cyanide: / RTD / Round 2,GCRA_InitialRemediationStrategy_Seg002.pdf,9,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p10,19,Cyanide: / RTD / Round 3,GCRA_InitialRemediationStrategy_Seg002.pdf,10,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p11,20,Cyanide: / Thanet Formation / Round 1,GCRA_InitialRemediationStrategy_Seg002.pdf,11,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p12,21,Cyanide: / Thanet Formation / Round 2,GCRA_InitialRemediationStrategy_Seg002.pdf,12,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p13,22,Cyanide: / Thanet Formation / Round 3,GCRA_InitialRemediationStrategy_Seg002.pdf,13,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p14,23,Cyanide: / Chalk / Round 1,GCRA_InitialRemediationStrategy_Seg002.pdf,14,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p15,24,Total phenol: / Made Ground / Round 1,GCRA_InitialRemediationStrategy_Seg002.pdf,15,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p16,25,Total phenol: / RTD / Round 1,GCRA_InitialRemediationStrategy_Seg002.pdf,16,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S2p17,26,Total phenol: / RTD / Round 2,GCRA_InitialRemediationStrategy_Seg002.pdf,17,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S3p01,27,Total phenol: / RTD / Round 3,GCRA_InitialRemediationStrategy_Seg003.pdf,1,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S3p02,28,Total phenol: / Thanet Formation / Round 1,GCRA_InitialRemediationStrategy_Seg003.pdf,2,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S3p03,29,Total phenol: / Thanet Formation / Round 2,GCRA_InitialRemediationStrategy_Seg003.pdf,3,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S3p04,30,Total phenol: / Thanet Formation / Round 3,GCRA_InitialRemediationStrategy_Seg003.pdf,4,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S3p05,31,Total phenol: / Chalk / Round 1,GCRA_InitialRemediationStrategy_Seg003.pdf,5,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S3p06,32,Total phenol: / Chalk / Round 2,GCRA_InitialRemediationStrategy_Seg003.pdf,6,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S3p07,33,Total phenol: / Chalk / Round 3,GCRA_InitialRemediationStrategy_Seg003.pdf,7,10.8592,2.4481,0.1645,0.3207,0.1161,1.0001,0.0051
+GW_S3p08,34,,GCRA_InitialRemediationStrategy_Seg003.pdf,8,10.838,2.6121,0.1927,0.3434,0.136,0.9998,0.005
+GW_S3p09,35,,GCRA_InitialRemediationStrategy_Seg003.pdf,9,10.838,2.6121,0.1927,0.3434,0.136,0.9998,0.005
+GW_S3p10,36,,GCRA_InitialRemediationStrategy_Seg003.pdf,10,10.838,2.6121,0.1927,0.3434,0.136,0.9998,0.005
+GW_S3p11,37,,GCRA_InitialRemediationStrategy_Seg003.pdf,11,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S3p12,38,,GCRA_InitialRemediationStrategy_Seg003.pdf,12,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S3p13,39,,GCRA_InitialRemediationStrategy_Seg003.pdf,13,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S3p14,40,,GCRA_InitialRemediationStrategy_Seg003.pdf,14,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S3p15,41,,GCRA_InitialRemediationStrategy_Seg003.pdf,15,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S3p16,42,,GCRA_InitialRemediationStrategy_Seg003.pdf,16,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S4p01,43,,GCRA_InitialRemediationStrategy_Seg004.pdf,1,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S4p02,44,,GCRA_InitialRemediationStrategy_Seg004.pdf,2,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S4p03,45,,GCRA_InitialRemediationStrategy_Seg004.pdf,3,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S4p04,46,,GCRA_InitialRemediationStrategy_Seg004.pdf,4,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S4p05,47,,GCRA_InitialRemediationStrategy_Seg004.pdf,5,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S4p06,48,,GCRA_InitialRemediationStrategy_Seg004.pdf,6,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028
+GW_S4p07,49,,GCRA_InitialRemediationStrategy_Seg004.pdf,7,11.0135,2.5657,0.1805,0.3099,0.1274,1.0001,0.0028

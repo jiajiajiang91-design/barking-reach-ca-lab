@@ -1,0 +1,12 @@
+source_file,page,drawing,line_id,axis,value_m_as_printed,seed_px_rotated,note
+PRA_012.pdf,17,16152-10-BB-896 R03,N182700,northing,182700,533,"grid line label printed at the top margin; seed = approximate column of the line in the scan rotated 90 deg clockwise (3508 x 2480 px), refined automatically"
+PRA_012.pdf,17,16152-10-BB-896 R03,N182600,northing,182600,949,same
+PRA_012.pdf,17,16152-10-BB-896 R03,N182500,northing,182500,1365,same
+PRA_012.pdf,17,16152-10-BB-896 R03,N182400,northing,182400,1781,same
+PRA_012.pdf,17,16152-10-BB-896 R03,N182300,northing,182300,2197,same
+PRA_012.pdf,17,16152-10-BB-896 R03,N182200,northing,182200,2613,same
+PRA_012.pdf,17,16152-10-BB-896 R03,N182100,northing,182100,3029,same
+PRA_012.pdf,17,16152-10-BB-896 R03,E549300,easting,549300,227,"grid line label printed at the right margin; seed = approximate row of the line in the rotated scan, refined automatically"
+PRA_012.pdf,17,16152-10-BB-896 R03,E549200,easting,549200,648,same
+PRA_012.pdf,17,16152-10-BB-896 R03,E549100,easting,549100,1073,same
+PRA_012.pdf,17,16152-10-BB-896 R03,E549000,easting,549000,1500,same

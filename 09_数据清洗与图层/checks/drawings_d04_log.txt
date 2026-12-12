@@ -1,0 +1,18 @@
+legend heading (vector text): Areas excavated for power station foundations (m)
+ depth_m  legend_R  legend_G  legend_B  legend_m
+     0.5       255       240       250      12.5
+     1.0       255       206       241      42.0
+     3.0       255       171       236      74.5
+     5.0       255       102       220     135.5
+    14.0       203       102       181      90.0
+thresholds on m: none<6.25<=0.5<27.25<=1.0<58.25<={3.0,14.0}<112.75<=5.0 ; 14.0 if R<229.0 else 3.0
+depth labels on the drawing: 20 ; class under the label agrees with the label: 20
+pixels per cell: median 702
+ depth_m  cells_majority  cells_max_depth_10pct  pixels_in_grid  area_ha_from_pixels
+     0.0            4974                   4718         3456542               12.432
+     0.5             973                   1065          679432                2.444
+     1.0             444                    496          308410                1.109
+     3.0             162                    209          111922                0.403
+     5.0             227                    281          156389                0.562
+    14.0              63                     74           43684                0.157
+tinted pixels outside the grid cells (whole map frame): 25632 (1.9 % of all tinted pixels)

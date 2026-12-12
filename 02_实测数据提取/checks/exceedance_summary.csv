@@ -1,0 +1,76 @@
+phase,substance,subset,standard,threshold_mg_per_kg,n_tested,n_detected,n_below_lod,n_ge,n_gt,n_holes_ge,n_holes_gt,pct_ge_of_tested,max_value,max_sample,max_page
+P1,Arsenic,all,GAC commercial (Arup),635,303,303,0,13,13,10,10,4.3,14000,BH036A 1.5 m,31
+P1,Arsenic,all,C4SL Commercial,640,303,303,0,13,13,10,10,4.3,14000,BH036A 1.5 m,31
+P1,Arsenic,all,C4SL Public Open Space 1 (POSresi),79,303,303,0,37,37,23,23,12.2,14000,BH036A 1.5 m,31
+P1,Arsenic,all,C4SL Public Open Space 2 (POSpark),170,303,303,0,27,26,17,17,8.9,14000,BH036A 1.5 m,31
+P1,Arsenic,MG,GAC commercial (Arup),635,166,166,0,12,12,10,10,7.2,14000,BH036A 1.5 m,31
+P1,Arsenic,MG,C4SL Commercial,640,166,166,0,12,12,10,10,7.2,14000,BH036A 1.5 m,31
+P1,Arsenic,MG,C4SL Public Open Space 1 (POSresi),79,166,166,0,33,33,22,22,19.9,14000,BH036A 1.5 m,31
+P1,Arsenic,MG,C4SL Public Open Space 2 (POSpark),170,166,166,0,25,24,17,17,15.1,14000,BH036A 1.5 m,31
+P1,Benzene,all,GAC commercial (Arup),26.5979,303,0,303,0,0,0,0,0,,,
+P1,Benzene,all,C4SL Commercial,98,303,0,303,0,0,0,0,0,,,
+P1,Benzene,all,C4SL Public Open Space 1 (POSresi),140,303,0,303,0,0,0,0,0,,,
+P1,Benzene,all,C4SL Public Open Space 2 (POSpark),230,303,0,303,0,0,0,0,0,,,
+P1,Benzene,MG,GAC commercial (Arup),26.5979,167,0,167,0,0,0,0,0,,,
+P1,Benzene,MG,C4SL Commercial,98,167,0,167,0,0,0,0,0,,,
+P1,Benzene,MG,C4SL Public Open Space 1 (POSresi),140,167,0,167,0,0,0,0,0,,,
+P1,Benzene,MG,C4SL Public Open Space 2 (POSpark),230,167,0,167,0,0,0,0,0,,,
+P1,Benzo(a)pyrene,all,GAC commercial (Arup),35.2,303,140,163,3,3,3,3,1,130,TP039 0.9 m,40
+P1,Benzo(a)pyrene,all,C4SL Commercial,77,303,140,163,1,1,1,1,0.3,130,TP039 0.9 m,40
+P1,Benzo(a)pyrene,all,C4SL Public Open Space 1 (POSresi),10,303,140,163,10,9,9,8,3.3,130,TP039 0.9 m,40
+P1,Benzo(a)pyrene,all,C4SL Public Open Space 2 (POSpark),21,303,140,163,5,5,5,5,1.7,130,TP039 0.9 m,40
+P1,Benzo(a)pyrene,MG,GAC commercial (Arup),35.2,167,123,44,3,3,3,3,1.8,130,TP039 0.9 m,40
+P1,Benzo(a)pyrene,MG,C4SL Commercial,77,167,123,44,1,1,1,1,0.6,130,TP039 0.9 m,40
+P1,Benzo(a)pyrene,MG,C4SL Public Open Space 1 (POSresi),10,167,123,44,10,9,9,8,6,130,TP039 0.9 m,40
+P1,Benzo(a)pyrene,MG,C4SL Public Open Space 2 (POSpark),21,167,123,44,5,5,5,5,3,130,TP039 0.9 m,40
+P1,Cadmium,all,GAC commercial (Arup),190,303,114,189,0,0,0,0,0,77,TP014 1.6 m,37
+P1,Cadmium,all,C4SL Commercial,410,303,114,189,0,0,0,0,0,77,TP014 1.6 m,37
+P1,Cadmium,all,C4SL Public Open Space 1 (POSresi),220,303,114,189,0,0,0,0,0,77,TP014 1.6 m,37
+P1,Cadmium,all,C4SL Public Open Space 2 (POSpark),880,303,114,189,0,0,0,0,0,77,TP014 1.6 m,37
+P1,Cadmium,MG,GAC commercial (Arup),190,166,102,64,0,0,0,0,0,77,TP014 1.6 m,37
+P1,Cadmium,MG,C4SL Commercial,410,166,102,64,0,0,0,0,0,77,TP014 1.6 m,37
+P1,Cadmium,MG,C4SL Public Open Space 1 (POSresi),220,166,102,64,0,0,0,0,0,77,TP014 1.6 m,37
+P1,Cadmium,MG,C4SL Public Open Space 2 (POSpark),880,166,102,64,0,0,0,0,0,77,TP014 1.6 m,37
+P1,Chromium VI,all,GAC commercial (Arup),33,302,1,301,0,0,0,0,0,1.3,BH047 0.2 m,34
+P1,Chromium VI,all,C4SL Commercial,49,302,1,301,0,0,0,0,0,1.3,BH047 0.2 m,34
+P1,Chromium VI,all,C4SL Public Open Space 1 (POSresi),21,302,1,301,0,0,0,0,0,1.3,BH047 0.2 m,34
+P1,Chromium VI,all,C4SL Public Open Space 2 (POSpark),250,302,1,301,0,0,0,0,0,1.3,BH047 0.2 m,34
+P1,Chromium VI,MG,GAC commercial (Arup),33,166,1,165,0,0,0,0,0,1.3,BH047 0.2 m,34
+P1,Chromium VI,MG,C4SL Commercial,49,166,1,165,0,0,0,0,0,1.3,BH047 0.2 m,34
+P1,Chromium VI,MG,C4SL Public Open Space 1 (POSresi),21,166,1,165,0,0,0,0,0,1.3,BH047 0.2 m,34
+P1,Chromium VI,MG,C4SL Public Open Space 2 (POSpark),250,166,1,165,0,0,0,0,0,1.3,BH047 0.2 m,34
+P1,Lead,all,GAC commercial (Arup),2300,303,302,1,17,16,14,14,5.6,18000,TP006 0.8 m,37
+P1,Lead,all,C4SL Commercial,2300,303,302,1,17,16,14,14,5.6,18000,TP006 0.8 m,37
+P1,Lead,all,C4SL Public Open Space 1 (POSresi),630,303,302,1,44,44,32,32,14.5,18000,TP006 0.8 m,37
+P1,Lead,all,C4SL Public Open Space 2 (POSpark),1300,303,302,1,28,28,21,21,9.2,18000,TP006 0.8 m,37
+P1,Lead,MG,GAC commercial (Arup),2300,166,166,0,17,16,14,14,10.2,18000,TP006 0.8 m,37
+P1,Lead,MG,C4SL Commercial,2300,166,166,0,17,16,14,14,10.2,18000,TP006 0.8 m,37
+P1,Lead,MG,C4SL Public Open Space 1 (POSresi),630,166,166,0,43,43,32,32,25.9,18000,TP006 0.8 m,37
+P1,Lead,MG,C4SL Public Open Space 2 (POSpark),1300,166,166,0,28,28,21,21,16.9,18000,TP006 0.8 m,37
+P1,Total Cyanide,all,GAC commercial (Arup),168,303,71,232,11,11,9,9,3.6,900,TP032 2.1 m,40
+P1,Total Cyanide,MG,GAC commercial (Arup),168,166,65,101,11,11,9,9,6.6,900,TP032 2.1 m,40
+P2,Arsenic,all,GAC commercial (Arup),635,53,53,0,0,0,0,0,0,630,BH070 3.2 m,Page 159 of 165
+P2,Arsenic,all,C4SL Commercial,640,53,53,0,0,0,0,0,0,630,BH070 3.2 m,Page 159 of 165
+P2,Arsenic,all,C4SL Public Open Space 1 (POSresi),79,53,53,0,8,8,5,5,15.1,630,BH070 3.2 m,Page 159 of 165
+P2,Arsenic,all,C4SL Public Open Space 2 (POSpark),170,53,53,0,4,4,3,3,7.5,630,BH070 3.2 m,Page 159 of 165
+P2,Benzene,all,GAC commercial (Arup),26.5979,53,0,53,0,0,0,0,0,,,
+P2,Benzene,all,C4SL Commercial,98,53,0,53,0,0,0,0,0,,,
+P2,Benzene,all,C4SL Public Open Space 1 (POSresi),140,53,0,53,0,0,0,0,0,,,
+P2,Benzene,all,C4SL Public Open Space 2 (POSpark),230,53,0,53,0,0,0,0,0,,,
+P2,Benzo(a)pyrene,all,GAC commercial (Arup),35.2,53,33,20,0,0,0,0,0,12,BH054 1.1 m,Page 4 of 165
+P2,Benzo(a)pyrene,all,C4SL Commercial,77,53,33,20,0,0,0,0,0,12,BH054 1.1 m,Page 4 of 165
+P2,Benzo(a)pyrene,all,C4SL Public Open Space 1 (POSresi),10,53,33,20,1,1,1,1,1.9,12,BH054 1.1 m,Page 4 of 165
+P2,Benzo(a)pyrene,all,C4SL Public Open Space 2 (POSpark),21,53,33,20,0,0,0,0,0,12,BH054 1.1 m,Page 4 of 165
+P2,Cadmium,all,GAC commercial (Arup),190,53,12,41,0,0,0,0,0,4.3,BH057 2.2 m,Page 30 of 165
+P2,Cadmium,all,C4SL Commercial,410,53,12,41,0,0,0,0,0,4.3,BH057 2.2 m,Page 30 of 165
+P2,Cadmium,all,C4SL Public Open Space 1 (POSresi),220,53,12,41,0,0,0,0,0,4.3,BH057 2.2 m,Page 30 of 165
+P2,Cadmium,all,C4SL Public Open Space 2 (POSpark),880,53,12,41,0,0,0,0,0,4.3,BH057 2.2 m,Page 30 of 165
+P2,Chromium VI,all,GAC commercial (Arup),33,13,0,13,0,0,0,0,0,,,
+P2,Chromium VI,all,C4SL Commercial,49,13,0,13,0,0,0,0,0,,,
+P2,Chromium VI,all,C4SL Public Open Space 1 (POSresi),21,13,0,13,0,0,0,0,0,,,
+P2,Chromium VI,all,C4SL Public Open Space 2 (POSpark),250,13,0,13,0,0,0,0,0,,,
+P2,Lead,all,GAC commercial (Arup),2300,53,53,0,0,0,0,0,0,1700,BH070 3.2 m,Page 159 of 165
+P2,Lead,all,C4SL Commercial,2300,53,53,0,0,0,0,0,0,1700,BH070 3.2 m,Page 159 of 165
+P2,Lead,all,C4SL Public Open Space 1 (POSresi),630,53,53,0,3,3,3,3,5.7,1700,BH070 3.2 m,Page 159 of 165
+P2,Lead,all,C4SL Public Open Space 2 (POSpark),1300,53,53,0,1,1,1,1,1.9,1700,BH070 3.2 m,Page 159 of 165
+P2,Total Cyanide,all,GAC commercial (Arup),168,53,15,38,2,2,2,2,3.8,560,BH068 4.3 m,Page 132 of 165

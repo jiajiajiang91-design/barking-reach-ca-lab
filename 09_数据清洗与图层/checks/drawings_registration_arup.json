@@ -1,0 +1,79 @@
+{
+ "frame_1to3000": {
+  "drawings": [
+   "D03",
+   "D04",
+   "D05",
+   "D07",
+   "D08",
+   "D09",
+   "D10"
+  ],
+  "n_vertices": 42,
+  "matrix": [
+   [
+    1.058813820101731,
+    -7.428779993219172e-05
+   ],
+   [
+    7.428779993219172e-05,
+    1.058813820101731
+   ],
+   [
+    548554.673381117,
+    181964.67952564007
+   ]
+  ],
+  "rmse_m": 0.12873212803832498,
+  "max_m": 0.21394361186651842,
+  "scale_m_per_pt": 1.0588138227077968,
+  "scale_nominal_m_per_pt": 1.0583333333333333,
+  "rotation_deg": -0.004019948849962789,
+  "affine_rmse_m": 0.1274163881675612
+ },
+ "frame_1to4250": {
+  "drawings": [
+   "D06"
+  ],
+  "n_vertices": 42,
+  "matrix": [
+   [
+    1.4998932228965258,
+    -0.00014420419722918038
+   ],
+   [
+    0.00014420419722918038,
+    1.4998932228965258
+   ],
+   [
+    548428.6543008186,
+    181788.5686886366
+   ]
+  ],
+  "rmse_m": 0.14480860586812844,
+  "max_m": 0.25704906837718117,
+  "scale_m_per_pt": 1.499893229828636,
+  "scale_nominal_m_per_pt": 1.4993055555555554,
+  "rotation_deg": -0.005508586703186092,
+  "affine_rmse_m": 0.14054935418121264
+ },
+ "check_d03_holes_vs_bgs": {
+  "n": 34,
+  "rmse_m": 1.6351691621493483,
+  "median_m": 1.0571885700005441,
+  "max_m": 3.5934934932672564,
+  "mean_dE_m": -0.2906063787283047,
+  "mean_dN_m": 0.8896351956183721,
+  "n_over_5m": 0,
+  "rmse_m_without_over_5m": 1.6351691621493483,
+  "note": "BGS coordinates are printed to 1 m; Arup's symbol positions are Arup's own plotting of the historical holes"
+ },
+ "check_grid_cells_inside_boundary": {
+  "n_inside": 6843,
+  "n_cells": 6843
+ },
+ "reference": {
+  "source": "01_\u8d44\u6599/\u89c4\u5212\u7533\u8bf7/21-00903-AOD_\u89c4\u5212\u6761\u4ef69a\u9644\u4ef6/255788_AdditionalGI_Buildings.pdf p6 Drawing 1, registered in folder 03 (routeD_fit_summary.json)",
+  "rmse_m_of_reference_fit": 0.10733103709673993
+ }
+}

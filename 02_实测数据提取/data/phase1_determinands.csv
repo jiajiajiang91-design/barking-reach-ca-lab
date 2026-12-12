@@ -1,0 +1,270 @@
+det_id,table_page_type,row_in_page,row_type,group,subgroup,determinand,unit,lod,gac,gac_source,n_above_lod_printed,n_above_gac_printed,min_printed,max_printed,label_bold,source_page_block1
+A001,A,1,determinand,,,Stone Content,%,0.1,-,-,-,-,< 0.1,< 0.1,0,28
+A002,A,2,determinand,,,Moisture Content,%,N/A,-,-,-,-,1.7,81,0,28
+A003,A,3,determinand,,,Total mass of sample received,kg,0.001,-,-,-,-,0.47,2,0,28
+A004,A,4,determinand,,,Asbestos in Soil Screen / Identification Name,Type,N/A,-,-,-,-,-,-,0,28
+A005,A,5,determinand,,,Asbestos in Soil,Type,N/A,-,-,-,72 out of 164,-,-,0,28
+A006,A,6,determinand,,,Asbestos Quantification (Stage 2),%,0.001,-,-,-,-,< 0.001,1.53,0,28
+A007,A,7,determinand,,,Asbestos Quantification Total,%,0.001,-,-,-,-,< 0.001,1.53,0,28
+A008,A,8,heading,,,General Inorganics,-,-,-,-,-,-,0,<,1,28
+A009,A,9,determinand,General Inorganics,,pH - Automated,pH Units,N/A,-,-,-,-,5.9,12,0,28
+A010,A,10,determinand,General Inorganics,,Total Cyanide,mg/kg,1,168,"AGAC (free, acute)",71 out of 303,11 out of 303,< 1,900,0,28
+A011,A,11,determinand,General Inorganics,,Complex Cyanide,mg/kg,1,-,-,5 out of 7,-,< 1,890,0,28
+A012,A,12,determinand,General Inorganics,,Free Cyanide,mg/kg,1,168,AGAC (acute),2 out of 7,0 out of 7,< 1,4,0,28
+A013,A,13,determinand,General Inorganics,,Thiocyanate as SCN,mg/kg,5,-,,1 out of 7,-,< 5.0,7.8,0,28
+A014,A,14,determinand,General Inorganics,,Total Organic Carbon (TOC),%,0.1,-,,293 out of 303,-,< 0.1,17,0,28
+A015,A,15,heading,,,Total Phenols,,,,,,,,,1,28
+A016,A,16,determinand,Total Phenols,,Total Phenols (monohydric),mg/kg,1,440,S4UL (direct contact),8 out of 303,0 out of 303,< 1.0,3.2,0,28
+A017,A,17,heading,,,Speciated PAHs,,,,,,,,,1,28
+A018,A,18,determinand,Speciated PAHs,,Naphthalene,mg/kg,0.05,193,AGAC,65 out of 303,0 out of 303,< 0.05,71,0,28
+A019,A,19,determinand,Speciated PAHs,,Acenaphthylene,mg/kg,0.05,83200,AGAC,35 out of 303,0 out of 303,< 0.05,11,0,28
+A020,A,20,determinand,Speciated PAHs,,Acenaphthene,mg/kg,0.05,83700,AGAC,60 out of 303,0 out of 303,< 0.05,58,0,28
+A021,A,21,determinand,Speciated PAHs,,Fluorene,mg/kg,0.05,63000,AGAC/S4UL,66 out of 303,0 out of 303,< 0.05,52,0,28
+A022,A,22,determinand,Speciated PAHs,,Phenanthrene,mg/kg,0.05,21900,AGAC,147 out of 303,0 out of 303,< 0.05,320,0,28
+A023,A,23,determinand,Speciated PAHs,,Anthracene,mg/kg,0.05,523000,AGAC,123 out of 303,0 out of 303,< 0.05,91,0,28
+A024,A,24,determinand,Speciated PAHs,,Fluoranthene,mg/kg,0.05,22600,AGAC,154 out of 303,0 out of 303,< 0.05,300,0,28
+A025,A,25,determinand,Speciated PAHs,,Pyrene,mg/kg,0.05,54200,AGAC,154 out of 303,0 out of 303,< 0.05,290,0,28
+A026,A,26,determinand,Speciated PAHs,,Benzo(a)anthracene,mg/kg,0.05,167,AGAC,148 out of 303,1 out of 303,< 0.05,170,0,28
+A027,A,27,determinand,Speciated PAHs,,Chrysene,mg/kg,0.05,346,AGAC,148 out of 303,0 out of 303,< 0.05,120,0,28
+A028,A,28,determinand,Speciated PAHs,,Benzo(b)fluoranthene,mg/kg,0.05,44.3,AGAC/S4UL,140 out of 303,3 out of 303,< 0.05,170,0,28
+A029,A,29,determinand,Speciated PAHs,,Benzo(k)fluoranthene,mg/kg,0.05,1170,AGAC,140 out of 303,0 out of 303,< 0.05,53,0,28
+A030,A,30,determinand,Speciated PAHs,,Benzo(a)pyrene,mg/kg,0.05,35.2,AGAC/S4UL,140 out of 303,3 out of 303,< 0.05,130,0,28
+A031,A,31,determinand,Speciated PAHs,,"Indeno(1,2,3-cd)pyrene",mg/kg,0.05,501,AGAC,124 out of 303,0 out of 303,< 0.05,66,0,28
+A032,A,32,determinand,Speciated PAHs,,"Di-benzo(a,h)anthracene",mg/kg,0.05,3.53,AGAC/S4UL,73 out of 303,4 out of 303,< 0.05,18,0,28
+A033,A,33,determinand,Speciated PAHs,,Benzo(ghi)perylene,mg/kg,0.05,3930,AGAC,124 out of 303,0 out of 303,< 0.05,67,0,28
+A034,A,34,heading,,,Total PAH,,,,,,,,,1,28
+A035,A,35,determinand,Total PAH,,Speciated Total EPA-16 PAHs,mg/kg,0.8,-,,153 out of 303,-,< 0.80,1890,0,28
+A036,A,36,heading,,,Heavy Metals / Metalloids,,,,,,,,,1,28
+A037,A,37,determinand,Heavy Metals / Metalloids,,Antimony (aqua regia extractable),mg/kg,1,7350,AGAC,265 out of 303,0 out of 303,< 1.0,2600,0,28
+A038,A,38,determinand,Heavy Metals / Metalloids,,Arsenic (aqua regia extractable),mg/kg,1,635,AGAC,303 out of 303,13 out of 303,1.4,14000,0,28
+A039,A,39,determinand,Heavy Metals / Metalloids,,Beryllium (aqua regia extractable),mg/kg,0.06,11.7,AGAC,302 out of 303,0 out of 303,< 0.06,9.7,0,28
+A040,A,40,determinand,Heavy Metals / Metalloids,,Boron (water soluble),mg/kg,0.2,236000,AGAC,301 out of 303,0 out of 303,< 0.2,75,0,28
+A041,A,41,determinand,Heavy Metals / Metalloids,,Cadmium (aqua regia extractable),mg/kg,0.2,190,AGAC/S4UL,114 out of 303,0 out of 303,< 0.2,77,0,28
+A042,A,42,determinand,Heavy Metals / Metalloids,,Chromium (hexavalent),mg/kg,1.2,33,AGAC/S4UL,302 out of 302,0 out of 302,< 1.2 or < 4.0,1.3,0,28
+A043,A,43,determinand,Heavy Metals / Metalloids,,Chromium (aqua regia extractable),mg/kg,1,8570,AGAC (Cr III),302 out of 303,0 out of 303,< 1.0,190,0,28
+A044,A,44,determinand,Heavy Metals / Metalloids,,Copper (aqua regia extractable),mg/kg,1,68300,AGAC,303 out of 303,0 out of 303,1,7200,0,28
+A045,A,45,determinand,Heavy Metals / Metalloids,,Lead (aqua regia extractable),mg/kg,1,2300,C4SL,303 out of 303,17 out of 303,< 1,18000,0,28
+A046,A,46,determinand,Heavy Metals / Metalloids,,Mercury (aqua regia extractable),mg/kg,0.3,1100,AGAC (inorganic),123 out of 303,0 out of 303,< 0.3,10,0,28
+A047,A,47,determinand,Heavy Metals / Metalloids,,Nickel (aqua regia extractable),mg/kg,1,983,AGAC,303 out of 303,0 out of 303,2.4,330,0,28
+A048,A,48,determinand,Heavy Metals / Metalloids,,Selenium (aqua regia extractable),mg/kg,1,12261,AGAC,62 out of 303,0 out of 303,< 1.0,14,0,28
+A049,A,49,determinand,Heavy Metals / Metalloids,,Vanadium (aqua regia extractable),mg/kg,1,9000,S4UL (pentavalent),303 out of 303,0 out of 303,2,220,0,28
+A050,A,50,determinand,Heavy Metals / Metalloids,,Zinc (aqua regia extractable),mg/kg,1,730000,AGAC/S4UL,303 out of 303,0 out of 303,7.7,9700,0,28
+A051,A,51,heading,,,Monoaromatics & Oxygenates,,,,,,,,,1,28
+A052,A,52,determinand,Monoaromatics & Oxygenates,,Benzene,mg/kg,0.001,26.597881,AGAC/S4UL,0 out of 303,0 out of 303,< 0.001,< 0.001,0,28
+A053,A,53,determinand,Monoaromatics & Oxygenates,,Toluene,mg/kg,0.001,56294,AGAC,2 out of 303,0 out of 303,< 0.001,0.021,0,28
+A054,A,54,determinand,Monoaromatics & Oxygenates,,Ethylbenzene,mg/kg,0.001,5706,AGAC,3 out of 303,0 out of 303,< 0.001,0.74,0,28
+A055,A,55,determinand,Monoaromatics & Oxygenates,,p & m-xylene,mg/kg,0.001,5923,AGAC (p-xylene),6 out of 303,0 out of 303,< 0.001,0.72,0,28
+A056,A,56,determinand,Monoaromatics & Oxygenates,,o-xylene,mg/kg,0.001,6603,AGAC,6 out of 303,0 out of 303,< 0.001,0.43,0,28
+A057,A,57,determinand,Monoaromatics & Oxygenates,,MTBE (Methyl Tertiary Butyl Ether),mg/kg,0.001,7480,AGAC,0 out of 303,0 out of 303,< 0.001,< 0.001,0,28
+A058,A,58,heading,,,Petroleum Hydrocarbons,,,,,,,,,1,28
+A059,A,59,text_row,Petroleum Hydrocarbons,,TIC,,,,,,,,,0,28
+A060,A,60,determinand,Petroleum Hydrocarbons,TIC,Mineral Oil (C10 - C40),mg/kg,10,-,,9 out of 10,-,< 10,1600,0,28
+A061,A,61,determinand,Petroleum Hydrocarbons,TIC,Petroleum Range Organics (C6 - C10),mg/kg,0.1,,,0 out of 1,,< 0.1,< 0.1,0,28
+A062,A,62,determinand,Petroleum Hydrocarbons,TIC,TPH C10 - C40,mg/kg,10,-,,8 out of 9,-,< 10,4400,0,28
+A063,A,63,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC5 - EC6,mg/kg,0.001,3190,AGAC,0 out of 303,0 out of 303,< 0.001,< 0.001,0,28
+A064,A,64,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC6 - EC8,mg/kg,0.001,7780,AGAC,0 out of 303,0 out of 303,< 0.001,< 0.001,0,28
+A065,A,65,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC8 - EC10,mg/kg,0.001,2000,AGAC/S4UL,5 out of 303,0 out of 303,< 0.001,2.2,0,28
+A066,A,66,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC10 - EC12,mg/kg,1,6960,AGAC,88 out of 303,0 out of 303,< 1.0,180,0,28
+A067,A,67,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC12 - EC16,mg/kg,2,58800,AGAC,110 out of 303,0 out of 303,< 2.0,450,0,28
+A068,A,68,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC16 - EC21,mg/kg,8,648000,AGAC (Ali >C16-35),116 out of 303,0 out of 303,< 8.0,600,0,28
+A069,A,69,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC21 - EC35,mg/kg,8,648000,AGAC (Ali >C16-35),132 out of 303,0 out of 303,< 8.0,2500,0,28
+A070,A,70,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC35 - EC40,mg/kg,10,,,0 out of 5,,< 10,< 10,0,28
+A071,A,71,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic > EC35 - EC44,mg/kg,8.4,648000,AGAC (Ali >C16-35),98 out of 303,0 out of 303,< 8.4,800,0,28
+A072,A,72,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic (EC5 - EC35),mg/kg,10,-,,133 out of 303,-,< 10,2900,0,28
+A073,A,73,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic (EC5 - EC44),mg/kg,10,-,,133 out of 303,-,< 10,3200,0,28
+A074,A,74,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC5 - EC7,mg/kg,0.001,,,0 out of 303,,< 0.001,< 0.001,0,28
+A075,A,75,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC7 - EC8,mg/kg,0.001,56294,AGAC (toluene),2 out of 303,0 out of 303,< 0.001,0.021,0,28
+A076,A,76,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC8 - EC10,mg/kg,0.001,3460,AGAC,8 out of 303,0 out of 303,< 0.001,5.2,0,28
+A077,A,77,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC10 - EC12,mg/kg,1,16200,AGAC,33 out of 303,0 out of 303,< 1.0,92,0,28
+A078,A,78,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC12 - EC16,mg/kg,2,36200,AGAC,101 out of 303,0 out of 303,< 2.0,790,0,28
+A079,A,79,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC16 - EC21,mg/kg,10,26600,AGAC,125 out of 303,0 out of 303,< 10,1200,0,28
+A080,A,80,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC21 - EC35,mg/kg,10,28400,AGAC,142 out of 303,0 out of 303,< 10,2400,0,28
+A081,A,81,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC35 - EC40,mg/kg,10,,,1 out of 5,,< 10,45,0,28
+A082,A,82,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic > EC35 - EC44,mg/kg,8.4,28400,AGAC,99 out of 303,0 out of 303,< 8.4,820,0,28
+A083,A,83,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic (EC5 - EC35),mg/kg,10,-,,147 out of 303,-,< 10,3200,0,28
+A084,A,84,determinand,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic (EC5 - EC44),mg/kg,10,-,,147 out of 303,-,< 10,3200,0,28
+A085,A,85,determinand,Petroleum Hydrocarbons,TIC,Total TPH - Aliphatic and Aromatic,mg/kg,98.8,-,,171 out of 303,-,< 98.8,18315,0,28
+A086,A,86,determinand,Petroleum Hydrocarbons,TIC,TPH (C8 - C10),mg/kg,0.1,-,,1 out of 9,-,< 0.1,5.2,0,28
+B001,B,1,determinand,Petroleum Hydrocarbons,TIC,TPH (C5 - C10),mg/kg,1,-,,1 out of 9,-,< 1.0,5.2,0,29
+B002,B,2,determinand,Petroleum Hydrocarbons,TIC,TPH (C8 - C40),mg/kg,10,-,,8 out of 9,-,< 10,4400,0,29
+B003,B,3,determinand,Petroleum Hydrocarbons,TIC,TPH (C35 - C40),mg/kg,10,,,1 out of 5,,< 10,45,0,29
+B004,B,4,determinand,Petroleum Hydrocarbons,TIC,TPH (C10 - C25),mg/kg,10,-,,8 out of 9,-,< 10,2700,0,29
+B005,B,5,heading,,,Miscellaneous Organics,,,,,,,,,1,29
+B006,B,6,determinand,Miscellaneous Organics,,EPH (C8 - C40),mg/kg,10,,,1 out of 1,,640,640,0,29
+B007,B,7,heading,,,VOCs,,,,,,,,,1,29
+B008,B,8,determinand,VOCs,,Chloromethane,mg/kg,0.001,0.956,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B009,B,9,determinand,VOCs,,Chloroethane,mg/kg,0.001,904,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B010,B,10,determinand,VOCs,,Bromomethane,mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B011,B,11,determinand,VOCs,,Vinyl Chloride,mg/kg,0.001,0.0594,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B012,B,12,determinand,VOCs,,Trichlorofluoromethane,mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B013,B,13,determinand,VOCs,,"1,1-Dichloroethene",mg/kg,0.001,24.3,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B014,B,14,determinand,VOCs,,"1,1,2-Trichloro 1,2,2-Trifluoroethane",mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B015,B,15,determinand,VOCs,,"Cis-1,2-dichloroethene",mg/kg,0.001,13.6,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B016,B,16,determinand,VOCs,,MTBE (Methyl Tertiary Butyl Ether),mg/kg,0.001,7480,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B017,B,17,determinand,VOCs,,"1,1-Dichloroethane",mg/kg,0.001,263,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B018,B,18,determinand,VOCs,,"2,2-Dichloropropane",mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B019,B,19,determinand,VOCs,,Trichloromethane,mg/kg,0.001,99.1,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B020,B,20,determinand,VOCs,,"1,1,1-Trichloroethane",mg/kg,0.001,660,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B021,B,21,determinand,VOCs,,"1,2-Dichloroethane",mg/kg,0.001,0.671,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B022,B,22,determinand,VOCs,,"1,1-Dichloropropene",mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B023,B,23,determinand,VOCs,,"Trans-1,2-dichloroethene",mg/kg,0.001,20.7,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B024,B,24,determinand,VOCs,,Benzene,mg/kg,0.001,26.597881,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B025,B,25,determinand,VOCs,,Tetrachloromethane,mg/kg,0.001,2.87,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B026,B,26,determinand,VOCs,,"1,2-Dichloropropane",mg/kg,0.001,3.13,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B027,B,27,determinand,VOCs,,Trichloroethene,mg/kg,0.001,1.23,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B028,B,28,determinand,VOCs,,Dibromomethane,mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B029,B,29,determinand,VOCs,,Bromodichloromethane,mg/kg,0.001,1.96,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B030,B,30,determinand,VOCs,,"Cis-1,3-dichloropropene",mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B031,B,31,determinand,VOCs,,"Trans-1,3-dichloropropene",mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B032,B,32,determinand,VOCs,,Toluene,mg/kg,0.001,56294,AGAC,3 out of 70,0 out of 70,< 0.0010,0.022,0,29
+B033,B,33,determinand,VOCs,,"1,1,2-Trichloroethane",mg/kg,0.001,89.1,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B034,B,34,determinand,VOCs,,"1,3-Dichloropropane",mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B035,B,35,determinand,VOCs,,Dibromochloromethane,mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B036,B,36,determinand,VOCs,,Tetrachloroethene,mg/kg,0.001,18.6,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B037,B,37,determinand,VOCs,,"1,2-Dibromoethane",mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B038,B,38,determinand,VOCs,,Chlorobenzene,mg/kg,0.001,55.6,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B039,B,39,determinand,VOCs,,"1,1,1,2-Tetrachloroethane",mg/kg,0.001,108,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B040,B,40,determinand,VOCs,,Ethylbenzene,mg/kg,0.001,5706,AGAC,3 out of 70,0 out of 70,< 0.0010,0.74,0,29
+B041,B,41,determinand,VOCs,,p & m-Xylene,mg/kg,0.001,5923,AGAC (p-xylene),4 out of 70,0 out of 70,< 0.0010,0.72,0,29
+B042,B,42,determinand,VOCs,,Styrene,mg/kg,0.001,3170,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B043,B,43,determinand,VOCs,,Tribromomethane,mg/kg,0.001,714,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B044,B,44,determinand,VOCs,,o-Xylene,mg/kg,0.001,6603,AGAC,4 out of 70,0 out of 70,< 0.0010,0.43,0,29
+B045,B,45,determinand,VOCs,,"1,1,2,2-Tetrachloroethane",mg/kg,0.001,274,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B046,B,46,determinand,VOCs,,Isopropylbenzene,mg/kg,0.001,1300,AGAC,3 out of 70,0 out of 70,< 0.0010,0.15,0,29
+B047,B,47,determinand,VOCs,,Bromobenzene,mg/kg,0.001,92,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B048,B,48,determinand,VOCs,,n-Propylbenzene,mg/kg,0.001,3860,AGAC,4 out of 70,0 out of 70,< 0.0010,0.038,0,29
+B049,B,49,determinand,VOCs,,2-Chlorotoluene,mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B050,B,50,determinand,VOCs,,4-Chlorotoluene,mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B051,B,51,determinand,VOCs,,"1,3,5-Trimethylbenzene",mg/kg,0.001,-,,4 out of 70,-,< 0.0010,0.26,0,29
+B052,B,52,determinand,VOCs,,tert-Butylbenzene,mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B053,B,53,determinand,VOCs,,"1,2,4-Trimethylbenzene",mg/kg,0.001,39.4,AGAC,5 out of 70,0 out of 70,< 0.0010,0.98,0,29
+B054,B,54,determinand,VOCs,,sec-Butylbenzene,mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B055,B,55,determinand,VOCs,,"1,3-Dichlorobenzene",mg/kg,0.001,29.9,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B056,B,56,determinand,VOCs,,p-Isopropyltoluene,mg/kg,0.001,-,,3 out of 70,-,< 0.0010,0.067,0,29
+B057,B,57,determinand,VOCs,,"1,2-Dichlorobenzene",mg/kg,0.001,2020,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B058,B,58,determinand,VOCs,,"1,4-Dichlorobenzene",mg/kg,0.001,4220,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B059,B,59,determinand,VOCs,,Butylbenzene,mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B060,B,60,determinand,VOCs,,"1,2-Dibromo-3-chloropropane",mg/kg,0.001,-,,2 out of 70,-,< 0.0010,< 0.0010,0,29
+B061,B,61,determinand,VOCs,,"1,2,4-Trichlorobenzene",mg/kg,0.001,215,AGAC,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B062,B,62,determinand,VOCs,,Hexachlorobutadiene,mg/kg,0.001,30.7,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B063,B,63,determinand,VOCs,,"1,2,3-Trichlorobenzene",mg/kg,0.001,102,AGAC/S4UL,2 out of 70,0 out of 70,< 0.0010,< 0.0010,0,29
+B064,B,64,heading,,,SVOCs,,,,,,,,,1,29
+B065,B,65,determinand,SVOCs,,Aniline,mg/kg,0.1,-,,0 out of 70,-,< 0.1,< 0.1,0,29
+B066,B,66,determinand,SVOCs,,Phenol,mg/kg,0.2,440,S4UL (direct contact),0 out of 70,0 out of 70,< 0.2,< 0.2,0,29
+B067,B,67,determinand,SVOCs,,2-Chlorophenol,mg/kg,0.1,3500,AGAC,0 out of 70,0 out of 70,< 0.1,< 0.1,0,29
+B068,B,68,determinand,SVOCs,,Bis(2-chloroethyl)ether,mg/kg,0.2,-,,0 out of 70,-,< 0.2,< 0.2,0,29
+B069,B,69,determinand,SVOCs,,"1,3-Dichlorobenzene",mg/kg,0.2,29.9,AGAC/S4UL,2 out of 70,0 out of 70,< 0.2,3.4,0,29
+B070,B,70,determinand,SVOCs,,"1,2-Dichlorobenzene",mg/kg,0.1,2020,AGAC,0 out of 70,0 out of 70,< 0.1,< 0.1,0,29
+B071,B,71,determinand,SVOCs,,"1,4-Dichlorobenzene",mg/kg,0.2,4220,AGAC,1 out of 70,0 out of 70,< 0.2,1,0,29
+B072,B,72,determinand,SVOCs,,Bis(2-chloroisopropyl)ether,mg/kg,0.1,-,,0 out of 70,-,< 0.1,< 0.1,0,29
+B073,B,73,determinand,SVOCs,,2-Methylphenol,mg/kg,0.3,160000,AGAC,0 out of 70,0 out of 70,< 0.3,< 0.3,0,29
+B074,B,74,determinand,SVOCs,,Hexachloroethane,mg/kg,0.05,20.9,AGAC,0 out of 70,0 out of 70,< 0.05,< 0.05,0,29
+B075,B,75,determinand,SVOCs,,Nitrobenzene,mg/kg,0.3,-,,0 out of 70,-,< 0.3,< 0.3,0,29
+B076,B,76,determinand,SVOCs,,4-Methylphenol,mg/kg,0.2,162000,AGAC,0 out of 70,0 out of 70,< 0.2,< 0.2,0,29
+B077,B,77,determinand,SVOCs,,Isophorone,mg/kg,0.2,-,,0 out of 70,-,< 0.2,< 0.2,0,29
+B078,B,78,determinand,SVOCs,,2-Nitrophenol,mg/kg,0.3,-,,0 out of 70,-,< 0.3,< 0.3,0,29
+B079,B,79,determinand,SVOCs,,"2,4-Dimethylphenol",mg/kg,0.3,15700,AGAC,1 out of 70,0 out of 70,< 0.3,0.6,0,29
+B080,B,80,determinand,SVOCs,,Bis(2-chloroethoxy)methane,mg/kg,0.3,-,,0 out of 70,-,< 0.3,< 0.3,0,29
+B081,B,81,determinand,SVOCs,,"1,2,4-Trichlorobenzene",mg/kg,0.3,215,AGAC,0 out of 70,0 out of 70,< 0.3,< 0.3,0,29
+B082,B,82,determinand,SVOCs,,Naphthalene,mg/kg,0.05,193,AGAC,27 out of 70,0 out of 70,< 0.05,71,0,29
+B083,B,83,determinand,SVOCs,,"2,4-Dichlorophenol",mg/kg,0.3,3420,AGAC,0 out of 70,0 out of 70,< 0.3,< 0.3,0,29
+B084,B,84,determinand,SVOCs,,4-Chloroaniline,mg/kg,0.1,-,,2 out of 70,-,< 0.1,13,0,29
+B085,B,85,determinand,SVOCs,,Hexachlorobutadiene,mg/kg,0.1,30.7,AGAC/S4UL,0 out of 70,0 out of 70,< 0.1,< 0.1,0,29
+B086,B,86,determinand,SVOCs,,4-Chloro-3-methylphenol,mg/kg,0.1,-,,0 out of 70,-,< 0.1,< 0.1,0,29
+B087,B,87,determinand,SVOCs,,"2,4,6-Trichlorophenol",mg/kg,0.1,3850,AGAC,0 out of 70,0 out of 70,< 0.1,< 0.1,0,29
+B088,B,88,determinand,SVOCs,,"2,4,5-Trichlorophenol",mg/kg,0.2,3500,S4UL,0 out of 70,0 out of 70,< 0.2,< 0.2,0,29
+B089,B,89,determinand,SVOCs,,2-Methylnaphthalene,mg/kg,0.1,-,,16 out of 70,-,< 0.1,20,0,29
+B090,B,90,determinand,SVOCs,,2-Chloronaphthalene,mg/kg,0.1,370,AGAC,0 out of 70,0 out of 70,< 0.1,< 0.1,0,29
+B091,B,91,determinand,SVOCs,,Dimethylphthalate,mg/kg,0.1,-,,0 out of 70,-,< 0.1,< 0.1,0,29
+B092,B,92,determinand,SVOCs,,"2,6-Dinitrotoluene",mg/kg,0.1,1850,AGAC,0 out of 70,0 out of 70,< 0.1,< 0.1,0,29
+B093,B,93,determinand,SVOCs,,Acenaphthylene,mg/kg,0.05,83200,AGAC,16 out of 70,0 out of 70,< 0.05,11,0,29
+B094,B,94,determinand,SVOCs,,Acenaphthene,mg/kg,0.05,83700,AGAC,22 out of 70,0 out of 70,< 0.05,58,0,29
+B095,B,95,determinand,SVOCs,,"2,4-Dinitrotoluene",mg/kg,0.2,3720,AGAC,0 out of 70,0 out of 70,< 0.2,< 0.2,0,29
+B096,B,96,determinand,SVOCs,,Dibenzofuran,mg/kg,0.2,-,,13 out of 70,-,< 0.2,47,0,29
+C001,C,1,determinand,SVOCs,,4-Chlorophenyl phenyl ether,mg/kg,0.3,-,,0 out of 70,-,< 0.3,< 0.3,0,30
+C002,C,2,determinand,SVOCs,,Diethyl phthalate,mg/kg,0.2,144000,AGAC,0 out of 70,0 out of 70,< 0.2,< 0.2,0,30
+C003,C,3,determinand,SVOCs,,4-Nitroaniline,mg/kg,0.2,-,,0 out of 70,-,< 0.2,< 0.2,0,30
+C004,C,4,determinand,SVOCs,,Fluorene,mg/kg,0.05,63000,AGAC/S4UL,21 out of 70,0 out of 70,< 0.05,52,0,30
+C005,C,5,determinand,SVOCs,,Azobenzene,mg/kg,0.3,-,,0 out of 70,-,< 0.3,< 0.3,0,30
+C006,C,6,determinand,SVOCs,,Bromophenyl phenyl ether,mg/kg,0.2,-,,0 out of 70,-,< 0.2,< 0.2,0,30
+C007,C,7,determinand,SVOCs,,Hexachlorobenzene,mg/kg,0.3,104,AGAC,0 out of 70,0 out of 70,< 0.3,< 0.3,0,30
+C008,C,8,determinand,SVOCs,,Phenanthrene,mg/kg,0.05,21900,AGAC,53 out of 70,0 out of 70,< 0.05,320,0,30
+C009,C,9,determinand,SVOCs,,Anthracene,mg/kg,0.05,523000,AGAC,41 out of 70,0 out of 70,< 0.05,91,0,30
+C010,C,10,determinand,SVOCs,,Carbazole,mg/kg,0.3,-,,9 out of 70,-,< 0.3,38,0,30
+C011,C,11,determinand,SVOCs,,Dibutyl phthalate,mg/kg,0.2,15400,AGAC,0 out of 70,0 out of 70,< 0.2,< 0.2,0,30
+C012,C,12,determinand,SVOCs,,Anthraquinone,mg/kg,0.3,-,,3 out of 70,-,< 0.3,26,0,30
+C013,C,13,determinand,SVOCs,,Fluoranthene,mg/kg,0.05,22600,AGAC,53 out of 70,0 out of 70,< 0.05,300,0,30
+C014,C,14,determinand,SVOCs,,Pyrene,mg/kg,0.05,54200,AGAC,53 out of 70,0 out of 70,< 0.05,290,0,30
+C015,C,15,determinand,SVOCs,,Butyl benzyl phthalate,mg/kg,0.3,940280,AGAC,0 out of 70,0 out of 70,< 0.3,< 0.3,0,30
+C016,C,16,determinand,SVOCs,,Benzo(a)anthracene,mg/kg,0.05,167,AGAC,51 out of 70,1 out of 70,< 0.05,170,0,30
+C017,C,17,determinand,SVOCs,,Chrysene,mg/kg,0.05,346,AGAC,51 out of 70,0 out of 70,< 0.05,120,0,30
+C018,C,18,determinand,SVOCs,,Benzo(b)fluoranthene,mg/kg,0.05,44.3,AGAC/S4UL,48 out of 70,2 out of 70,< 0.05,170,0,30
+C019,C,19,determinand,SVOCs,,Benzo(k)fluoranthene,mg/kg,0.05,1170,AGAC,48 out of 70,0 out of 70,< 0.05,53,0,30
+C020,C,20,determinand,SVOCs,,Benzo(a)pyrene,mg/kg,0.05,35.2,AGAC/S4UL,48 out of 70,2 out of 70,< 0.05,130,0,30
+C021,C,21,determinand,SVOCs,,"Indeno(1,2,3-cd)pyrene",mg/kg,0.05,501,AGAC,43 out of 70,0 out of 70,< 0.05,66,0,30
+C022,C,22,determinand,SVOCs,,"Di-benzo(a,h)anthracene",mg/kg,0.05,3.53,AGAC/S4UL,26 out of 70,2 out of 70,< 0.05,18,0,30
+C023,C,23,determinand,SVOCs,,Benzo(ghi)perylene,mg/kg,0.05,3930,AGAC,43 out of 70,0 out of 70,< 0.05,67,0,30
+C024,C,24,heading,,,PCBs,,,,,,,,,1,30
+C025,C,25,determinand,PCBs,,PCB Congener 077,mg/kg,0.001,0.000016,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C026,C,26,determinand,PCBs,,PCB Congener 081,mg/kg,0.001,0.000001,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C027,C,27,determinand,PCBs,,PCB Congener 105,mg/kg,0.001,0.000074,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C028,C,28,determinand,PCBs,,PCB Congener 114,mg/kg,0.001,0.000004,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C029,C,29,determinand,PCBs,,PCB Congener 118,mg/kg,0.001,0.000171,Median UK urban concentration,7 out of 45,7 out of 45,< 0.001,0.023,0,30
+C030,C,30,determinand,PCBs,,PCB Congener 123,mg/kg,0.001,0.000006,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C031,C,31,determinand,PCBs,,PCB Congener 126,mg/kg,0.001,0.000005,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C032,C,32,determinand,PCBs,,PCB Congener 156,mg/kg,0.001,0.000032,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C033,C,33,determinand,PCBs,,PCB Congener 157,mg/kg,0.001,0.000008,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C034,C,34,determinand,PCBs,,PCB Congener 167,mg/kg,0.001,0.000013,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C035,C,35,determinand,PCBs,,PCB Congener 169,mg/kg,0.001,0.000001,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C036,C,36,determinand,PCBs,,PCB Congener 189,mg/kg,0.001,0.000005,Median UK urban concentration,0 out of 45,0 out of 45,< 0.001,< 0.001,0,30
+C037,C,37,determinand,PCBs,,Total PCBs,mg/kg,0.012,,,1 out of 45,,< 0.012,0.023,0,30
+C038,C,38,text_row,PCBs,,PCBs by GC-MS,,,,,,,,,0,30
+C039,C,39,determinand,PCBs,PCBs by GC-MS,PCB Congener 28,mg/kg,0.001,-,,3 out of 11,-,< 0.001,0.011,0,30
+C040,C,40,determinand,PCBs,PCBs by GC-MS,PCB Congener 52,mg/kg,0.001,-,,3 out of 11,-,< 0.001,0.011,0,30
+C041,C,41,determinand,PCBs,PCBs by GC-MS,PCB Congener 101,mg/kg,0.001,-,,3 out of 11,-,< 0.001,0.022,0,30
+C042,C,42,determinand,PCBs,PCBs by GC-MS,PCB Congener 118,mg/kg,0.001,0.000171,Median UK urban concentration,3 out of 11,3 out of 11,< 0.001,0.025,0,30
+C043,C,43,determinand,PCBs,PCBs by GC-MS,PCB Congener 138,mg/kg,0.001,-,,3 out of 11,-,< 0.001,0.032,0,30
+C044,C,44,determinand,PCBs,PCBs by GC-MS,PCB Congener 153,mg/kg,0.001,-,,4 out of 11,-,< 0.001,0.041,0,30
+C045,C,45,determinand,PCBs,PCBs by GC-MS,PCB Congener 180,mg/kg,0.001,-,,3 out of 11,-,< 0.001,0.042,0,30
+C046,C,46,text_row,PCBs,,Total PCBs by GC-MS,,,,,,,,,0,30
+C047,C,47,determinand,PCBs,Total PCBs by GC-MS,Total PCBs,mg/kg,0.007,-,,3 out of 11,-,< 0.007,0.15,0,30
+C048,C,48,heading,,,PFAS Suite 3,,,,,,,,,1,30
+C049,C,49,determinand,PFAS Suite 3,,PFBS C4 Sulphonate,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C050,C,50,determinand,PFAS Suite 3,,PHPS C5 Sulphonate,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C051,C,51,determinand,PFAS Suite 3,,PFHxS C6 Sulphonate,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C052,C,52,determinand,PFAS Suite 3,,PFHpS C7 Sulphonate,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C053,C,53,determinand,PFAS Suite 3,,PFOS C8 Sulphonate,µg/kg,0.1,-,,8 out of 14,-,< 0.1,53,0,30
+C054,C,54,determinand,PFAS Suite 3,,PFNS C9 Sulphonate,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C055,C,55,determinand,PFAS Suite 3,,PFDS C10 Sulphonate,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C056,C,56,determinand,PFAS Suite 3,,PFUdS C11 Sulphonate,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C057,C,57,determinand,PFAS Suite 3,,PFDoS C12 Sulphonate,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C058,C,58,determinand,PFAS Suite 3,,PFBA C4 Carboxylic acid,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C059,C,59,determinand,PFAS Suite 3,,PFPeA C5 Carboxylic acid,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C060,C,60,determinand,PFAS Suite 3,,PFHxA C6 Carboxylic acid,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C061,C,61,determinand,PFAS Suite 3,,PFHpA C7 Carboxylic acid,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C062,C,62,determinand,PFAS Suite 3,,PFOA C8 Carboxylic acid,µg/kg,0.1,-,,1 out of 14,-,< 0.1,1.1,0,30
+C063,C,63,determinand,PFAS Suite 3,,PFNA C9 Carboxylic acid,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C064,C,64,determinand,PFAS Suite 3,,PFDA C10 Carboxylic acid,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C065,C,65,determinand,PFAS Suite 3,,PFUdA C11 Carboxylic acid,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C066,C,66,determinand,PFAS Suite 3,,PFDoA C12 Carboxylic acid,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C067,C,67,determinand,PFAS Suite 3,,FOSA C8 Sulphonamides,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C068,C,68,determinand,PFAS Suite 3,,NMeFOSA C9 Sulphonamides,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C069,C,69,determinand,PFAS Suite 3,,NEtFOSA C10 Sulphonamides,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C070,C,70,determinand,PFAS Suite 3,,NMeFOSE C11 Sulphonamidoethanols,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C071,C,71,determinand,PFAS Suite 3,,NEtFOSE C12 Sulphonamidoethanols,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C072,C,72,determinand,PFAS Suite 3,,FOSAA C10 Sulphonamidoacetic acids,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C073,C,73,determinand,PFAS Suite 3,,NMeFOSAA C11 Sulphonamidoacetic acids,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C074,C,74,determinand,PFAS Suite 3,,NEtFOSAA C12 Sulphonamidoacetic acids,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C075,C,75,determinand,PFAS Suite 3,,4:2FTOH C6 Telomer alcohols,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C076,C,76,determinand,PFAS Suite 3,,6:2FTOH C8 Telomer alcohols,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C077,C,77,determinand,PFAS Suite 3,,8:2FTOH C10 Telomer alcohols,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C078,C,78,determinand,PFAS Suite 3,,10:2FTOH C12 Telomer alcohols,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C079,C,79,determinand,PFAS Suite 3,,6:2FTA C8 Telomer acids,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C080,C,80,determinand,PFAS Suite 3,,8:2FTA C10 Telomer acids,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C081,C,81,determinand,PFAS Suite 3,,10:2FTA C12 Telomer acids,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C082,C,82,determinand,PFAS Suite 3,,6:2FTUA C8 Telomer unsaturated acids,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C083,C,83,determinand,PFAS Suite 3,,8:2FTUA C10 Telomer unsaturated acids,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C084,C,84,determinand,PFAS Suite 3,,10:2FTUA C12 Telomer unsaturated acids,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C085,C,85,determinand,PFAS Suite 3,,4:2FTS C6 Telomer Sulphonates,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C086,C,86,determinand,PFAS Suite 3,,6:2FTS C8 Telomer Sulphonates,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30
+C087,C,87,determinand,PFAS Suite 3,,8:2FTS C10 Telomer Sulphonates,µg/kg,0.1,-,,0 out of 14,-,< 0.1,< 0.1,0,30

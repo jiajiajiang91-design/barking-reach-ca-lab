@@ -1,0 +1,67 @@
+total checks: 60
+match: 60
+no match: 0
+  Part D digest (28 numeric + 12 verbatim quotes): 40/40
+  C4SL quotes: 10/10
+  Phase 1 key extreme values (raw page text): 10/10
+
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p14 N01: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p14 N02: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p20 N03: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p22 N04: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p23 N05: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p25 N06: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p26 N07: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p29 N08: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p33 N09: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p34 N10: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p37 N11: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p38 N12: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p39 N13: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p40 N14: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p40 N15: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p41 N16: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p41 N17: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p42 N18: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p43 N19: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p46 N20: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p60 N21: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p68 N22: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p69 N23: confirmed
+yes digest_numeric   GCRA_InitialRemediationStrategy_Seg001.pdf p76 N24: confirmed
+yes digest_numeric   Phase2_GCRA_p0001-0100.pdf p14 N25: confirmed
+yes digest_numeric   Phase2_GCRA_p0001-0100.pdf p21 N26: confirmed
+yes digest_numeric   Phase2_GCRA_p0001-0100.pdf p22 N27: confirmed
+yes digest_numeric   Phase2_GCRA_p0001-0100.pdf p23 N28: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p9 Q01: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p14 Q02: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p27 Q03: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p33 Q04: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p40 Q05: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p44 Q06: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p44 Q07: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p65 Q08: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p69 Q09: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p71 Q10: confirmed
+yes digest_quote     GCRA_InitialRemediationStrategy_Seg001.pdf p74 Q11: confirmed
+yes digest_quote     Phase2_GCRA_p0001-0100.pdf p33 Q12: confirmed
+yes c4sl_quote       DEFRA2014_SP1010_C4SL_Policy_Companion_Document.pdf p13 Arsenic: verified against raw PDF text (whitespace stripped)
+yes c4sl_quote       DEFRA2014_SP1010_C4SL_Policy_Companion_Document.pdf p13 Benzene: verified against raw PDF text (whitespace stripped)
+yes c4sl_quote       DEFRA2014_SP1010_C4SL_Policy_Companion_Document.pdf p13 Benzo(a)pyrene: verified against raw PDF text (whitespace stripped)
+yes c4sl_quote       DEFRA2014_SP1010_C4SL_Policy_Companion_Document.pdf p13 Cadmium: verified against raw PDF text (whitespace stripped)
+yes c4sl_quote       DEFRA2014_SP1010_C4SL_Policy_Companion_Document.pdf p13 Chromium VI: verified against raw PDF text (whitespace stripped)
+yes c4sl_quote       DEFRA2014_SP1010_C4SL_Policy_Companion_Document.pdf p13 Lead: verified against raw PDF text (whitespace stripped)
+yes c4sl_quote       CLAIRE2014_SP1010_C4SL_Project_Erratum_Dec2014.pdf p2 Arsenic: verified against raw PDF text (whitespace stripped)
+yes c4sl_quote       CLAIRE2014_SP1010_C4SL_Project_Erratum_Dec2014.pdf p2 Benzene: verified against raw PDF text (whitespace stripped)
+yes c4sl_quote       CLAIRE2014_SP1010_C4SL_Project_Erratum_Dec2014.pdf p3 Benzo(a)pyrene: verified against raw PDF text (whitespace stripped)
+yes c4sl_quote       CLAIRE2014_SP1010_C4SL_Project_Erratum_Dec2014.pdf p3 Cadmium: verified against raw PDF text (whitespace stripped)
+yes phase1_raw_text  GCRA_InitialRemediationStrategy_Seg005.pdf p31 BH036A (Arsenic max (BH036A 1.5 m)): raw page extract_text check (no parser import; column alignment verified by 02/03)
+yes phase1_raw_text  GCRA_InitialRemediationStrategy_Seg005.pdf p31 BH036 (Arsenic 10,000 (BH036 0.9 m)): raw page extract_text check (no parser import; column alignment verified by 02/03)
+yes phase1_raw_text  GCRA_InitialRemediationStrategy_Seg005.pdf p37 TP006 (Lead max (TP006 0.8 m)): raw page extract_text check (no parser import; column alignment verified by 02/03)
+yes phase1_raw_text  GCRA_InitialRemediationStrategy_Seg005.pdf p40 TP039 (Benzo(a)pyrene max (TP039 0.9 m)): raw page extract_text check (no parser import; column alignment verified by 02/03)
+yes phase1_raw_text  GCRA_InitialRemediationStrategy_Seg005.pdf p40 TP032 (Total Cyanide max (TP032 2.1 m)): raw page extract_text check (no parser import; column alignment verified by 02/03)
+yes phase1_raw_text  GCRA_InitialRemediationStrategy_Seg005.pdf p43 TP055 (Aliphatic EC5-EC44 max (TP055 2.9 m)): raw page extract_text check (no parser import; column alignment verified by 02/03)
+yes phase1_raw_text  GCRA_InitialRemediationStrategy_Seg005.pdf p43 TP055 (Aromatic EC5-EC44 at TP055 2.9 m): raw page extract_text check (no parser import; column alignment verified by 02/03)
+yes phase1_raw_text  GCRA_InitialRemediationStrategy_Seg005.pdf p43 TP055 (A085 buggy triple-counted total at TP055 2.9 m): raw page extract_text check (no parser import; column alignment verified by 02/03)
+yes phase1_raw_text  GCRA_InitialRemediationStrategy_Seg005.pdf p43 TP052 (Asbestos quantification max (TP052 2.8 m)): raw page extract_text check (no parser import; column alignment verified by 02/03)
+yes phase1_raw_text  GCRA_InitialRemediationStrategy_Seg005.pdf p34 BH047 (Chromium VI only detection (BH047 0.2 m)): raw page extract_text check (no parser import; column alignment verified by 02/03)

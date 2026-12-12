@@ -1,0 +1,38 @@
+== 1. sampled Made Ground locations ==
+locations: 117 ; placed in a cell: 117 ; not within 7.5 m of the grid: []
+zone differs from 05_分区统计与空间检验/hole_zone: ['TP043']
+
+== 2. sampled locations per zone and level ==
+level      low  medium  high   n
+grid_zone                       
+North       22       2     1  25
+Central     43       2     1  46
+Texaco      14       2     3  19
+Breach      10       6    11  27
+share: {'North': {'low': 0.88, 'medium': 0.08, 'high': 0.04}, 'Central': {'low': 0.93, 'medium': 0.04, 'high': 0.02}, 'Texaco': {'low': 0.74, 'medium': 0.11, 'high': 0.16}, 'Breach': {'low': 0.37, 'medium': 0.22, 'high': 0.41}}
+median level per zone (used for cells without a sampling location): {'North': 'low', 'Central': 'low', 'Texaco': 'low', 'Breach': 'medium'}
+
+== 3. cells ==
+cells: 6843 ; measured: 117 ; structure: 15
+
+level_main (cells):
+level_main   low  medium  high  structure
+zone                                     
+North       1392       2     1          0
+Central     3352       2     1         15
+Texaco       807       2     3          0
+Breach        10    1245    11          0
+all         5561    1251    16         15
+area ha: {'low': 13.9, 'medium': 3.13, 'high': 0.04, 'structure': 0.04}
+
+level_nearest_in_zone (cells):
+level_nearest_in_zone   low  medium  high  structure
+zone                                                
+North                  1233     134    28          0
+Central                3196     103    56         15
+Texaco                  578      98   136          0
+Breach                  475     270   521          0
+all                    5482     605   741         15
+area ha: {'low': 13.7, 'medium': 1.51, 'high': 1.85, 'structure': 0.04}
+
+nearest-location distance for unsampled cells: median 16.6 m, p90 30.6 m, max 63.1 m

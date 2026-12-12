@@ -1,0 +1,18 @@
+class_label,pixels_in_grid,cells_majority,area_ha_from_pixels
+none,3870559,5552,13.921
+Power station structures,588069,855,2.115
+Fuel pumping station,329,0,0.001
+Oil store,246,0,0.001
+Chemical storage,20484,33,0.074
+Hazardous waste store,873,2,0.003
+Electricity substations,11262,15,0.041
+Transformer or generator bunds,30554,44,0.11
+Transformers or generators,7842,10,0.028
+Reserve feed water tank,401,0,0.001
+Demin water tanks,13828,18,0.05
+Effluent tanks,3980,6,0.014
+Raw water tank,25236,35,0.091
+Chemical tanks,20126,27,0.072
+Chemical tank bunds,1055,1,0.004
+Fuel or oil tanks,26837,39,0.097
+"Fuel or oil tank bunds | External plant: fuel distillate transfer and lube oil skids,",134698,206,0.484

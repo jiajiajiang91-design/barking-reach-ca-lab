@@ -1,0 +1,45 @@
+determinand rows: 257
+rows fully compared over all 304 sample columns with zero disagreement: 255
+result cells compared: 29087; disagreements: 0
+rows with at least one block not comparable by route 2: 2
+
+focus determinands (route 1 results / compared / agree / disagree / columns not comparable):
+  A005 [] Asbestos in Soil: 164 / 164 / 164 / 0 / 0
+  A010 [General Inorganics] Total Cyanide: 303 / 303 / 303 / 0 / 0
+  A030 [Speciated PAHs] Benzo(a)pyrene: 303 / 303 / 303 / 0 / 0
+  A038 [Heavy Metals / Metalloids] Arsenic (aqua regia extractable): 303 / 303 / 303 / 0 / 0
+  A045 [Heavy Metals / Metalloids] Lead (aqua regia extractable): 303 / 303 / 303 / 0 / 0
+  A052 [Monoaromatics & Oxygenates] Benzene: 303 / 303 / 303 / 0 / 0
+  A063 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC5 - EC6: 303 / 303 / 303 / 0 / 0
+  A064 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC6 - EC8: 303 / 303 / 303 / 0 / 0
+  A065 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC8 - EC10: 303 / 303 / 303 / 0 / 0
+  A066 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC10 - EC12: 303 / 303 / 303 / 0 / 0
+  A067 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC12 - EC16: 303 / 303 / 303 / 0 / 0
+  A068 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC16 - EC21: 303 / 303 / 303 / 0 / 0
+  A069 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC21 - EC35: 303 / 303 / 303 / 0 / 0
+  A070 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic >EC35 - EC40: 5 / 5 / 5 / 0 / 0
+  A071 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic > EC35 - EC44: 303 / 303 / 303 / 0 / 0
+  A072 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic (EC5 - EC35): 303 / 303 / 303 / 0 / 0
+  A073 [Petroleum Hydrocarbons] TPH-CWG - Aliphatic (EC5 - EC44): 303 / 303 / 303 / 0 / 0
+  A074 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC5 - EC7: 303 / 303 / 303 / 0 / 0
+  A075 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC7 - EC8: 303 / 303 / 303 / 0 / 0
+  A076 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC8 - EC10: 303 / 303 / 303 / 0 / 0
+  A077 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC10 - EC12: 303 / 303 / 303 / 0 / 0
+  A078 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC12 - EC16: 303 / 303 / 303 / 0 / 0
+  A079 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC16 - EC21: 303 / 303 / 303 / 0 / 0
+  A080 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC21 - EC35: 303 / 303 / 303 / 0 / 0
+  A081 [Petroleum Hydrocarbons] TPH-CWG - Aromatic >EC35 - EC40: 5 / 5 / 5 / 0 / 0
+  A082 [Petroleum Hydrocarbons] TPH-CWG - Aromatic > EC35 - EC44: 303 / 303 / 303 / 0 / 0
+  A083 [Petroleum Hydrocarbons] TPH-CWG - Aromatic (EC5 - EC35): 303 / 303 / 303 / 0 / 0
+  A084 [Petroleum Hydrocarbons] TPH-CWG - Aromatic (EC5 - EC44): 303 / 303 / 303 / 0 / 0
+  A085 [Petroleum Hydrocarbons] Total TPH - Aliphatic and Aromatic: 303 / 303 / 303 / 0 / 0
+  B024 [VOCs] Benzene: 70 / 70 / 70 / 0 / 0
+  C020 [SVOCs] Benzo(a)pyrene: 70 / 70 / 70 / 0 / 0
+
+rows not fully comparable by route 2:
+  A004 Asbestos in Soil Screen / Identification Name: 180 sample columns (pages 28,31,34,37,40,43,46)
+  A059 TIC: 27 sample columns (pages 34)
+
+notes:
+
+disagreements:

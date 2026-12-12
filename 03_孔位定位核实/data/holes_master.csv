@@ -1,0 +1,145 @@
+phase,hole_id,easting,northing,n_samples,strata,depth_min_m,depth_max_m,coord_source,coord_sigma_m,notes
+P1,BH001,549037.157,182755.529,3,ALV;MG;PEAT,0.35,3.9,routeD_vec,0.5,
+P1,BH002,549082.1,182757.36,2,ALV;MG,1.0,1.75,routeD_vec,0.5,
+P1,BH003,549096.629,182675.367,2,MG;PEAT,1.4,3.7,routeD_vec,0.5,
+P1,BH004,549197.029,182739.91,3,MG;PEAT;RTD,1.0,11.3,routeD_vec,0.5,
+P1,BH005,549044.583,182722.055,3,MG;PEAT;RTD,1.6,6.5,routeD_vec,1.0,vector symbol not detected in Drawing 4 raster; cross-checked via Route A/B where available
+P1,BH006,549133.024,182714.928,4,MG;PEAT;RTD,0.15,6.0,routeD_vec,0.5,
+P1,BH007,549037.278,182682.374,4,ALV;LMBE;MG;TS,0.75,20.35,routeD_vec,0.5,
+P1,BH008,549138.309,182688.623,4,CHALK;LMBE;MG;TS,0.9,36.5,routeD_vec,0.5,V013 (BH008); label sits upper-right of symbol (BH053 is V015 to the southwest)
+P1,BH009,549160.349,182629.956,2,ALV;MG,1.1,2.6,routeD_vec,0.5,
+P1,BH010,549028.172,182607.945,2,MG;PEAT,0.6,2.65,routeD_vec,0.5,
+P1,BH011,549173.008,182608.062,3,MG;PEAT;RTD,1.4,14.8,routeD_vec,0.5,
+P1,BH012,549114.998,182552.905,4,ALV;MG;PEAT;RTD,0.8,7.0,routeD_vec,0.5,
+P1,BH013,548987.909,182544.966,3,ALV;MG;PEAT,1.0,4.5,routeD_vec,0.5,
+P1,BH014,549053.047,182544.925,4,MG;PEAT;RTD,0.55,7.4,routeD_vec,0.5,
+P1,BH015,549168.733,182525.767,6,ALV;LMBE;MG;RTD;TS,0.7,20.5,routeD_vec,0.5,
+P1,BH016,549014.039,182497.9,2,ALV;MG,0.5,1.6,routeD_vec,0.5,
+P1,BH017,549151.571,182496.556,2,ALV;MG,0.35,1.8,routeD_vec,0.5,
+P1,BH018,548992.387,182464.877,5,ALV;CHALK;MG;RTD;TS,0.2,34.3,routeD_vec,0.5,
+P1,BH019,548991.024,182424.898,4,ALV;MG;PEAT;RTD,0.3,7.2,routeD_vec,0.5,
+P1,BH020,549130.643,182430.707,6,ALV;LMBE;MG;PEAT;RTD;TS,1.5,16.7,routeD_vec,0.5,
+P1,BH021,549099.496,182379.281,4,MG;PEAT;RTD;TS,0.9,14.8,routeD_vec,0.5,
+P1,BH022,549035.43,182380.582,2,MG;PEAT,0.6,3.9,routeD_vec,0.5,
+P1,BH023,549156.022,182364.114,2,MG;PEAT,0.95,3.0,routeD_vec,0.5,
+P1,BH024,548971.0,182341.903,5,LMBE;MG;PEAT;TS,0.7,19.0,routeD_vec,0.5,
+P1,BH025,549168.058,182336.659,3,CHALK;MG;TS,0.6,33.4,routeD_vec,0.5,
+P1,BH026,549143.501,182322.508,4,LMBE;MG;PEAT;RTD,0.9,14.8,routeD_vec,1.0,vector symbol not detected in Drawing 4 raster; cross-checked via Route A/B where available
+P1,BH027,549176.221,182311.463,3,ALV;MG;RTD,0.9,7.6,routeD_vec,0.5,
+P1,BH028,548961.06,182290.434,2,MG;PEAT,0.55,4.5,routeD_vec,0.5,
+P1,BH029,549074.037,182277.872,2,ALV;MG,0.85,2.2,routeD_vec,0.5,
+P1,BH030,549229.331,182272.346,5,MG;RTD,1.55,11.3,routeD_vec,0.5,
+P1,BH031,549024.226,182243.659,3,ALV;MG;RTD,0.6,11.0,routeD_vec,0.5,
+P1,BH032,549155.381,182213.929,3,ALV;MG;RTD,4.3,13.0,routeD_vec,0.5,
+P1,BH033,549000.723,182208.493,3,LMBE;MG;RTD,1.0,18.4,routeD_vec,0.5,
+P1,BH034,549128.935,182202.656,5,ALV;MG;PEAT;RTD,1.95,14.7,routeD_vec,0.5,
+P1,BH035,549013.988,182178.878,2,ALV;MG,1.2,1.6,routeD_vec,0.5,
+P1,BH036,549068.885,182183.192,1,MG,0.9,0.9,routeD_vec,0.5,
+P1,BH036A,549068.885,182183.192,2,ALV;MG,1.5,2.5,routeD_vec_adjacent_redrill,3.0,"re-drill adjacent to BH036 (V085, ~2-3 m offset on Drawings 6-7; no separate vector symbol on AGI p6); previously misassigned to TP044 (V086) and corrected 2026-12-03"
+P1,BH037,549183.867,182161.777,6,MG;RTD,0.9,12.8,routeD_vec,0.5,
+P1,BH038,549216.623,182163.994,7,LMBE;MG;TS,0.6,19.4,routeD_vec,0.5,
+P1,BH039,548963.133,182157.545,3,MG;PEAT;RTD,0.4,13.2,routeD_vec,0.5,
+P1,BH040,548995.987,182137.87,2,ALV;MG,1.5,2.8,routeD_vec,0.5,
+P1,BH041,549054.036,182140.796,4,LMBE;MG;TS,0.8,18.7,routeD_vec,1.0,vector symbol not detected in Drawing 4 raster; cross-checked via Route A/B where available
+P1,BH042,549079.492,182135.865,3,MG;PEAT;RTD,2.2,13.2,routeD_vec,0.5,
+P1,BH043,549119.195,182122.628,4,ALV;MG,1.65,10.4,routeD_vec,0.5,
+P1,BH044,548940.905,182105.942,3,MG;PEAT;RTD,0.5,13.1,routeD_vec,0.5,
+P1,BH045,549002.874,182089.843,3,ALV;MG;RTD,1.0,11.0,routeD_vec,0.5,
+P1,BH046,549125.046,182073.743,4,MG;RTD,0.3,14.9,routeD_vec,0.5,
+P1,BH047,549173.34,182075.951,5,LMBE;MG;PEAT,0.2,15.8,routeD_vec,0.5,
+P1,BH048,549194.961,182077.834,4,ALV;MG;RTD,4.6,13.7,routeD_vec,0.5,
+P1,BH049,548972.484,182079.629,3,ALV;MG;PEAT,0.5,3.7,routeD_vec,0.5,
+P1,BH050,549148.92,182058.581,3,MG;RTD,1.4,10.6,routeD_vec,0.5,
+P1,BH051,548955.621,182048.944,5,CHALK;LMBE;MG;PEAT;TS,0.35,34.75,routeD_vec,0.5,
+P1,BH052,549195.22,182038.972,6,ALV;MG;TS,2.8,21.2,routeD_vec,0.5,
+P1,BH053,549133.179,182679.9,3,ALV;LMBE;RTD,7.4,14.0,routeD_vec_colocated,1.0,separate vector symbol V015 (Lambeth Group) at identical page coordinates to V016 (TP006); hidden beneath TP006 in Drawing 4 raster
+P1,TP001,549169.496,182726.738,2,ALV;MG,0.3,2.4,routeD_vec,0.5,
+P1,TP002,549195.259,182705.119,1,MG,0.2,0.2,routeD_vec,0.5,
+P1,TP003,549069.544,182695.496,1,MG,0.25,0.25,routeD_vec,0.5,
+P1,TP004,549101.036,182695.932,3,ALV;MG;PEAT,0.9,2.4,routeD_vec,0.5,
+P1,TP005,549184.011,182690.886,2,ALV;MG,1.0,2.1,routeD_vec,0.5,
+P1,TP006,549133.179,182679.9,2,ALV;MG,0.8,1.55,routeD_vec,0.5,
+P1,TP007,549172.975,182663.573,1,MG,2.0,2.0,routeD_vec,0.5,
+P1,TP008,549019.247,182643.953,1,MG,0.8,0.8,routeD_vec,0.5,
+P1,TP009,549061.678,182638.126,2,ALV;MG,0.8,1.8,routeD_vec,0.5,
+P1,TP010,549093.195,182645.394,1,MG,0.6,0.6,routeD_vec,0.5,
+P1,TP011A,549127.029,182652.908,1,MG,0.75,0.75,routeD_vec_ambiguous,1.0,two trial-pit symbols (V020/V021) 0.5 m apart carry TP011 and TP011A; which is which cannot be read from the drawing; TP011 is not in the Phase 1 table
+P1,TP012,549000.784,182628.012,2,ALV;MG,0.2,2.4,routeD_vec,0.5,
+P1,TP013,549118.309,182597.753,1,MG,2.0,2.0,routeD_vec,0.5,
+P1,TP014,549155.915,182583.773,2,ALV;MG,1.6,2.2,routeD_vec,0.5,
+P1,TP015,549062.214,182582.619,2,MG;PEAT,0.6,2.7,routeD_vec,0.5,
+P1,TP016,549022.551,182564.603,1,MG,0.4,0.4,routeD_vec,0.5,
+P1,TP017,549131.098,182532.149,2,ALV;MG,0.4,1.75,routeD_vec,0.5,
+P1,TP018,549107.007,182537.9,2,MG,0.3,0.7,routeD_vec,0.5,
+P1,TP019,549017.605,182536.051,2,ALV;MG,0.7,1.3,routeD_vec,0.5,
+P1,TP020,549118.214,182504.563,1,MG,0.7,0.7,routeD_vec,0.5,
+P1,TP021,549046.621,182496.082,1,MG,0.5,0.5,routeD_vec,0.5,
+P1,TP022,549045.448,182480.172,2,ALV;MG,0.65,1.8,routeD_vec,0.5,
+P1,TP023,549163.416,182468.155,2,MG;PEAT,0.7,3.1,routeD_vec,0.5,
+P1,TP024,549162.649,182432.519,2,ALV;MG,1.1,1.45,routeD_vec,0.5,
+P1,TP025,549002.001,182400.887,1,MG,0.6,0.6,routeD_vec,0.5,
+P1,TP026,549034.779,182396.248,2,ALV;MG,0.15,1.85,routeD_vec,0.5,
+P1,TP027,549138.193,182404.655,2,MG,0.85,1.35,routeD_vec,0.5,
+P1,TP028,548997.017,182371.917,1,MG,1.15,1.15,routeD_vec,0.5,
+P1,TP029,549086.342,182362.716,2,ALV;MG,1.0,2.1,routeD_vec,0.5,
+P1,TP030,549030.033,182342.239,2,MG;PEAT,0.65,2.45,routeD_vec,0.5,
+P1,TP031,549112.331,182341.703,2,ALV;MG,0.4,1.55,routeD_vec,0.5,
+P1,TP032,549223.93,182327.878,1,MG,2.1,2.1,routeD_vec,0.5,
+P1,TP033,549044.299,182299.125,2,ALV;MG,0.7,2.2,routeD_vec,0.5,
+P1,TP034,549089.238,182277.08,2,ALV;MG,0.95,1.7,routeD_vec,0.5,
+P1,TP035,549151.117,182310.592,1,MG,0.8,0.8,routeD_vec,0.5,
+P1,TP036,549190.88,182297.502,2,MG,1.2,1.9,routeD_vec,0.5,
+P1,TP037,549244.437,182293.72,3,MG,0.15,3.0,routeD_vec,0.5,
+P1,TP038A,549127.005,182454.888,2,MG;PEAT,1.8,3.2,routeD_vec,0.5,
+P1,TP039,548986.796,182248.162,2,ALV;MG,0.9,1.25,routeD_vec,0.5,
+P1,TP040,549223.333,182222.958,2,MG,1.85,2.8,routeD_vec,0.5,
+P1,TP041,549100.688,182211.515,2,ALV;MG,1.5,2.65,routeD_vec,0.5,
+P1,TP042,549171.769,182189.892,1,MG,2.0,2.0,routeD_vec,0.5,
+P1,TP043,548955.84,182172.417,2,MG,0.5,0.7,routeD_vec,0.5,
+P1,TP044,549048.164,182181.526,2,ALV;MG,0.8,2.4,routeD_vec,0.5,
+P1,TP045,549087.948,182170.254,1,MG,2.4,2.4,routeD_vec,0.5,
+P1,TP046,549131.152,182166.65,2,MG,0.8,2.65,routeD_vec,0.5,
+P1,TP047,549139.144,182157.957,2,MG,2.1,3.05,routeD_vec,0.5,
+P1,TP048,549161.4,182146.408,2,MG,1.7,3.1,routeD_vec,0.5,
+P1,TP049,548944.596,182121.097,1,MG,1.2,1.2,routeD_vec,0.5,
+P1,TP050,548988.378,182107.099,2,ALV;MG,1.0,2.6,routeD_vec,0.5,
+P1,TP051,549143.95,182119.355,2,MG,1.2,2.7,routeD_vec,0.5,
+P1,TP052,549193.726,182126.721,2,MG,0.15,2.8,routeD_vec,0.5,
+P1,TP053,549131.188,182096.584,2,MG,1.1,2.8,routeD_vec,0.5,
+P1,TP054,549153.857,182094.148,2,MG,1.2,2.8,routeD_vec,0.5,
+P1,TP055,549103.945,182035.096,2,MG,2.2,2.9,routeD_vec,0.5,
+P1,TP056,549135.72,182043.755,2,MG,1.1,2.8,routeD_vec,0.5,
+P1,TP057,549158.648,182027.927,2,MG,0.6,2.5,routeD_vec,0.5,
+P1,TP058,549122.82,182749.246,2,MG,1.1,1.7,routeD_vec,0.5,
+P1,TP059(1),549087.799,182719.52,2,ALV;MG,0.7,2.1,routeD_vec,0.5,trial-trench sub-location TP059(1); mapped to single trench symbol centre (TP059)
+P1,TP060(1),549082.058,182679.232,3,ALV;MG;PEAT,0.55,3.05,routeD_vec,0.5,trial-trench sub-location TP060(1); mapped to single trench symbol centre (TP060)
+P1,TP061(2),548997.558,182285.431,2,MG;PEAT,1.45,2.9,routeD_vec,0.5,trial-trench sub-location TP061(2); mapped to single trench symbol centre (TP061)
+P1,TP062(1),548965.708,182231.441,1,MG,0.65,0.65,routeD_vec,0.5,trial-trench sub-location TP062(1); mapped to single trench symbol centre (TP062)
+P1,TP062(2),548965.708,182231.441,1,MG,1.5,1.5,routeD_vec,0.5,trial-trench sub-location TP062(2); mapped to single trench symbol centre (TP062)
+P1,TP063(1),549026.699,182201.184,2,ALV;MG,1.3,2.8,routeD_vec,0.5,trial-trench sub-location TP063(1); mapped to single trench symbol centre (TP063)
+P1,TP063(2),549026.699,182201.184,1,MG,1.5,1.5,routeD_vec,0.5,trial-trench sub-location TP063(2); mapped to single trench symbol centre (TP063)
+P1,TP064(1),549033.156,182113.741,1,MG,1.6,1.6,routeD_vec,0.5,trial-trench sub-location TP064(1); mapped to single trench symbol centre (TP064)
+P1,TP064(2),549033.156,182113.741,1,MG,0.35,0.35,routeD_vec,0.5,trial-trench sub-location TP064(2); mapped to single trench symbol centre (TP064)
+P1,TP065(1),548939.343,182057.134,2,MG,0.6,1.1,routeD_vec,0.5,trial-trench sub-location TP065(1); mapped to single trench symbol centre (TP065)
+P2,BH054,549021.007,182745.298,2,,1.1,1.9,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH055,549021.106,182728.288,3,,0.7,1.5,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH056,549017.428,182700.567,3,,0.7,1.3,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH057,549090.272,182627.738,3,,1.2,3.5,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH058,549070.572,182536.757,3,,0.7,1.9,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH059,549084.106,182503.543,3,,1.1,4.0,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH060,549092.767,182420.52,0,,,,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH060A,549093.928,182414.988,0,,,,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH060B,549094.0,182417.0,0,,,,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH060C,549094.0,182414.0,0,,,,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH061,549049.808,182420.267,3,,1.0,1.5,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH062,549075.221,182369.998,3,,0.9,1.9,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH063,549073.615,182345.095,3,,0.3,3.0,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH064,549068.773,182301.683,3,,0.3,2.7,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH065,548964.38,182199.74,4,,0.55,2.7,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH066,549052.755,182239.73,4,,0.6,2.2,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH067,549075.384,182240.45,3,,0.8,1.9,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH068A,549212.94,182292.138,3,,0.2,2.3,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH068,549212.94,182292.138,1,,4.3,4.3,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH069,549207.413,182246.006,4,,0.3,2.6,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH070A,549202.127,182200.539,4,,0.2,2.5009,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)
+P2,BH070,549202.127,182200.539,1,,3.2,3.2,phase2_table1_survey,0.1,Delta-Simons Table 1 surveyed coordinate (Phase2_GCRA_p0001-0100.pdf pp.62-64)

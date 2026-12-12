@@ -1,0 +1,13 @@
+map,category,cells
+need_main,plant,3353
+need_main,cover,3473
+need_main,shed,2
+need_nearest,plant,2810
+need_nearest,cover,3908
+need_nearest,shed,110
+finished_year design nearest 10000,1,3476
+finished_year design nearest 10000,2,720
+finished_year design nearest 10000,3,666
+finished_year design nearest 10000,4,666
+finished_year design nearest 10000,5,722
+finished_year design nearest 10000,6,578

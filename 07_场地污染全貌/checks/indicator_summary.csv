@@ -1,0 +1,21 @@
+indicator,family,criterion,basis,samples_tested,samples_above,share,holes_tested,holes_above,max_value,depth_min,depth_median,depth_max,above_within_0p6m,above_within_1m,holes_above_North,holes_above_Central,holes_above_Texaco,holes_above_Breach
+Arsenic,"health, park",170.0,final C4SL POSpark,166,25,0.151,121,17,14000.0,0.35,2.7,9.3,1,4,0,1,6,10
+Arsenic,"health, commercial",640.0,final C4SL commercial,166,12,0.072,121,10,14000.0,0.35,2.0,7.2,1,3,0,0,5,5
+Lead,"health, park",1300.0,final C4SL POSpark,166,28,0.169,121,21,18000.0,0.35,1.9,5.0,2,6,2,0,5,14
+Lead,"health, commercial",2300.0,final C4SL commercial,166,17,0.102,121,14,18000.0,0.35,2.1,5.0,1,4,1,0,4,9
+Benzo(a)pyrene,"health, park",21.0,final C4SL POSpark,167,5,0.03,121,5,130.0,0.3,1.0,4.6,1,3,1,2,0,2
+Benzo(a)pyrene,"health, commercial",77.0,final C4SL commercial,167,1,0.006,121,1,130.0,0.9,0.9,0.9,0,1,0,1,0,0
+Cadmium,"health, park",880.0,final C4SL POSpark,166,0,0.0,121,0,77.0,,,,0,0,0,0,0,0
+Cadmium,"health, commercial",410.0,final C4SL commercial,166,0,0.0,121,0,77.0,,,,0,0,0,0,0,0
+Chromium VI,"health, park",250.0,final C4SL POSpark,166,0,0.0,120,0,1.3,,,,0,0,0,0,0,0
+Chromium VI,"health, commercial",49.0,final C4SL commercial,166,0,0.0,120,0,1.3,,,,0,0,0,0,0,0
+Benzene,"health, park",230.0,final C4SL POSpark,167,0,0.0,121,0,,,,,0,0,0,0,0,0
+Benzene,"health, commercial",98.0,final C4SL commercial,167,0,0.0,121,0,,,,,0,0,0,0,0,0
+Total cyanide,"health, commercial",168.0,Arup commercial GAC (acute; free cyanide),166,11,0.066,121,9,900.0,0.5,2.8,10.3,1,1,0,0,1,8
+Benzo(a)anthracene,"health, commercial",167.0,Arup commercial GAC,167,1,0.006,121,1,170.0,0.9,0.9,0.9,0,1,0,1,0,0
+Benzo(b)fluoranthene,"health, commercial",44.3,Arup commercial GAC,167,3,0.018,121,3,170.0,0.9,3.1,4.6,0,1,0,1,0,2
+"Dibenz(a,h)anthracene","health, commercial",3.53,Arup commercial GAC,167,4,0.024,121,4,18.0,0.3,2.0,4.6,1,2,0,2,0,2
+PCB 118,"health, commercial",0.00017,Arup commercial GAC,45,9,0.2,43,9,0.025,0.2,0.6,3.0,5,7,5,1,2,1
+Asbestos,asbestos,,detected in screen,164,72,0.439,121,60,,0.15,1.1749999999999998,8.9,14,30,14,18,7,21
+Asbestos,asbestos,0.1,quantified at or above 0.1 % (hazardous-waste line),72,9,0.125,60,8,1.53,0.35,1.4,4.5,3,4,1,1,2,4
+Total petroleum hydrocarbons,waste classification,1000.0,hazardous-waste line (WM3),167,17,0.102,121,15,6300.0,0.4,2.8,7.2,2,5,0,6,0,9

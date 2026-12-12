@@ -1,0 +1,11 @@
+dropped a red patch of 9 pixels at x 134, y 3 (smaller than a dot)
+rim pixel pairs of grey dots: 46, of which 45 belong to a grey dot found above (offset to the centre 2.5, 1.0 pixels)
+grey dot hidden under a red dot, placed from its rim: x 195.5, y 655.0
+dots found: red 65, grey 53
+start: 0.927 m per pixel (north up, from the bounding boxes)
+fit after 2 rounds: 118 of 118 dots paired; residual of the paired dots: RMSE 0.51 m, median 0.37 m, maximum 2.78 m
+pixel size after the fit: 0.926 m (x), 0.927 m (y)
+holes: 122; with a dot within 6 m: 122 (yes 69, no 53); without: none
+holes with a red and a grey dot within 3.5 m (two holes at one plotted position, one of each colour; which hole is which cannot be told, the value is given by position: met): BH036, BH036A
+dots with no hole within 6 m: 0
+holes at one plotted position (one dot for two holes, or the two dots of the line above): BH036+BH036A; BH053+TP006; TP062(1)+TP062(2); TP063(1)+TP063(2); TP064(1)+TP064(2)

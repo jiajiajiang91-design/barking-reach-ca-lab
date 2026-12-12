@@ -1,0 +1,117 @@
+phase,hole_id,sample,depth_m,strata,determinand,value_raw,value_num,unit,exceeded_ge,exceeded_gt,boundary_equal,page
+P1,BH028,31,0.55,MG,Arsenic,150,150,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,31
+P1,BH030,33,1.55,MG,Arsenic,180,180,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH030,34,4.5,MG,Arsenic,790,790,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH030,35,7.5,MG,Arsenic,200,200,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH030,36,9.3,MG,Arsenic,220,220,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH035,42,1.2,MG,Arsenic,190,190,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH036,43,0.9,MG,Arsenic,10000,10000,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH036A,44,1.5,MG,Arsenic,14000,14000,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH037,46,5.5,MG,Arsenic,130,130,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,34
+P1,BH041,57,0.8,MG,Arsenic,3200,3200,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,34
+P1,BH041,58,2.6,MG,Arsenic,290,290,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,34
+P1,BH046,67,5,MG,Arsenic,400,400,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,34
+P1,BH047,69,3.5,MG,Arsenic,140,140,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,34
+P1,BH048,71,4.6,MG,Arsenic,220,220,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,34
+P1,BH048,72,8.9,MG,Arsenic,87,87,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,34
+P1,BH052,77,2.8,MG,Arsenic,130,130,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,37
+P1,BH052,78,4.4,MG,Arsenic,1200,1200,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,37
+P1,BH052,79,6.55,MG,Arsenic,170,170,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS1_resi,yes,37
+P1,BH052,80,7.2,MG,Arsenic,2600,2600,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,37
+P1,TP019,100,0.7,MG,Arsenic,250,250,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,40
+P1,TP036,119,1.9,MG,Arsenic,750,750,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,40
+P1,TP045,132,2.4,MG,Arsenic,93,93,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,43
+P1,TP047,135,2.1,MG,Arsenic,1700,1700,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP047,136,3.05,MG,Arsenic,810,810,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP048,137,1.7,MG,Arsenic,95,95,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,43
+P1,TP048,138,3.1,MG,Arsenic,410,410,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP051,141,1.2,MG,Arsenic,270,270,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP051,142,2.7,MG,Arsenic,3700,3700,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP052,144,2.8,MG,Arsenic,100,100,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,43
+P1,TP053,146,2.8,MG,Arsenic,200,200,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP054,148,2.8,MG,Arsenic,200,200,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP064(1),164,1.6,MG,Arsenic,1000,1000,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,46
+P1,TP064(2),165,0.35,MG,Arsenic,680,680,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,46
+P1,BH012,172,3.8,ALV,Arsenic,120,120,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,46
+P1,BH035,185,1.6,ALV,Arsenic,620,620,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,49
+P1,BH036A,186,2.5,ALV,Arsenic,2300,2300,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,49
+P1,BH030,262,11.3,RTD,Arsenic,150,150,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,58
+P1,BH002,2,1,MG,Benzo(a)pyrene,23,23,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,28
+P1,BH042,59,2.2,MG,Benzo(a)pyrene,10,10,mg/kg,C4SL_POS1_resi,,yes,34
+P1,BH048,71,4.6,MG,Benzo(a)pyrene,61,61,mg/kg,GAC_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_POS2_park;C4SL_POS1_resi,no,34
+P1,TP018,98,0.3,MG,Benzo(a)pyrene,22,22,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,37
+P1,TP018,99,0.7,MG,Benzo(a)pyrene,11,11,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,37
+P1,TP021,102,0.5,MG,Benzo(a)pyrene,12,12,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,40
+P1,TP035,117,0.8,MG,Benzo(a)pyrene,14,14,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,40
+P1,TP039,124,0.9,MG,Benzo(a)pyrene,130,130,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,40
+P1,TP048,138,3.1,MG,Benzo(a)pyrene,50,50,mg/kg,GAC_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP056,152,2.8,MG,Benzo(a)pyrene,15,15,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,43
+P1,BH009,10,1.1,MG,Lead,1000,1000,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,28
+P1,BH028,31,0.55,MG,Lead,750,750,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,31
+P1,BH030,34,4.5,MG,Lead,1600,1600,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH036,43,0.9,MG,Lead,4700,4700,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH036A,44,1.5,MG,Lead,14000,14000,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH037,45,0.9,MG,Lead,1600,1600,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,31
+P1,BH041,57,0.8,MG,Lead,6700,6700,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,34
+P1,BH044,63,0.5,MG,Lead,710,710,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,34
+P1,BH046,67,5,MG,Lead,7500,7500,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,34
+P1,BH047,69,3.5,MG,Lead,1200,1200,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,34
+P1,BH047,70,6.5,MG,Lead,710,710,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,34
+P1,BH048,71,4.6,MG,Lead,930,930,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,34
+P1,BH048,72,8.9,MG,Lead,690,690,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,34
+P1,BH050,75,4.5,MG,Lead,730,730,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,37
+P1,BH051,76,0.35,MG,Lead,760,760,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,37
+P1,BH052,77,2.8,MG,Lead,5600,5600,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,37
+P1,BH052,78,4.4,MG,Lead,9700,9700,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,37
+P1,BH052,79,6.55,MG,Lead,780,780,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,37
+P1,BH052,80,7.2,MG,Lead,1200,1200,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,37
+P1,TP005,85,1,MG,Lead,640,640,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,37
+P1,TP006,86,0.8,MG,Lead,18000,18000,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,37
+P1,TP037,121,1.2,MG,Lead,1700,1700,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,40
+P1,TP040,126,2.8,MG,Lead,1500,1500,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,40
+P1,TP043,129,0.5,MG,Lead,1200,1200,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,43
+P1,TP045,132,2.4,MG,Lead,840,840,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,43
+P1,TP047,135,2.1,MG,Lead,7000,7000,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP047,136,3.05,MG,Lead,2400,2400,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP050,140,1,MG,Lead,740,740,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,43
+P1,TP051,141,1.2,MG,Lead,2500,2500,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP052,144,2.8,MG,Lead,8100,8100,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP053,145,1.1,MG,Lead,10000,10000,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP053,146,2.8,MG,Lead,2300,2300,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,yes,43
+P1,TP054,147,1.2,MG,Lead,4700,4700,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP054,148,2.8,MG,Lead,2100,2100,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP055,149,2.2,MG,Lead,2200,2200,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP055,150,2.9,MG,Lead,4700,4700,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP056,152,2.8,MG,Lead,1900,1900,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,43
+P1,TP057,154,2.5,MG,Lead,2700,2700,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,46
+P1,TP058,155,1.1,MG,Lead,1400,1400,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,46
+P1,TP058,156,1.7,MG,Lead,2000,2000,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,46
+P1,TP064(2),165,0.35,MG,Lead,2400,2400,mg/kg,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,GAC_comm;C4SL_comm;C4SL_POS2_park;C4SL_POS1_resi,no,46
+P1,TP065(1),166,0.6,MG,Lead,2100,2100,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,46
+P1,TP065(1),167,1.1,MG,Lead,1500,1500,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,46
+P1,BH036A,186,2.5,ALV,Lead,1000,1000,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,49
+P1,BH030,33,1.55,MG,Total Cyanide,400,400,mg/kg,GAC_comm,GAC_comm,no,31
+P1,BH030,35,7.5,MG,Total Cyanide,810,810,mg/kg,GAC_comm,GAC_comm,no,31
+P1,BH038,51,2.6,MG,Total Cyanide,330,330,mg/kg,GAC_comm,GAC_comm,no,34
+P1,BH038,54,10.3,MG,Total Cyanide,660,660,mg/kg,GAC_comm,GAC_comm,no,34
+P1,BH044,63,0.5,MG,Total Cyanide,230,230,mg/kg,GAC_comm,GAC_comm,no,34
+P1,BH048,71,4.6,MG,Total Cyanide,290,290,mg/kg,GAC_comm,GAC_comm,no,34
+P1,TP032,114,2.1,MG,Total Cyanide,900,900,mg/kg,GAC_comm,GAC_comm,no,40
+P1,TP037,122,3,MG,Total Cyanide,710,710,mg/kg,GAC_comm,GAC_comm,no,40
+P1,TP040,126,2.8,MG,Total Cyanide,330,330,mg/kg,GAC_comm,GAC_comm,no,40
+P1,TP048,138,3.1,MG,Total Cyanide,210,210,mg/kg,GAC_comm,GAC_comm,no,43
+P1,TP051,142,2.7,MG,Total Cyanide,370,370,mg/kg,GAC_comm,GAC_comm,no,43
+P2,BH066,BH066[2],0.9,,Arsenic,150,150,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,Page 105 of 165
+P2,BH066,BH066[3],1.4,,Arsenic,120,120,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,Page 108 of 165
+P2,BH066,BH066[4],2.2,,Arsenic,160,160,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,Page 111 of 165
+P2,BH068A,BH068A[3],2.3,,Arsenic,200,200,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,Page 129 of 165
+P2,BH069,BH069[4],2.6,,Arsenic,100,100,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,Page 144 of 165
+P2,BH070A,BH070A[3],2.5,,Arsenic,220,220,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,Page 153 of 165
+P2,BH070A,BH070A[4],2.5009,,Arsenic,190,190,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,Page 156 of 165
+P2,BH070,BH070,3.2,,Arsenic,630,630,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,Page 159 of 165
+P2,BH054,BH054,1.1,,Benzo(a)pyrene,12,12,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,Page 4 of 165
+P2,BH067,BH067[2],1.3,,Lead,720,720,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,Page 117 of 165
+P2,BH068A,BH068A[2],1,,Lead,1100,1100,mg/kg,C4SL_POS1_resi,C4SL_POS1_resi,no,Page 126 of 165
+P2,BH070,BH070,3.2,,Lead,1700,1700,mg/kg,C4SL_POS2_park;C4SL_POS1_resi,C4SL_POS2_park;C4SL_POS1_resi,no,Page 159 of 165
+P2,BH068,BH068,4.3,,Total Cyanide,560,560,mg/kg,GAC_comm,GAC_comm,no,Page 132 of 165
+P2,BH070A,BH070A[3],2.5,,Total Cyanide,220,220,mg/kg,GAC_comm,GAC_comm,no,Page 153 of 165

@@ -1,0 +1,37 @@
+python 3.13.5 | numpy 2.1.3 | pandas 2.2.3
+INPUT 01_资料/公开数据/ea_historic_landfill_bbox1km.geojson | 15567 bytes | sha256 623a92b24eb4c6dd244431114db4c893d28b88a96159ac77ffa842d81d50a720
+INPUT 06_网格与起始状态/data/grid_cells.csv | 324665 bytes | sha256 da7b85ffc51a63d3bf9929c3bf97c0b3970dff5c2db366ca322d54edb08e6dbd
+INPUT 03_孔位定位核实/data/holes_master.csv | 13062 bytes | sha256 4c48d3a71ca33d8cd1d8ddbe4566bb899fbf7f7009e27ee86284752817742ebc
+declared crs: EPSG:27700 | top-level keys: ['crs', 'features', 'type'] | features: 6
+grid: 6843 cells | outer edges E 548925.0-549250.0, N 182020.0-182785.0
+property keys: GlobalID, Shape__Area, Shape__Length, bgs_num, buff_point, commercial, ea_area, ea_region, ea_wmlr, easting, exempt, firstinput, gascontrol, gml_id, hld_ref, household, industrial, inert, lastinput, leachatcnt, lic_hold, lic_issue, lic_surren, licenced, licholdadd, liqsludge, nolicreq, northing, objectid, os_prefix, regis_no, site_add, site_name, site_ref, siteopadd, siteopname, special, wasteunk, wrc_ref
+top-level keys other than type/crs/features: none
+property keys that could carry a data-licence statement: none (lic_hold, lic_issue, lic_surren, licenced, licholdadd, nolicreq describe the waste licence, not the data licence)
+target polygon: EAHLD11427 | site_name: 'Dagenham Dock' | site_add: 'Dagenham, Essex'
+area check (declared-CRS sanity): from coordinates 95886.9 m2 | attribute Shape__Area 95886.8882446289
+source: 01_资料/公开数据/ea_historic_landfill_bbox1km.geojson (declared crs EPSG:27700; coordinates used as stored)
+polygons in file: 6; polygons whose bbox overlaps the grid bbox: EAHLD11427
+
+ea_hld_dagenham_dock: no=6834, yes=9 (of 6843 cells)
+  by zone (yes): Breach=3/1266, Central=6/3370, North=0/1395, Texaco=0/812
+ea_hld_any: no=6834, yes=9 (of 6843 cells)
+  by zone (yes): Breach=3/1266, Central=6/3370, North=0/1395, Texaco=0/812
+ea_hld_ref: (none)=6834, EAHLD11427=9
+cells where ea_hld_any differs from ea_hld_dagenham_dock: 0
+
+sensitivity to boundary position (EAHLD11427): cell centres within d of the polygon boundary
+  d <=  1.0 m: 20 cells
+  d <=  2.5 m: 44 cells
+  d <=  5.0 m: 96 cells
+  d <= 10.0 m: 211 cells
+extent of yes cells (centres): E 549172.5-549247.5, N 182307.5-182502.5
+distance of the yes cell centres from the polygon boundary: min 0.14 m, max 0.74 m (all yes cells lie on the grid's eastern edge)
+ea_hld_dagenham_dock_dist_m: min 0.00, median 135.94, max 321.44 m; n=6843, blank=0
+  by zone (median): Breach=47.0, Central=121.0, North=211.1, Texaco=215.4
+holes of holes_master.csv inside EAHLD11427: 0 of 144 (plot overlay only; no contamination data used)
+OUTPUT 09_数据清洗与图层/checks/public_part_landfill.csv | 161061 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landfill_polygons.csv | 3301 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landfill_summary.txt | 1196 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landfill_dagenham_dock.png | 69991 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landfill_any.png | 69600 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landfill_dagenham_dock_dist.png | 94548 bytes 

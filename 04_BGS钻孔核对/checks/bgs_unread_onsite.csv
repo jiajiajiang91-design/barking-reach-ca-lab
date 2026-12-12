@@ -1,0 +1,13 @@
+bgs_id,reference,name,easting,northing,length,precision,scan_url
+15619590,TQ48SE1079,CHANNEL TUNNEL RAIL LINK FS64,548943.0,182234.0,20.7,± METRE,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15619590
+15619591,TQ48SE1080,CHANNEL TUNNEL RAIL LINK FS65,548930.0,181920.0,50.0,± METRE,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15619591
+15619593,TQ48SE1081,CHANNEL TUNNEL RAIL LINK FS66,549045.0,181852.0,41.0,± METRE,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15619593
+15619594,TQ48SE1082,CHANNEL TUNNEL RAIL LINK FS67,549181.0,181853.0,22.4,± METRE,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15619594
+15619597,TQ48SE1084,CHANNEL TUNNEL RAIL LINK FS69,549179.0,182484.0,21.5,± METRE,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15619597
+15619601,TQ48SE1086,CHANNEL TUNNEL RAIL LINK FS71,549255.0,182170.0,18.5,± METRE,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15619601
+15619936,TQ48SE1330,CHANNEL TUNNEL RAIL LINK TLEP01,548930.0,182005.0,18.6,± METRE,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15619936
+15619939,TQ48SE1333,CHANNEL TUNNEL RAIL LINK TLEP03,548950.0,182445.0,16.8,± METRE,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15619939
+15619940,TQ48SE1334,CHANNEL TUNNEL RAIL LINK TLE03,548950.0,182445.0,34.0,± METRE,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/15619940
+891030,TQ48SE471,CHEQUERS LANE DAGENHAM DOCK,548880.0,182210.0,137.16,± 10 METRES,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/891030
+891035,TQ48SE476,FORD MOTOR DAGENHAM FORDS 5,549340.0,182600.0,122.22,± 10 METRES,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/891035
+891036,TQ48SE477,FORD MOTOR DAGENHAM FORDS 6,549340.0,182600.0,138.38,± 10 METRES,https://api.bgs.ac.uk/sobi-scans/v1/borehole/scans/items/891036

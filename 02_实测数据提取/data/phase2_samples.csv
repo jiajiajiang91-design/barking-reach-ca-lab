@@ -1,0 +1,54 @@
+sample_ref,hole_id,depth_m,depth_raw,moisture_pct,moisture_correction,classification,n_rows,file,page,report_page
+BH054,BH054,1.1,1.1  m,6.3,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p0950-1000.pdf,7,Page 3 of 165
+BH054[2],BH054,1.9,1.9  m,24,(wet weight correction),Non Hazardous Waste,40,Phase2_GCRA_p0950-1000.pdf,10,Page 6 of 165
+BH055,BH055,0.7,0.7  m,2,(wet weight correction),Non Hazardous Waste,40,Phase2_GCRA_p0950-1000.pdf,13,Page 9 of 165
+BH055[2],BH055,1,1  m,25,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p0950-1000.pdf,16,Page 12 of 165
+BH055[3],BH055,1.5,1.5  m,9.7,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p0950-1000.pdf,19,Page 15 of 165
+BH056,BH056,0.7,0.7  m,5.5,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p0950-1000.pdf,22,Page 18 of 165
+BH056[2],BH056,1,1  m,11,(wet weight correction),Non Hazardous Waste,40,Phase2_GCRA_p0950-1000.pdf,25,Page 21 of 165
+BH056[3],BH056,1.3,1.3  m,13,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p0950-1000.pdf,28,Page 24 of 165
+BH057,BH057,1.2,1.2  m,12,(wet weight correction),Non Hazardous Waste,40,Phase2_GCRA_p0950-1000.pdf,31,Page 27 of 165
+BH057[2],BH057,2.2,2.2  m,17,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p0950-1000.pdf,34,Page 30 of 165
+BH057[3],BH057,3.5,3.5  m,79,(wet weight correction),Non Hazardous Waste,38,Phase2_GCRA_p0950-1000.pdf,37,Page 33 of 165
+BH058,BH058,0.7,0.7  m,12,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p0950-1000.pdf,40,Page 36 of 165
+BH058[2],BH058,1.2,1.2  m,19,(wet weight correction),Non Hazardous Waste,40,Phase2_GCRA_p0950-1000.pdf,43,Page 39 of 165
+BH058[3],BH058,1.9,1.9  m,23,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p0950-1000.pdf,46,Page 42 of 165
+BH059,BH059,1.1,1.1  m,5.4,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p0950-1000.pdf,49,Page 45 of 165
+BH059[2],BH059,3,3  m,13,(wet weight correction),Non Hazardous Waste,40,Phase2_GCRA_p1001-1050.pdf,1,Page 48 of 165
+BH059[3],BH059,4,4  m,15,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1001-1050.pdf,4,Page 51 of 165
+BH061,BH061,1,1  m,5.3,(wet weight correction),Hazardous Waste,40,Phase2_GCRA_p1001-1050.pdf,7,Page 54 of 165
+BH061[2],BH061,1.25,1.25  m,17,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p1001-1050.pdf,10,Page 57 of 165
+BH061[3],BH061,1.5,1.5  m,17,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1001-1050.pdf,13,Page 60 of 165
+BH062,BH062,0.9,0.9  m,6.4,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1001-1050.pdf,16,Page 63 of 165
+BH062[2],BH062,1.4,1.4  m,16,(wet weight correction),Non Hazardous Waste,45,Phase2_GCRA_p1001-1050.pdf,19,Page 66 of 165
+BH062[3],BH062,1.9,1.9  m,22,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1001-1050.pdf,22,Page 69 of 165
+BH063,BH063,0.3,0.3  m,6.1,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p1001-1050.pdf,25,Page 72 of 165
+BH063[2],BH063,2.75,2.75  m,50,(wet weight correction),Non Hazardous Waste,40,Phase2_GCRA_p1001-1050.pdf,28,Page 75 of 165
+BH063[3],BH063,3,3  m,48,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1001-1050.pdf,31,Page 78 of 165
+BH064,BH064,0.3,0.3  m,7.2,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p1001-1050.pdf,34,Page 81 of 165
+BH064[2],BH064,2.2,2.2  m,2.1,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1001-1050.pdf,37,Page 84 of 165
+BH064[3],BH064,2.7,2.7  m,18,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1001-1050.pdf,40,Page 87 of 165
+BH065,BH065,0.55,0.55  m,6.9,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1001-1050.pdf,43,Page 90 of 165
+BH065[2],BH065,0.8,0.8  m,22,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p1001-1050.pdf,46,Page 93 of 165
+BH065[3],BH065,1.4,1.4  m,28,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1001-1050.pdf,49,Page 96 of 165
+BH065[4],BH065,2.7,2.7  m,59,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,2,Page 99 of 165
+BH066,BH066,0.6,0.6  m,11,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,5,Page 102 of 165
+BH066[2],BH066,0.9,0.9  m,12,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p1051-1118.pdf,8,Page 105 of 165
+BH066[3],BH066,1.4,1.4  m,19,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,11,Page 108 of 165
+BH066[4],BH066,2.2,2.2  m,29,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,14,Page 111 of 165
+BH067,BH067,0.8,0.8  m,6.5,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,17,Page 114 of 165
+BH067[2],BH067,1.3,1.3  m,26,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p1051-1118.pdf,20,Page 117 of 165
+BH067[3],BH067,1.9,1.9  m,23,(wet weight correction),Non Hazardous Waste,40,Phase2_GCRA_p1051-1118.pdf,23,Page 120 of 165
+BH068A,BH068A,0.2,0.2  m,5.2,(wet weight correction),Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,26,Page 123 of 165
+BH068A[2],BH068A,1,1  m,9.1,(wet weight correction),Non Hazardous Waste,40,Phase2_GCRA_p1051-1118.pdf,29,Page 126 of 165
+BH068A[3],BH068A,2.3,2.3  m,29,(wet weight correction),Non Hazardous Waste,44,Phase2_GCRA_p1051-1118.pdf,32,Page 129 of 165
+BH068,BH068,4.3,4.3  m,23,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,35,Page 132 of 165
+BH069,BH069,0.3,0.3  m,8.1,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,38,Page 135 of 165
+BH069[2],BH069,0.7,0.7  m,11,(wet weight correction),Non Hazardous Waste,45,Phase2_GCRA_p1051-1118.pdf,41,Page 138 of 165
+BH069[3],BH069,1.7,1.7  m,31,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,44,Page 141 of 165
+BH069[4],BH069,2.6,2.6  m,36,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,47,Page 144 of 165
+BH070A,BH070A,0.2,0.2  m,6.9,(wet weight correction),Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,50,Page 147 of 165
+BH070A[2],BH070A,1.5,1.5  m,20,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,53,Page 150 of 165
+BH070A[3],BH070A,2.5,2.5  m,36,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,56,Page 153 of 165
+BH070A[4],BH070A,2.5009,2.5009  m,37,(wet weight correction),Non Hazardous Waste,45,Phase2_GCRA_p1051-1118.pdf,59,Page 156 of 165
+BH070,BH070,3.2,3.2  m,27,(wet weight correction),Non Hazardous Waste,39,Phase2_GCRA_p1051-1118.pdf,62,Page 159 of 165

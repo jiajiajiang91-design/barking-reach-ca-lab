@@ -1,0 +1,9 @@
+source: 01_资料/公开数据/ea_lidar_composite_dtm_1m_site_bbox_wcs.tif
+cells: 6843; with value: 6843; blank: 0 (cell not fully inside the raster or contains nodata)
+lidar_dtm_mean_mOD: min -9.372, p5 1.390, p25 1.677, median 1.847, p75 2.025, p95 3.303, max 5.076 mOD
+  by zone (median; min-max): Breach 2.62 (1.63 to 5.08); Central 1.77 (-9.37 to 2.87); North 1.81 (1.16 to 3.29); Texaco 1.99 (1.12 to 3.51)
+lidar_dtm_range_m: min 0.006, p5 0.038, p25 0.075, median 0.120, p75 0.192, p95 0.399, max 11.341 m
+  by zone (median; min-max): Breach 0.15 (0.02 to 2.50); Central 0.11 (0.01 to 11.34); North 0.12 (0.01 to 1.54); Texaco 0.12 (0.03 to 1.22)
+cells with mean below 0 mOD: 23; below -2 mOD: 16
+cells with range above 1 m: 95; above 3 m: 24
+excluding the 26 pit cells: lidar_dtm_mean_mOD min 1.009, median 1.848, max 5.076 mOD

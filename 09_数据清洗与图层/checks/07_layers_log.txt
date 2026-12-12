@@ -1,0 +1,54 @@
+BGS records used: 41 of 54 (Balfour Beatty 1991-92, located to 1 m, on a cell, thickness logged); cells: 40; cells with two records: 1
+cells: 6843 ; layers: 33 ; encoded columns: 43
+range check, encoded: min 0.0 max 1.0
+
+                      layer       kind              encoding             status  cells_with_value  cells_empty cells_yes  distinct_values  scale_min  scale_max  holes_with_value  distinct_values_at_holes
+                       zone   category               one-hot      from document              6843            0                          4        NaN        NaN               139                         4
+                bb_fill_age    ordered index / highest index      from document              5499         1344                          4      0.000      3.000               111                         4
+              bb_excav_2_4m     yes-no                   0/1      from document              6843            0       217                2        NaN        NaN               139                         2
+                d6_infilled     yes-no                   0/1      from document              6843            0      1179                2        NaN        NaN               139                         2
+                 d6_landuse   category               one-hot      from document              6843            0                          9        NaN        NaN               139                         9
+             d6_landuse_any     yes-no                   0/1      from document              6843            0      1465                2        NaN        NaN               139                         2
+               d6_rail_1916     yes-no                   0/1      from document              6843            0       325                2        NaN        NaN               139                         2
+               d6_rail_1939     yes-no                   0/1      from document              6843            0       525                2        NaN        NaN               139                         2
+               d6_rail_1966     yes-no                   0/1      from document              6843            0        56                2        NaN        NaN               139                         1
+           d4_excav_depth_m    ordered index / highest index      from document              6843            0                          6      0.000      5.000               139                         5
+       d5_station_structure     yes-no                   0/1      from document              6843            0       855                2        NaN        NaN               139                         2
+                d5_fuel_oil     yes-no                   0/1      from document              6843            0       245                2        NaN        NaN               139                         2
+                d5_chemical     yes-no                   0/1      from document              6843            0        63                2        NaN        NaN               139                         2
+              d5_electrical     yes-no                   0/1      from document              6843            0        69                2        NaN        NaN               139                         1
+              d5_water_tank     yes-no                   0/1      from document              6843            0        59                2        NaN        NaN               139                         1
+            pump_shaft_2019     yes-no                   0/1      from document              6843            0        15                2        NaN        NaN               139                         1
+        ll2005_in_tank_ring     yes-no                   0/1     public dataset              6433          410        88                2        NaN        NaN               128                         1
+   ll2005_dist_tank_label_m continuous               min-max     public dataset              5753         1090                       4553      0.640    163.420               113                       108
+       ea_hld_dagenham_dock     yes-no                   0/1     public dataset              6843            0         9                2        NaN        NaN               139                         1
+ea_hld_dagenham_dock_dist_m continuous               min-max     public dataset              6843            0                       6150      0.000    321.440               139                       133
+         lidar_dtm_mean_mOD continuous               min-max     public dataset              6817           26                       1719      1.009      5.076               139                       125
+          lidar_dtm_range_m continuous         log10 min-max     public dataset              6817           26                        629      0.006      3.822               139                       103
+         bgs_mg_thickness_m continuous               min-max measured at points                40         6803                         25      0.700      5.800                 1                         1
+              obs_black_ash     yes-no                   0/1 observed at points               117         6726        65                2        NaN        NaN               121                         2
+                has_mg_hole     yes-no                   0/1            derived              6843            0       133                2        NaN        NaN               139                         1
+             dist_mg_hole_m continuous               min-max            derived              6843            0                       2672      0.150     49.980               139                        99
+                    meas_As continuous                stored measured at points               133         6710                         65      3.700  14000.000               139                        65
+                    meas_Pb continuous                stored measured at points               133         6710                         91     12.000  18000.000               139                        91
+                   meas_BaP continuous                stored measured at points               133         6710                         72      0.050    130.000               139                        72
+                    meas_CN continuous                stored measured at points               133         6710                         35      1.000    900.000               139                        35
+                   meas_TPH continuous                stored measured at points               133         6710                         96     20.000   6300.000               139                        96
+          meas_asb_detected     yes-no                   0/1 measured at points               133         6710        67                2        NaN        NaN               139                         2
+                 meas_level    ordered               index/2 measured at points               133         6710                          3      0.000      2.000               139                         3
+
+empty cells, by layer:
+  bb_fill_age: 1344 - no hatch class on the plan (outside the 1992 site boundary, under solid black areas, or gaps left by labels): 1344 cells
+  ll2005_in_tank_ring: 410 - outside the 2005 map order: 410 cells
+  ll2005_dist_tank_label_m: 1090 - outside the 2005 map order: 410 cells; nearest label farther than the edge of the order: 680 cells
+  lidar_dtm_mean_mOD: 26 - cells holding pixels of the pump station shaft void: 26
+  lidar_dtm_range_m: 26 - cells holding pixels of the pump station shaft void: 26
+  bgs_mg_thickness_m: 6803 - no record in the cell
+  obs_black_ash: 6726 - no record in the cell
+  meas_As: 6710 - no record in the cell
+  meas_Pb: 6710 - no record in the cell
+  meas_BaP: 6710 - no record in the cell
+  meas_CN: 6710 - no record in the cell
+  meas_TPH: 6710 - no record in the cell
+  meas_asb_detected: 6710 - no record in the cell
+  meas_level: 6710 - no record in the cell

@@ -1,0 +1,21 @@
+horizon,zone,n_samples,n_locations,n_level_known,exceed_park_n,exceed_park_share,high_comm_n,asb_screened_n,asb_detected_n,As_median,Pb_median,BaP_median
+cover_0_0p6m,Whole site,46,46,45,3,0.0667,1,46,15,17.0,200.0,1.35
+cover_0_0p6m,North,8,8,8,0,0.0,0,8,3,15.0,160.0,1.55
+cover_0_0p6m,Central,22,22,22,1,0.0455,0,22,4,15.0,175.0,1.1
+cover_0_0p6m,Texaco,7,7,7,2,0.2857,1,7,4,33.0,760.0,2.8
+cover_0_0p6m,Breach,9,9,8,0,0.0,0,9,4,19.5,205.0,1.4
+shallow_0_1m,Whole site,100,92,91,10,0.1099,5,92,33,18.0,210.0,1.3
+shallow_0_1m,North,23,21,21,2,0.0952,1,21,11,17.0,170.0,1.9
+shallow_0_1m,Central,49,46,46,3,0.0652,1,46,13,17.0,180.0,1.1
+shallow_0_1m,Texaco,14,13,13,4,0.3077,3,13,5,33.0,740.0,1.2
+shallow_0_1m,Breach,14,12,11,1,0.0909,0,12,4,22.0,290.0,1.5
+deep_gt_1m,Whole site,108,69,69,24,0.3478,13,69,41,38.0,290.0,1.2
+deep_gt_1m,North,12,10,10,1,0.1,0,10,5,22.5,245.0,1.45
+deep_gt_1m,Central,22,20,20,0,0.0,0,20,12,27.5,205.0,0.545
+deep_gt_1m,Texaco,11,10,10,5,0.5,2,10,2,62.0,175.0,0.19
+deep_gt_1m,Breach,63,29,29,18,0.6207,11,29,22,100.0,1200.0,2.4
+all_depths,Whole site,208,133,133,30,0.2256,16,133,67,25.0,250.0,1.7
+all_depths,North,35,29,29,3,0.1034,1,29,16,18.0,240.0,1.9
+all_depths,Central,71,55,55,3,0.0545,1,55,22,19.0,200.0,1.0
+all_depths,Texaco,25,19,19,5,0.2632,3,19,7,31.0,580.0,1.2
+all_depths,Breach,77,30,30,19,0.6333,11,30,22,100.0,1350.0,2.5

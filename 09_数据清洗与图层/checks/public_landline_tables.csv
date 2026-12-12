@@ -1,0 +1,4 @@
+﻿table,data_type,rows,columns,geometry_column,geometry_type_registered,wkb_types_found,srs_id_registered,srs_id_in_blobs,contents_min_x,contents_min_y,contents_max_x,contents_max_y,coords_min_x,coords_min_y,coords_max_x,coords_max_y
+landline_line_2005,features,704,id geom ogc_fid line_id feat_code chg_date chg_type tile_ref edina_style,geom,GEOMETRY,2:704,27700,27700,548694.54,182000.0,549500.0,183000.0,548694.54,182000.0,549500.0,183000.0
+landline_name_2005,features,58,id geom ogc_fid name_id text_code text font text_ht dig_postn orient text_ht_ground chg_date chg_type tile_ref edina_style outside,geom,GEOMETRY,1:58,27700,27700,548847.8,182096.67,549340.65,182779.85,548847.8,182096.67,549340.65,182779.85
+landline_point_2005,features,125,id geom ogc_fid point_id feat_code orient distance chg_date chg_type tile_ref edina_style,geom,GEOMETRY,1:125,27700,27700,548836.8,182102.5,549333.4,182795.9,548836.8,182102.5,549333.4,182795.9

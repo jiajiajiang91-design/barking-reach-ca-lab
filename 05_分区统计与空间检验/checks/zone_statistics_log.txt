@@ -1,0 +1,147 @@
+== 1. Investigation points and spacing ==
+rows in holes_master: 144 {'P1': 122, 'P2': 22} ; distinct points (0.1 m): 137
+nearest-neighbour distance: median 25.1 m, p90 34.0 m, max 40.1 m
+
+== 2. Zone of each Phase 1 hole (tint of Drawing 50) ==
+zone
+Breach     27
+Central    47
+North      27
+Texaco     21
+
+== 3. Made Ground samples per zone ==
+Arup Table 31 (Seg001 p68-69) Made Ground samples: North 27, Central 52, Dagenham Breach 64, Texaco 23
+   zone  n_samples  n_holes  As_n  As_exceed  As_median  Pb_n  Pb_exceed  Pb_median  BaP_n  BaP_exceed  BaP_median  CN_n  CN_exceed  CN_median  TPH_n  TPH_exceed  TPH_median  Asb_n  Asb_exceed  Asb_median
+ Breach         64       27    63         17       42.0    63         19      390.0     64           2        1.30    63         10        5.0     64          11       280.0     62          32         1.0
+Central         51       47    51          1       17.0    51          0      200.0     51           2        0.78    51          0        0.5     51           6       330.0     51          18         0.0
+  North         29       26    29          0       18.0    29          3      240.0     29           1        1.90    29          0        0.5     29           0       218.0     28          15         1.0
+ Texaco         23       21    23          7       31.0    23          6      350.0     23           0        0.79    23          1        1.0     23           0        70.0     23           7         0.0
+
+== 4. Leave-one-out prediction and permutation test ==
+distinct Made Ground locations: 117 {'Central': 46, 'Breach': 27, 'North': 26, 'Texaco': 18}
+
+-- As >= 170.0
+    n_points = 117
+    n_exceed = 15
+    exceed_Breach = 10/27
+    exceed_Central = 1/46
+    exceed_North = 0/26
+    exceed_Texaco = 4/18
+    brier_site_rate = 0.1137
+    brier_zone_rate = 0.0966
+    brier_nearest = 0.1966
+    brier_idw4 = 0.1123
+    brier_zone_idw4 = 0.1213
+    nearest_TP_FP_FN = 5/13/10
+    idw4_TP_FP_FN = 5/6/10
+    zone_idw4_TP_FP_FN = 5/8/10
+    joincount_obs = 5
+    joincount_perm_mean = 1.8
+    p_perm_site = 0.0484
+    joincount_perm_within_zone_mean = 4.15
+    p_perm_within_zone = 0.424
+
+-- Pb >= 1300.0
+    n_points = 117
+    n_exceed = 20
+    exceed_Breach = 14/27
+    exceed_Central = 0/46
+    exceed_North = 2/26
+    exceed_Texaco = 4/18
+    brier_site_rate = 0.1442
+    brier_zone_rate = 0.109
+    brier_nearest = 0.1795
+    brier_idw4 = 0.129
+    brier_zone_idw4 = 0.1351
+    nearest_TP_FP_FN = 11/12/9
+    idw4_TP_FP_FN = 9/10/11
+    zone_idw4_TP_FP_FN = 9/11/11
+    joincount_obs = 11
+    joincount_perm_mean = 3.27
+    p_perm_site = 0.0012
+    joincount_perm_within_zone_mean = 7.78
+    p_perm_within_zone = 0.1162
+
+-- BaP >= 21.0
+    n_points = 117
+    n_exceed = 5
+    exceed_Breach = 2/27
+    exceed_Central = 2/46
+    exceed_North = 1/26
+    exceed_Texaco = 0/18
+    brier_site_rate = 0.0416
+    brier_zone_rate = 0.043
+    brier_nearest = 0.094
+    brier_idw4 = 0.0595
+    brier_zone_idw4 = 0.0609
+    nearest_TP_FP_FN = 0/6/5
+    idw4_TP_FP_FN = 0/2/5
+    zone_idw4_TP_FP_FN = 0/2/5
+    joincount_obs = 0
+    joincount_perm_mean = 0.16
+    p_perm_site = 1.0
+    joincount_perm_within_zone_mean = 0.12
+    p_perm_within_zone = 1.0
+
+-- CN >= 168.0
+    n_points = 117
+    n_exceed = 9
+    exceed_Breach = 8/27
+    exceed_Central = 0/46
+    exceed_North = 0/26
+    exceed_Texaco = 1/18
+    brier_site_rate = 0.0722
+    brier_zone_rate = 0.0609
+    brier_nearest = 0.0769
+    brier_idw4 = 0.0553
+    brier_zone_idw4 = 0.0571
+    nearest_TP_FP_FN = 4/4/5
+    idw4_TP_FP_FN = 4/3/5
+    zone_idw4_TP_FP_FN = 4/3/5
+    joincount_obs = 4
+    joincount_perm_mean = 0.63
+    p_perm_site = 0.0096
+    joincount_perm_within_zone_mean = 2.16
+    p_perm_within_zone = 0.1842
+
+-- TPH >= 1000.0
+    n_points = 117
+    n_exceed = 15
+    exceed_Breach = 9/27
+    exceed_Central = 6/46
+    exceed_North = 0/26
+    exceed_Texaco = 0/18
+    brier_site_rate = 0.1137
+    brier_zone_rate = 0.1019
+    brier_nearest = 0.2137
+    brier_idw4 = 0.1341
+    brier_zone_idw4 = 0.1362
+    nearest_TP_FP_FN = 4/14/11
+    idw4_TP_FP_FN = 2/7/13
+    zone_idw4_TP_FP_FN = 2/7/13
+    joincount_obs = 4
+    joincount_perm_mean = 1.82
+    p_perm_site = 0.1412
+    joincount_perm_within_zone_mean = 3.46
+    p_perm_within_zone = 0.475
+
+-- Asb >= 0.5
+    n_points = 117
+    n_exceed = 59
+    exceed_Breach = 21/27
+    exceed_Central = 17/46
+    exceed_North = 14/26
+    exceed_Texaco = 7/18
+    brier_site_rate = 0.2543
+    brier_zone_rate = 0.2395
+    brier_nearest = 0.4615
+    brier_idw4 = 0.3162
+    brier_zone_idw4 = 0.313
+    nearest_TP_FP_FN = 29/24/30
+    idw4_TP_FP_FN = 30/25/29
+    zone_idw4_TP_FP_FN = 31/26/28
+    joincount_obs = 29
+    joincount_perm_mean = 29.5
+    p_perm_site = 0.599
+    joincount_perm_within_zone_mean = 32.39
+    p_perm_within_zone = 0.852

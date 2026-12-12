@@ -1,0 +1,20 @@
+layer,class,cells
+d6_landuse,none,5378
+d6_landuse,"1962, Car manufactory expansion",644
+d6_landuse,"1939, Car manufactory",218
+d6_landuse,"1991, Texaco warehouse",203
+d6_landuse,"1939, Tank | 1939, Concrete blocks manufactory",135
+d6_landuse,"1988, Freight container depot",120
+d6_landuse,"1972, Depot",54
+d6_landuse,"1966, Concrete blocks manufactory expansion",49
+d6_landuse,"1916, Iron foundry",42
+d6_infilled,0,5664
+d6_infilled,1,1179
+d6_hatch_any,0,5452
+d6_hatch_any,1,1391
+d6_rail_1916,0,6518
+d6_rail_1916,1,325
+d6_rail_1939,0,6318
+d6_rail_1939,1,525
+d6_rail_1966,0,6787
+d6_rail_1966,1,56

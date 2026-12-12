@@ -1,0 +1,14 @@
+group,determinands,results,detected,below_detection_limit,text,never_detected,share_below_detection_limit
+Petroleum Hydrocarbons,31,3560.0,1476.0,2084.0,0.0,8,0.585
+VOCs,56,2968.0,6.0,2962.0,0.0,51,0.998
+SVOCs,55,2915.0,599.0,2316.0,0.0,31,0.795
+Speciated PAHs,16,2672.0,1622.0,1050.0,0.0,0,0.393
+Heavy Metals / Metalloids,14,2324.0,1886.0,438.0,0.0,0,0.188
+Monoaromatics & Oxygenates,6,1002.0,4.0,998.0,0.0,4,0.996
+(no group heading),7,881.0,398.0,247.0,236.0,3,0.28
+PCBs,21,530.0,32.0,498.0,0.0,11,0.94
+General Inorganics,6,519.0,402.0,116.0,1.0,0,0.224
+PFAS Suite 3,39,195.0,5.0,190.0,0.0,37,0.974
+Total PAH,1,167.0,132.0,35.0,0.0,0,0.21
+Total Phenols,1,166.0,5.0,161.0,0.0,0,0.97
+Miscellaneous Organics,1,1.0,1.0,0.0,0.0,0,0.0

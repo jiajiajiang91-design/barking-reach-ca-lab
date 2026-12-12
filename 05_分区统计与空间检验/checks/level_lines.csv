@@ -1,0 +1,4 @@
+indicator,substance,det_id,lower_line_POSpark,upper_line_commercial,source
+As,Arsenic,A038,170.0,640.0,DEFRA2014_SP1010_C4SL_Policy_Companion_Document.pdf p13 via 02_实测数据提取/data/c4sl_values.csv
+Pb,Lead,A045,1300.0,2300.0,DEFRA2014_SP1010_C4SL_Policy_Companion_Document.pdf p13 via 02_实测数据提取/data/c4sl_values.csv
+BaP,Benzo(a)pyrene,A030,21.0,77.0,DEFRA2014_SP1010_C4SL_Policy_Companion_Document.pdf p13 via 02_实测数据提取/data/c4sl_values.csv

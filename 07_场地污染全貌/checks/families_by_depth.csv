@@ -1,0 +1,6 @@
+band,samples,holes,park_health,commercial_health,asbestos_detected,hazardous_waste_line,any
+0-0.6 m,39,39,3,8,14,5,19
+0.6-1 m,42,42,7,6,16,4,25
+1-2 m,42,40,12,8,21,3,27
+2-4 m,24,22,14,13,17,10,21
+over 4 m,20,10,8,7,4,4,11

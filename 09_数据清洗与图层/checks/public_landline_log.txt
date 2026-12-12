@@ -1,0 +1,43 @@
+python 3.13.5 | numpy 2.1.3 | pandas 2.2.3
+INPUT 06_前期场地分析/GIS数据/Download_Barking+Reach+OS_2985207/landline-historic_6402560/landline-historic_6402560.gpkg | 466944 bytes | sha256 ba9af85c061017c040c0539980fc678c982512778b9ca156cc55f3dcd886217b
+INPUT 06_网格与起始状态/data/grid_cells.csv | 324665 bytes | sha256 da7b85ffc51a63d3bf9929c3bf97c0b3970dff5c2db366ca322d54edb08e6dbd
+INPUT 03_孔位定位核实/data/holes_master.csv | 13062 bytes | sha256 4c48d3a71ca33d8cd1d8ddbe4566bb899fbf7f7009e27ee86284752817742ebc
+all sqlite tables: gpkg_contents, gpkg_extensions, gpkg_geometry_columns, gpkg_spatial_ref_sys, gpkg_tile_matrix, gpkg_tile_matrix_set, landline_line_2005, landline_name_2005, landline_point_2005, rtree_landline_line_2005_geom, rtree_landline_line_2005_geom_node, rtree_landline_line_2005_geom_parent, rtree_landline_line_2005_geom_rowid, rtree_landline_name_2005_geom, rtree_landline_name_2005_geom_node, rtree_landline_name_2005_geom_parent, rtree_landline_name_2005_geom_rowid, rtree_landline_point_2005_geom, rtree_landline_point_2005_geom_node, rtree_landline_point_2005_geom_parent, rtree_landline_point_2005_geom_rowid, sqlite_sequence
+tables other than the three feature tables, gpkg_*, rtree_*, sqlite_*: none -> the package has no code description table
+rows: lines 704 | points 125 | names 58
+INPUT 06_前期场地分析/GIS数据/Download_Barking+Reach+OS_2985207/contents_order_2985207.txt | 8817 bytes | sha256 8367b8f4111aee1aebd320c1bbc31defc8abd21842ea5e39a1197b9450fb489c
+ordered extent printed in the contents file: E 548807.0-549341.0, N 182086.0-182797.0 | Product: OS Land-Line.Plus | Version: May 2005 | Last Amended: 5 May 2005
+source: 06_前期场地分析/GIS数据/Download_Barking+Reach+OS_2985207/landline-historic_6402560/landline-historic_6402560.gpkg
+tables: landline_line_2005 704 LineStrings, landline_point_2005 125 Points, landline_name_2005 58 Points with text; srs_id 27700 in gpkg_contents and in every geometry blob
+code description table in the package: none
+
+line feat_code counts: 0030=273, 0032=175, 0001=100, 0021=71, 0004=33, 0015=12, 0098=11, 0376=7, 0374=7, 0059=5, 0043=5, 0079=3, 0052=1, 0035=1
+point feat_code counts: 0321=100, 0027=6, 0397=6, 0049=4, 0400=4, 0026=3, 0057=2
+name text_code counts: 1009=40, 1006=9, 1005=4, 1000=3, 1010=2
+label texts (count): '1' x1, '1.2m' x6, '1.8m' x1, 'BM 1.81m' x1, 'BM 1.83m' x1, 'BM 3.09m' x1, 'BREACH LANE' x1, 'Boro Const & Ward Bdy' x2, 'CHEQUERS LANE' x2, 'CR' x2, 'Chy' x2, 'Conveyor' x1, 'Conveyors' x1, 'Dagenham Breach' x2, 'Depot' x3, 'ETL' x2, 'El' x1, 'El Sub Sta' x1, 'L Twr' x2, 'Path' x1, 'Power' x1, 'Power Station' x1, 'Shelter' x2, 'Station' x1, 'Sub Sta' x1, 'Tank' x8, 'Tanks' x5, 'WB' x4, 'Works' x1
+chg_date (YYMMDD strings; yy >= 50 read as 19yy, which is my reading and not in the file): lines 700101..050808, points 700101..050808; names carry no chg_date
+
+tank labels: 8 x 'Tank', 5 x 'Tanks'; inside the grid bbox: 12; on a grid cell: 12
+'Tank' labels inside a closed ring: 6 of 8; ring feat_codes: 0001; ring areas 477, 477, 232, 230, 385, 366 m2
+label anchor to ring centre (the 'Tank' labels with a ring): 3.2, 2.2, 4.4, 3.6, 2.3, 4.4 m
+
+ll2005_dist_tank_label_m: min 0.64, median 61.98, max 169.66 m; n=6843, blank=0; cells within 10 m: 154, within 25 m: 800, within 50 m: 2540
+  by zone (median): Breach=55.3, Central=74.3, North=40.5, Texaco=70.1
+  cells per nearest label id: 23 ('Tanks')=861, 34 ('Tank')=160, 35 ('Tank')=234, 36 ('Tank')=110, 37 ('Tank')=431, 39 ('Tanks')=120, 40 ('Tanks')=666, 50 ('Tank')=930, 52 ('Tank')=327, 53 ('Tank')=451, 55 ('Tanks')=1060, 56 ('Tank')=1240, 57 ('Tanks')=253
+ll2005_in_tank_ring: no=6755, yes=88 (of 6843 cells)
+  by zone (yes): Breach=32, Central=0, North=56, Texaco=0
+  cells per ring: line 622=20, line 47=18, line 45=9, line 44=9, line 249=16, line 248=16
+edge effect: 410 cell centres lie outside the ordered extent (E 548807-549341, N 182086-182797); grid outer edges are E 548925-549250, N 182020-182785. Labels and rings beyond the ordered extent are not in the file, so distances near that edge can be too long. Label anchors span N 182096.7-182779.9.
+  cells outside the ordered extent, by zone: Breach=277, Central=0, North=0, Texaco=133
+
+not a layer - distance to nearest feat_code 0001 line (100 lines): min 0.00, median 19.49, max 103.70 m (checks/public_landline_dist_fc0001_unverified.csv)
+OUTPUT 09_数据清洗与图层/checks/public_landline_tables.csv | 948 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landline_feature_codes.csv | 2736 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landline_labels.csv | 6285 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landline_tank_labels.csv | 1833 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_part_landline.csv | 150975 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landline_dist_fc0001_unverified.csv | 106834 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landline_summary.txt | 2722 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landline_dist_tank_label.png | 122678 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landline_in_tank_ring.png | 80499 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_landline_inventory.png | 407307 bytes 

@@ -1,0 +1,53 @@
+Drawing 6 pixel size 0.270 m
+legend headings / notes (vector text): Historic land use on site* ; Infilled land ; Historic railway lines ; Dagenham breach boundary ; *From historic mapping since ; 1864.
+                                   class_label  legend_R  legend_G  legend_B  hue_deg   sat          kind
+                            1916, Iron foundry       220       199       199      0.0 0.095 land-use tint
+1939, Tank | 1939, Concrete blocks manufactory       201       248       179    100.9 0.278 land-use tint
+                  1939, Electricity substation       230       255       179     79.7 0.298 land-use tint
+                         1939, Car manufactory       190       213       179    100.6 0.160 land-use tint
+               1962, Car manufactory expansion       255       230       179     40.3 0.298 land-use tint
+   1966, Concrete blocks manufactory expansion       255       213       245    314.3 0.165 land-use tint
+                                    1966, Tank       255       236       248    322.1 0.075 land-use tint
+                                   1972, Depot       199       202       220    231.4 0.095 land-use tint
+                 1988, Freight container depot       239       215       252    278.9 0.147 land-use tint
+                                    1991, Tank       213       255       245    165.7 0.165 land-use tint
+                        1991, Texaco warehouse       213       245       255    194.3 0.165 land-use tint
+                   Historic railway lines 1897       164       164       164      0.0 0.000  railway line
+                   Historic railway lines 1916       255       178       178      0.0 0.302  railway line
+                   Historic railway lines 1939       136       203       102     99.8 0.498  railway line
+                   Historic railway lines 1966       203       102       181    313.1 0.498  railway line
+pixels in grid: 2370395 ; matched to a land-use legend class: 505003 (21.3 %)
+railway 1897: legend line is grey (S 0.00) -> not extracted
+railway 1916: line pixels in grid 17135 ; cells flagged 325
+railway 1939: line pixels in grid 29436 ; cells flagged 525
+railway 1966: line pixels in grid 3483 ; cells flagged 56
+infilled land (Drawing 6): cells with >= 50 % hatch area: 1179 ; cells with any hatch area (>= 5 %): 1259 ; cells holding hatch runs of both directions: 864 ; d6_hatch_any (any of the three): 1391 (outside the >= 50 % cells: 212)
+
+hatch cross-check, Drawing 6 (1:4,250, 0.270 m/px) against Drawing 7 (1:3,000, 0.191 m/px), same parameters in pixels:
+d7_infilled     0     1
+d6_infilled            
+0            5577    87
+1              13  1166
+cells that agree: 6743 of 6843 (98.54 %); |fraction difference| > 0.25 in 175 cells
+note: on Drawing 7 other symbols (source polygons, labels' callout lines) are drawn over part of the hatch.
+
+       layer                                          class  cells
+  d6_landuse                                           none   5378
+  d6_landuse                1962, Car manufactory expansion    644
+  d6_landuse                          1939, Car manufactory    218
+  d6_landuse                         1991, Texaco warehouse    203
+  d6_landuse 1939, Tank | 1939, Concrete blocks manufactory    135
+  d6_landuse                  1988, Freight container depot    120
+  d6_landuse                                    1972, Depot     54
+  d6_landuse    1966, Concrete blocks manufactory expansion     49
+  d6_landuse                             1916, Iron foundry     42
+ d6_infilled                                              0   5664
+ d6_infilled                                              1   1179
+d6_hatch_any                                              0   5452
+d6_hatch_any                                              1   1391
+d6_rail_1916                                              0   6518
+d6_rail_1916                                              1    325
+d6_rail_1939                                              0   6318
+d6_rail_1939                                              1    525
+d6_rail_1966                                              0   6787
+d6_rail_1966                                              1     56

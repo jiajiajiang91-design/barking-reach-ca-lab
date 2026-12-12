@@ -1,0 +1,43 @@
+variable,indicator,unit_of_analysis,pairs,distinct_values_of_variable,reason
+d6_rail_1966,As,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d6_rail_1966,Pb,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d6_rail_1966,BaP,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d6_rail_1966,CN,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d6_rail_1966,TPH,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d6_rail_1966,asb_detected,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d6_rail_1966,level,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_chemical,As,cell with a Made Ground sample,133,2,fewer than 3 locations on one side
+d5_chemical,Pb,cell with a Made Ground sample,133,2,fewer than 3 locations on one side
+d5_chemical,BaP,cell with a Made Ground sample,133,2,fewer than 3 locations on one side
+d5_chemical,CN,cell with a Made Ground sample,133,2,fewer than 3 locations on one side
+d5_chemical,TPH,cell with a Made Ground sample,133,2,fewer than 3 locations on one side
+d5_chemical,asb_detected,cell with a Made Ground sample,133,2,fewer than 3 locations on one side
+d5_chemical,level,cell with a Made Ground sample,133,2,fewer than 3 locations on one side
+d5_electrical,As,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_electrical,Pb,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_electrical,BaP,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_electrical,CN,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_electrical,TPH,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_electrical,asb_detected,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_electrical,level,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_water_tank,As,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_water_tank,Pb,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_water_tank,BaP,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_water_tank,CN,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_water_tank,TPH,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_water_tank,asb_detected,cell with a Made Ground sample,133,1,one value only at the sampled locations
+d5_water_tank,level,cell with a Made Ground sample,133,1,one value only at the sampled locations
+ll2005_in_tank_ring,As,cell with a Made Ground sample,122,1,one value only at the sampled locations
+ll2005_in_tank_ring,Pb,cell with a Made Ground sample,122,1,one value only at the sampled locations
+ll2005_in_tank_ring,BaP,cell with a Made Ground sample,122,1,one value only at the sampled locations
+ll2005_in_tank_ring,CN,cell with a Made Ground sample,122,1,one value only at the sampled locations
+ll2005_in_tank_ring,TPH,cell with a Made Ground sample,122,1,one value only at the sampled locations
+ll2005_in_tank_ring,asb_detected,cell with a Made Ground sample,122,1,one value only at the sampled locations
+ll2005_in_tank_ring,level,cell with a Made Ground sample,122,1,one value only at the sampled locations
+bgs_mg_thickness_m,As,cell with a Made Ground sample,1,1,fewer than 8 pairs
+bgs_mg_thickness_m,Pb,cell with a Made Ground sample,1,1,fewer than 8 pairs
+bgs_mg_thickness_m,BaP,cell with a Made Ground sample,1,1,fewer than 8 pairs
+bgs_mg_thickness_m,CN,cell with a Made Ground sample,1,1,fewer than 8 pairs
+bgs_mg_thickness_m,TPH,cell with a Made Ground sample,1,1,fewer than 8 pairs
+bgs_mg_thickness_m,asb_detected,cell with a Made Ground sample,1,1,fewer than 8 pairs
+bgs_mg_thickness_m,level,cell with a Made Ground sample,1,1,fewer than 8 pairs

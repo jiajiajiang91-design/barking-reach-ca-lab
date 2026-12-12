@@ -1,0 +1,31 @@
+line_id     axis  value_m  seed_px        a      b  n_bands  n_used  rms_px  slope_deg
+N182700 northing   182700      533  536.691 -0.000        8       5   0.214     -0.001
+N182600 northing   182600      949  941.082  0.006        9       5   0.690      0.338
+N182500 northing   182500     1365 1363.772  0.001       10       9   0.301      0.045
+N182400 northing   182400     1781 1774.619  0.005        9       6   0.667      0.302
+N182300 northing   182300     2197 2193.647  0.004       10       6   0.627      0.207
+N182200 northing   182200     2613 2613.280  0.004        9       8   0.852      0.209
+N182100 northing   182100     3029 3029.298  0.000       10       7   0.449      0.013
+E549300  easting   549300      227  249.975 -0.010       17      13   1.181     -0.593
+E549200  easting   549200      648  669.617 -0.009       17      16   1.054     -0.534
+E549100  easting   549100     1073 1091.032 -0.009       17      15   0.757     -0.515
+E549000  easting   549000     1500 1513.570 -0.009       17      17   0.517     -0.517
+control: 28 grid-line intersections; affine RMSE 0.612 m, max 1.356 m; pixel size 0.2403 x 0.2370 m; similarity (4-parameter) RMSE 1.633 m
+leave-one-grid-line-out: RMSE 0.785 m, max 2.181 m (n=56 predictions)
+legend box 1st RECLAIMED 1721-1862    run pixels inside: {'/': 203, '\\': 0, '-': 0, '|': 0, 'solid': 0}
+legend box 1st RECLAIMED 1897-1920    run pixels inside: {'/': 0, '\\': 278, '-': 0, '|': 0, 'solid': 0}
+legend box 1st RECLAIMED 1920-1940    run pixels inside: {'/': 242, '\\': 186, '-': 0, '|': 0, 'solid': 0}
+legend box 1st RECLAIMED POST 1940    run pixels inside: {'/': 0, '\\': 0, '-': 250, '|': 160, 'solid': 0}
+legend box 2-4m                       run pixels inside: {'/': 0, '\\': 0, '-': 0, '|': 0, 'solid': 2773}
+legend box 4-6m                       run pixels inside: {'/': 0, '\\': 0, '-': 0, '|': 0, 'solid': 0}
+legend box >6m                        run pixels inside: {'/': 0, '\\': 0, '-': 0, '|': 0, 'solid': 0}
+hatch key measured on the legend: "/" only = 1st RECLAIMED 1721-1862 ; "\" only = 1st RECLAIMED 1897-1920 ; both = 1st RECLAIMED 1920-1940 ; square grid = 1st RECLAIMED POST 1940
+pixels per cell: median 441
+        layer                   class  cells  pixels_in_grid
+  bb_fill_age                    none   1344          603490
+  bb_fill_age 1st RECLAIMED 1721-1862    644          277875
+  bb_fill_age 1st RECLAIMED 1897-1920   2700         1181247
+  bb_fill_age 1st RECLAIMED 1920-1940   2052          896222
+  bb_fill_age 1st RECLAIMED POST 1940    103           45151
+bb_excav_2_4m                       0   6626         2906984
+bb_excav_2_4m                       1    217           97001

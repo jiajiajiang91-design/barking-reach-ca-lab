@@ -1,0 +1,261 @@
+variable,source,kind,note,det_id,group,unit,detection_limit,mg_samples_tested,mg_detected,mg_below_detection_limit,mg_text,share_below_detection_limit,min_detected,median_detected,max_detected,same_name_as
+hole_id,sample table header,label,identifier; not a model input,,,,,,,,,,,,,
+"easting, northing",03_孔位定位核实/data/holes_master.csv,continuous,"recovered from drawings, about 0.5 m for standard holes",,,,,,,,,,,,,
+depth_m,sample table header,continuous,depth of the sample below ground,,,,,,,,,,,,,
+strata,sample table header,category,"MG, ALV, PEAT, RTD, LMBE, TS, CHALK",,,,,,,,,,,,,
+date_sampled,sample table header,date,not used as an input,,,,,,,,,,,,,
+zone,Arup Drawing 50 via 23 grid,category,"North, Central, Texaco, Dagenham Breach",,,,,,,,,,,,,
+Stone Content,Arup 2021 Seg005 p.28-63,continuous,,A001,,%,0.1,167.0,0.0,167.0,0.0,1.0,,,,
+Moisture Content,Arup 2021 Seg005 p.28-63,continuous,,A002,,%,N/A,167.0,167.0,0.0,0.0,0.0,1.7,16.0,73.0,
+Total mass of sample received,Arup 2021 Seg005 p.28-63,continuous,,A003,,kg,0.001,167.0,167.0,0.0,0.0,0.0,0.61,1.2,2.0,
+Asbestos in Soil Screen / Identification Name,Arup 2021 Seg005 p.28-63,category,,A004,,Type,N/A,72.0,0.0,0.0,72.0,0.0,,,,
+Asbestos in Soil,Arup 2021 Seg005 p.28-63,yes-no,,A005,,Type,N/A,164.0,0.0,0.0,164.0,0.0,,,,
+Asbestos Quantification (Stage 2),Arup 2021 Seg005 p.28-63,continuous,,A006,,%,0.001,72.0,32.0,40.0,0.0,0.556,0.001,0.006,1.53,
+Asbestos Quantification Total,Arup 2021 Seg005 p.28-63,continuous,,A007,,%,0.001,72.0,32.0,40.0,0.0,0.556,0.001,0.006,1.53,
+pH - Automated,Arup 2021 Seg005 p.28-63,continuous,,A009,General Inorganics,pH Units,N/A,166.0,165.0,0.0,1.0,0.0,6.7,8.4,12.0,
+Total Cyanide,Arup 2021 Seg005 p.28-63,continuous,,A010,General Inorganics,mg/kg,1,166.0,65.0,101.0,0.0,0.608,1.0,13.0,900.0,
+Complex Cyanide,Arup 2021 Seg005 p.28-63,continuous,,A011,General Inorganics,mg/kg,1,7.0,5.0,2.0,0.0,0.286,3.0,87.0,890.0,
+Free Cyanide,Arup 2021 Seg005 p.28-63,continuous,,A012,General Inorganics,mg/kg,1,7.0,2.0,5.0,0.0,0.714,2.0,3.0,4.0,
+Thiocyanate as SCN,Arup 2021 Seg005 p.28-63,continuous,,A013,General Inorganics,mg/kg,5,7.0,1.0,6.0,0.0,0.857,7.8,7.8,7.8,
+Total Organic Carbon (TOC),Arup 2021 Seg005 p.28-63,continuous,,A014,General Inorganics,%,0.1,166.0,164.0,2.0,0.0,0.012,0.1,2.1500000000000004,8.9,
+Total Phenols (monohydric),Arup 2021 Seg005 p.28-63,continuous,,A016,Total Phenols,mg/kg,1,166.0,5.0,161.0,0.0,0.97,1.1,2.0,2.4,
+Naphthalene,Arup 2021 Seg005 p.28-63,continuous,,A018,Speciated PAHs,mg/kg,0.05,167.0,60.0,107.0,0.0,0.641,0.2,0.495,8.7,B082
+Acenaphthylene,Arup 2021 Seg005 p.28-63,continuous,,A019,Speciated PAHs,mg/kg,0.05,167.0,30.0,137.0,0.0,0.82,0.16,0.345,9.2,B093
+Acenaphthene,Arup 2021 Seg005 p.28-63,continuous,,A020,Speciated PAHs,mg/kg,0.05,167.0,52.0,115.0,0.0,0.689,0.21,0.515,31.0,B094
+Fluorene,Arup 2021 Seg005 p.28-63,continuous,,A021,Speciated PAHs,mg/kg,0.05,167.0,57.0,110.0,0.0,0.659,0.2,0.49,48.0,C004
+Phenanthrene,Arup 2021 Seg005 p.28-63,continuous,,A022,Speciated PAHs,mg/kg,0.05,167.0,129.0,38.0,0.0,0.228,0.22,1.8,320.0,C008
+Anthracene,Arup 2021 Seg005 p.28-63,continuous,,A023,Speciated PAHs,mg/kg,0.05,167.0,110.0,57.0,0.0,0.341,0.12,0.565,91.0,C009
+Fluoranthene,Arup 2021 Seg005 p.28-63,continuous,,A024,Speciated PAHs,mg/kg,0.05,167.0,133.0,34.0,0.0,0.204,0.32,3.2,300.0,C013
+Pyrene,Arup 2021 Seg005 p.28-63,continuous,,A025,Speciated PAHs,mg/kg,0.05,167.0,133.0,34.0,0.0,0.204,0.28,3.0,290.0,C014
+Benzo(a)anthracene,Arup 2021 Seg005 p.28-63,continuous,,A026,Speciated PAHs,mg/kg,0.05,167.0,129.0,38.0,0.0,0.228,0.23,2.2,170.0,C016
+Chrysene,Arup 2021 Seg005 p.28-63,continuous,,A027,Speciated PAHs,mg/kg,0.05,167.0,129.0,38.0,0.0,0.228,0.18,1.6,120.0,C017
+Benzo(b)fluoranthene,Arup 2021 Seg005 p.28-63,continuous,,A028,Speciated PAHs,mg/kg,0.05,167.0,123.0,44.0,0.0,0.263,0.22,2.1,170.0,C018
+Benzo(k)fluoranthene,Arup 2021 Seg005 p.28-63,continuous,,A029,Speciated PAHs,mg/kg,0.05,167.0,123.0,44.0,0.0,0.263,0.16,1.1,53.0,C019
+Benzo(a)pyrene,Arup 2021 Seg005 p.28-63,continuous,,A030,Speciated PAHs,mg/kg,0.05,167.0,123.0,44.0,0.0,0.263,0.18,1.9,130.0,C020
+"Indeno(1,2,3-cd)pyrene",Arup 2021 Seg005 p.28-63,continuous,,A031,Speciated PAHs,mg/kg,0.05,167.0,110.0,57.0,0.0,0.341,0.16,1.1,66.0,C021
+"Di-benzo(a,h)anthracene",Arup 2021 Seg005 p.28-63,continuous,,A032,Speciated PAHs,mg/kg,0.05,167.0,71.0,96.0,0.0,0.575,0.2,0.48,18.0,C022
+Benzo(ghi)perylene,Arup 2021 Seg005 p.28-63,continuous,,A033,Speciated PAHs,mg/kg,0.05,167.0,110.0,57.0,0.0,0.341,0.19,1.35,67.0,C023
+Speciated Total EPA-16 PAHs,Arup 2021 Seg005 p.28-63,continuous,,A035,Total PAH,mg/kg,0.8,167.0,132.0,35.0,0.0,0.21,1.21,21.0,1890.0,
+Antimony (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A037,Heavy Metals / Metalloids,mg/kg,1,166.0,160.0,6.0,0.0,0.036,1.1,7.7,2600.0,
+Arsenic (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A038,Heavy Metals / Metalloids,mg/kg,1,166.0,166.0,0.0,0.0,0.0,3.7,23.5,14000.0,
+Beryllium (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A039,Heavy Metals / Metalloids,mg/kg,0.06,166.0,166.0,0.0,0.0,0.0,0.08,1.35,9.7,
+Boron (water soluble),Arup 2021 Seg005 p.28-63,continuous,,A040,Heavy Metals / Metalloids,mg/kg,0.2,166.0,166.0,0.0,0.0,0.0,0.3,2.6,75.0,
+Cadmium (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A041,Heavy Metals / Metalloids,mg/kg,0.2,166.0,102.0,64.0,0.0,0.386,0.2,0.8,77.0,
+Chromium (hexavalent),Arup 2021 Seg005 p.28-63,continuous,,A042,Heavy Metals / Metalloids,mg/kg,1.2,166.0,1.0,165.0,0.0,0.994,1.3,1.3,1.3,
+Chromium (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A043,Heavy Metals / Metalloids,mg/kg,1,166.0,165.0,1.0,0.0,0.006,2.6,32.0,190.0,
+Copper (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A044,Heavy Metals / Metalloids,mg/kg,1,166.0,166.0,0.0,0.0,0.0,7.3,110.0,7200.0,
+Lead (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A045,Heavy Metals / Metalloids,mg/kg,1,166.0,166.0,0.0,0.0,0.0,12.0,250.0,18000.0,
+Mercury (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A046,Heavy Metals / Metalloids,mg/kg,0.3,166.0,87.0,79.0,0.0,0.476,0.4,1.0,10.0,
+Nickel (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A047,Heavy Metals / Metalloids,mg/kg,1,166.0,166.0,0.0,0.0,0.0,4.9,36.0,330.0,
+Selenium (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A048,Heavy Metals / Metalloids,mg/kg,1,166.0,43.0,123.0,0.0,0.741,1.3,2.6,14.0,
+Vanadium (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A049,Heavy Metals / Metalloids,mg/kg,1,166.0,166.0,0.0,0.0,0.0,2.0,53.0,180.0,
+Zinc (aqua regia extractable),Arup 2021 Seg005 p.28-63,continuous,,A050,Heavy Metals / Metalloids,mg/kg,1,166.0,166.0,0.0,0.0,0.0,17.0,270.0,9700.0,
+Benzene,Arup 2021 Seg005 p.28-63,continuous,,A052,Monoaromatics & Oxygenates,mg/kg,0.001,167.0,0.0,167.0,0.0,1.0,,,,B024
+Toluene,Arup 2021 Seg005 p.28-63,continuous,,A053,Monoaromatics & Oxygenates,mg/kg,0.001,167.0,0.0,167.0,0.0,1.0,,,,B032
+Ethylbenzene,Arup 2021 Seg005 p.28-63,continuous,,A054,Monoaromatics & Oxygenates,mg/kg,0.001,167.0,0.0,167.0,0.0,1.0,,,,B040
+p & m-xylene,Arup 2021 Seg005 p.28-63,continuous,,A055,Monoaromatics & Oxygenates,mg/kg,0.001,167.0,2.0,165.0,0.0,0.988,0.005,0.009,0.013,
+o-xylene,Arup 2021 Seg005 p.28-63,continuous,,A056,Monoaromatics & Oxygenates,mg/kg,0.001,167.0,2.0,165.0,0.0,0.988,0.004,0.005,0.006,
+MTBE (Methyl Tertiary Butyl Ether),Arup 2021 Seg005 p.28-63,continuous,,A057,Monoaromatics & Oxygenates,mg/kg,0.001,167.0,0.0,167.0,0.0,1.0,,,,B016
+Mineral Oil (C10 - C40),Arup 2021 Seg005 p.28-63,continuous,,A060,Petroleum Hydrocarbons,mg/kg,10,8.0,7.0,1.0,0.0,0.125,100.0,280.0,1600.0,
+Petroleum Range Organics (C6 - C10),Arup 2021 Seg005 p.28-63,continuous,,A061,Petroleum Hydrocarbons,mg/kg,0.1,1.0,0.0,1.0,0.0,1.0,,,,
+TPH C10 - C40,Arup 2021 Seg005 p.28-63,continuous,,A062,Petroleum Hydrocarbons,mg/kg,10,7.0,6.0,1.0,0.0,0.143,100.0,635.0,4400.0,
+TPH-CWG - Aliphatic >EC5 - EC6,Arup 2021 Seg005 p.28-63,continuous,,A063,Petroleum Hydrocarbons,mg/kg,0.001,167.0,0.0,167.0,0.0,1.0,,,,
+TPH-CWG - Aliphatic >EC6 - EC8,Arup 2021 Seg005 p.28-63,continuous,,A064,Petroleum Hydrocarbons,mg/kg,0.001,167.0,0.0,167.0,0.0,1.0,,,,
+TPH-CWG - Aliphatic >EC8 - EC10,Arup 2021 Seg005 p.28-63,continuous,,A065,Petroleum Hydrocarbons,mg/kg,0.001,167.0,3.0,164.0,0.0,0.982,0.04,0.094,2.2,
+TPH-CWG - Aliphatic >EC10 - EC12,Arup 2021 Seg005 p.28-63,continuous,,A066,Petroleum Hydrocarbons,mg/kg,1,167.0,68.0,99.0,0.0,0.593,1.0,5.05,51.0,
+TPH-CWG - Aliphatic >EC12 - EC16,Arup 2021 Seg005 p.28-63,continuous,,A067,Petroleum Hydrocarbons,mg/kg,2,167.0,90.0,77.0,0.0,0.461,2.2,11.0,450.0,
+TPH-CWG - Aliphatic >EC16 - EC21,Arup 2021 Seg005 p.28-63,continuous,,A068,Petroleum Hydrocarbons,mg/kg,8,167.0,98.0,69.0,0.0,0.413,8.6,29.5,600.0,
+TPH-CWG - Aliphatic >EC21 - EC35,Arup 2021 Seg005 p.28-63,continuous,,A069,Petroleum Hydrocarbons,mg/kg,8,167.0,106.0,61.0,0.0,0.365,21.0,105.0,2500.0,
+TPH-CWG - Aliphatic >EC35 - EC40,Arup 2021 Seg005 p.28-63,continuous,,A070,Petroleum Hydrocarbons,mg/kg,10,3.0,0.0,3.0,0.0,1.0,,,,
+TPH-CWG - Aliphatic > EC35 - EC44,Arup 2021 Seg005 p.28-63,continuous,,A071,Petroleum Hydrocarbons,mg/kg,8.4,167.0,85.0,82.0,0.0,0.491,8.5,31.0,800.0,
+TPH-CWG - Aliphatic (EC5 - EC35),Arup 2021 Seg005 p.28-63,continuous,,A072,Petroleum Hydrocarbons,mg/kg,10,167.0,106.0,61.0,0.0,0.365,24.0,150.0,2900.0,
+TPH-CWG - Aliphatic (EC5 - EC44),Arup 2021 Seg005 p.28-63,continuous,,A073,Petroleum Hydrocarbons,mg/kg,10,167.0,106.0,61.0,0.0,0.365,24.0,170.0,3200.0,
+TPH-CWG - Aromatic >EC5 - EC7,Arup 2021 Seg005 p.28-63,continuous,,A074,Petroleum Hydrocarbons,mg/kg,0.001,167.0,0.0,167.0,0.0,1.0,,,,
+TPH-CWG - Aromatic >EC7 - EC8,Arup 2021 Seg005 p.28-63,continuous,,A075,Petroleum Hydrocarbons,mg/kg,0.001,167.0,0.0,167.0,0.0,1.0,,,,
+TPH-CWG - Aromatic >EC8 - EC10,Arup 2021 Seg005 p.28-63,continuous,,A076,Petroleum Hydrocarbons,mg/kg,0.001,167.0,4.0,163.0,0.0,0.976,0.028,0.057499999999999996,0.088,
+TPH-CWG - Aromatic >EC10 - EC12,Arup 2021 Seg005 p.28-63,continuous,,A077,Petroleum Hydrocarbons,mg/kg,1,167.0,26.0,141.0,0.0,0.844,1.0,3.0,20.0,
+TPH-CWG - Aromatic >EC12 - EC16,Arup 2021 Seg005 p.28-63,continuous,,A078,Petroleum Hydrocarbons,mg/kg,2,167.0,80.0,87.0,0.0,0.521,2.0,7.800000000000001,490.0,
+TPH-CWG - Aromatic >EC16 - EC21,Arup 2021 Seg005 p.28-63,continuous,,A079,Petroleum Hydrocarbons,mg/kg,10,167.0,104.0,63.0,0.0,0.377,10.0,39.0,1200.0,
+TPH-CWG - Aromatic >EC21 - EC35,Arup 2021 Seg005 p.28-63,continuous,,A080,Petroleum Hydrocarbons,mg/kg,10,167.0,117.0,50.0,0.0,0.299,15.0,120.0,2400.0,
+TPH-CWG - Aromatic >EC35 - EC40,Arup 2021 Seg005 p.28-63,continuous,,A081,Petroleum Hydrocarbons,mg/kg,10,3.0,1.0,2.0,0.0,0.667,45.0,45.0,45.0,
+TPH-CWG - Aromatic > EC35 - EC44,Arup 2021 Seg005 p.28-63,continuous,,A082,Petroleum Hydrocarbons,mg/kg,8.4,167.0,85.0,82.0,0.0,0.491,8.6,43.0,820.0,
+TPH-CWG - Aromatic (EC5 - EC35),Arup 2021 Seg005 p.28-63,continuous,,A083,Petroleum Hydrocarbons,mg/kg,10,167.0,120.0,47.0,0.0,0.281,14.0,155.0,3000.0,
+TPH-CWG - Aromatic (EC5 - EC44),Arup 2021 Seg005 p.28-63,continuous,,A084,Petroleum Hydrocarbons,mg/kg,10,167.0,120.0,47.0,0.0,0.281,14.0,200.0,3100.0,
+Total TPH - Aliphatic and Aromatic,Arup 2021 Seg005 p.28-63,continuous,,A085,Petroleum Hydrocarbons,mg/kg,98.8,167.0,131.0,36.0,0.0,0.216,2.288,951.3,18315.0,
+TPH (C8 - C10),Arup 2021 Seg005 p.28-63,continuous,,A086,Petroleum Hydrocarbons,mg/kg,0.1,7.0,0.0,7.0,0.0,1.0,,,,
+TPH (C5 - C10),Arup 2021 Seg005 p.28-63,continuous,,B001,Petroleum Hydrocarbons,mg/kg,1,7.0,0.0,7.0,0.0,1.0,,,,
+TPH (C8 - C40),Arup 2021 Seg005 p.28-63,continuous,,B002,Petroleum Hydrocarbons,mg/kg,10,7.0,6.0,1.0,0.0,0.143,100.0,635.0,4400.0,
+TPH (C35 - C40),Arup 2021 Seg005 p.28-63,continuous,,B003,Petroleum Hydrocarbons,mg/kg,10,3.0,1.0,2.0,0.0,0.667,45.0,45.0,45.0,
+TPH (C10 - C25),Arup 2021 Seg005 p.28-63,continuous,,B004,Petroleum Hydrocarbons,mg/kg,10,7.0,6.0,1.0,0.0,0.143,32.0,210.0,1300.0,
+EPH (C8 - C40),Arup 2021 Seg005 p.28-63,continuous,,B006,Miscellaneous Organics,mg/kg,10,1.0,1.0,0.0,0.0,0.0,640.0,640.0,640.0,
+Chloromethane,Arup 2021 Seg005 p.28-63,continuous,,B008,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Chloroethane,Arup 2021 Seg005 p.28-63,continuous,,B009,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Bromomethane,Arup 2021 Seg005 p.28-63,continuous,,B010,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Vinyl Chloride,Arup 2021 Seg005 p.28-63,continuous,,B011,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Trichlorofluoromethane,Arup 2021 Seg005 p.28-63,continuous,,B012,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,1-Dichloroethene",Arup 2021 Seg005 p.28-63,continuous,,B013,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,1,2-Trichloro 1,2,2-Trifluoroethane",Arup 2021 Seg005 p.28-63,continuous,,B014,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"Cis-1,2-dichloroethene",Arup 2021 Seg005 p.28-63,continuous,,B015,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+MTBE (Methyl Tertiary Butyl Ether),Arup 2021 Seg005 p.28-63,continuous,,B016,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,A057
+"1,1-Dichloroethane",Arup 2021 Seg005 p.28-63,continuous,,B017,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"2,2-Dichloropropane",Arup 2021 Seg005 p.28-63,continuous,,B018,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Trichloromethane,Arup 2021 Seg005 p.28-63,continuous,,B019,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,1,1-Trichloroethane",Arup 2021 Seg005 p.28-63,continuous,,B020,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,2-Dichloroethane",Arup 2021 Seg005 p.28-63,continuous,,B021,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,1-Dichloropropene",Arup 2021 Seg005 p.28-63,continuous,,B022,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"Trans-1,2-dichloroethene",Arup 2021 Seg005 p.28-63,continuous,,B023,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Benzene,Arup 2021 Seg005 p.28-63,continuous,,B024,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,A052
+Tetrachloromethane,Arup 2021 Seg005 p.28-63,continuous,,B025,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,2-Dichloropropane",Arup 2021 Seg005 p.28-63,continuous,,B026,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Trichloroethene,Arup 2021 Seg005 p.28-63,continuous,,B027,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Dibromomethane,Arup 2021 Seg005 p.28-63,continuous,,B028,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Bromodichloromethane,Arup 2021 Seg005 p.28-63,continuous,,B029,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"Cis-1,3-dichloropropene",Arup 2021 Seg005 p.28-63,continuous,,B030,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"Trans-1,3-dichloropropene",Arup 2021 Seg005 p.28-63,continuous,,B031,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Toluene,Arup 2021 Seg005 p.28-63,continuous,,B032,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,A053
+"1,1,2-Trichloroethane",Arup 2021 Seg005 p.28-63,continuous,,B033,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,3-Dichloropropane",Arup 2021 Seg005 p.28-63,continuous,,B034,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Dibromochloromethane,Arup 2021 Seg005 p.28-63,continuous,,B035,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Tetrachloroethene,Arup 2021 Seg005 p.28-63,continuous,,B036,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,2-Dibromoethane",Arup 2021 Seg005 p.28-63,continuous,,B037,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Chlorobenzene,Arup 2021 Seg005 p.28-63,continuous,,B038,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,1,1,2-Tetrachloroethane",Arup 2021 Seg005 p.28-63,continuous,,B039,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Ethylbenzene,Arup 2021 Seg005 p.28-63,continuous,,B040,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,A054
+p & m-Xylene,Arup 2021 Seg005 p.28-63,continuous,,B041,VOCs,mg/kg,0.001,53.0,1.0,52.0,0.0,0.981,0.0054,0.0054,0.0054,
+Styrene,Arup 2021 Seg005 p.28-63,continuous,,B042,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Tribromomethane,Arup 2021 Seg005 p.28-63,continuous,,B043,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+o-Xylene,Arup 2021 Seg005 p.28-63,continuous,,B044,VOCs,mg/kg,0.001,53.0,1.0,52.0,0.0,0.981,0.0045,0.0045,0.0045,
+"1,1,2,2-Tetrachloroethane",Arup 2021 Seg005 p.28-63,continuous,,B045,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Isopropylbenzene,Arup 2021 Seg005 p.28-63,continuous,,B046,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Bromobenzene,Arup 2021 Seg005 p.28-63,continuous,,B047,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+n-Propylbenzene,Arup 2021 Seg005 p.28-63,continuous,,B048,VOCs,mg/kg,0.001,53.0,1.0,52.0,0.0,0.981,0.003,0.003,0.003,
+2-Chlorotoluene,Arup 2021 Seg005 p.28-63,continuous,,B049,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+4-Chlorotoluene,Arup 2021 Seg005 p.28-63,continuous,,B050,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,3,5-Trimethylbenzene",Arup 2021 Seg005 p.28-63,continuous,,B051,VOCs,mg/kg,0.001,53.0,1.0,52.0,0.0,0.981,0.0076,0.0076,0.0076,
+tert-Butylbenzene,Arup 2021 Seg005 p.28-63,continuous,,B052,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,2,4-Trimethylbenzene",Arup 2021 Seg005 p.28-63,continuous,,B053,VOCs,mg/kg,0.001,53.0,2.0,51.0,0.0,0.962,0.023,0.055999999999999994,0.089,
+sec-Butylbenzene,Arup 2021 Seg005 p.28-63,continuous,,B054,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,3-Dichlorobenzene",Arup 2021 Seg005 p.28-63,continuous,,B055,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,B069
+p-Isopropyltoluene,Arup 2021 Seg005 p.28-63,continuous,,B056,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,2-Dichlorobenzene",Arup 2021 Seg005 p.28-63,continuous,,B057,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,B070
+"1,4-Dichlorobenzene",Arup 2021 Seg005 p.28-63,continuous,,B058,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,B071
+Butylbenzene,Arup 2021 Seg005 p.28-63,continuous,,B059,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,2-Dibromo-3-chloropropane",Arup 2021 Seg005 p.28-63,continuous,,B060,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+"1,2,4-Trichlorobenzene",Arup 2021 Seg005 p.28-63,continuous,,B061,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,B081
+Hexachlorobutadiene,Arup 2021 Seg005 p.28-63,continuous,,B062,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,B085
+"1,2,3-Trichlorobenzene",Arup 2021 Seg005 p.28-63,continuous,,B063,VOCs,mg/kg,0.001,53.0,0.0,53.0,0.0,1.0,,,,
+Aniline,Arup 2021 Seg005 p.28-63,continuous,,B065,SVOCs,mg/kg,0.1,53.0,0.0,53.0,0.0,1.0,,,,
+Phenol,Arup 2021 Seg005 p.28-63,continuous,,B066,SVOCs,mg/kg,0.2,53.0,0.0,53.0,0.0,1.0,,,,
+2-Chlorophenol,Arup 2021 Seg005 p.28-63,continuous,,B067,SVOCs,mg/kg,0.1,53.0,0.0,53.0,0.0,1.0,,,,
+Bis(2-chloroethyl)ether,Arup 2021 Seg005 p.28-63,continuous,,B068,SVOCs,mg/kg,0.2,53.0,0.0,53.0,0.0,1.0,,,,
+"1,3-Dichlorobenzene",Arup 2021 Seg005 p.28-63,continuous,,B069,SVOCs,mg/kg,0.2,53.0,2.0,51.0,0.0,0.962,1.1,2.25,3.4,B055
+"1,2-Dichlorobenzene",Arup 2021 Seg005 p.28-63,continuous,,B070,SVOCs,mg/kg,0.1,53.0,0.0,53.0,0.0,1.0,,,,B057
+"1,4-Dichlorobenzene",Arup 2021 Seg005 p.28-63,continuous,,B071,SVOCs,mg/kg,0.2,53.0,1.0,52.0,0.0,0.981,1.0,1.0,1.0,B058
+Bis(2-chloroisopropyl)ether,Arup 2021 Seg005 p.28-63,continuous,,B072,SVOCs,mg/kg,0.1,53.0,0.0,53.0,0.0,1.0,,,,
+2-Methylphenol,Arup 2021 Seg005 p.28-63,continuous,,B073,SVOCs,mg/kg,0.3,53.0,0.0,53.0,0.0,1.0,,,,
+Hexachloroethane,Arup 2021 Seg005 p.28-63,continuous,,B074,SVOCs,mg/kg,0.05,53.0,0.0,53.0,0.0,1.0,,,,
+Nitrobenzene,Arup 2021 Seg005 p.28-63,continuous,,B075,SVOCs,mg/kg,0.3,53.0,0.0,53.0,0.0,1.0,,,,
+4-Methylphenol,Arup 2021 Seg005 p.28-63,continuous,,B076,SVOCs,mg/kg,0.2,53.0,0.0,53.0,0.0,1.0,,,,
+Isophorone,Arup 2021 Seg005 p.28-63,continuous,,B077,SVOCs,mg/kg,0.2,53.0,0.0,53.0,0.0,1.0,,,,
+2-Nitrophenol,Arup 2021 Seg005 p.28-63,continuous,,B078,SVOCs,mg/kg,0.3,53.0,0.0,53.0,0.0,1.0,,,,
+"2,4-Dimethylphenol",Arup 2021 Seg005 p.28-63,continuous,,B079,SVOCs,mg/kg,0.3,53.0,1.0,52.0,0.0,0.981,0.6,0.6,0.6,
+Bis(2-chloroethoxy)methane,Arup 2021 Seg005 p.28-63,continuous,,B080,SVOCs,mg/kg,0.3,53.0,0.0,53.0,0.0,1.0,,,,
+"1,2,4-Trichlorobenzene",Arup 2021 Seg005 p.28-63,continuous,,B081,SVOCs,mg/kg,0.3,53.0,0.0,53.0,0.0,1.0,,,,B061
+Naphthalene,Arup 2021 Seg005 p.28-63,continuous,,B082,SVOCs,mg/kg,0.05,53.0,24.0,29.0,0.0,0.547,0.21,0.635,8.7,A018
+"2,4-Dichlorophenol",Arup 2021 Seg005 p.28-63,continuous,,B083,SVOCs,mg/kg,0.3,53.0,0.0,53.0,0.0,1.0,,,,
+4-Chloroaniline,Arup 2021 Seg005 p.28-63,continuous,,B084,SVOCs,mg/kg,0.1,53.0,1.0,52.0,0.0,0.981,0.4,0.4,0.4,
+Hexachlorobutadiene,Arup 2021 Seg005 p.28-63,continuous,,B085,SVOCs,mg/kg,0.1,53.0,0.0,53.0,0.0,1.0,,,,B062
+4-Chloro-3-methylphenol,Arup 2021 Seg005 p.28-63,continuous,,B086,SVOCs,mg/kg,0.1,53.0,0.0,53.0,0.0,1.0,,,,
+"2,4,6-Trichlorophenol",Arup 2021 Seg005 p.28-63,continuous,,B087,SVOCs,mg/kg,0.1,53.0,0.0,53.0,0.0,1.0,,,,
+"2,4,5-Trichlorophenol",Arup 2021 Seg005 p.28-63,continuous,,B088,SVOCs,mg/kg,0.2,53.0,0.0,53.0,0.0,1.0,,,,
+2-Methylnaphthalene,Arup 2021 Seg005 p.28-63,continuous,,B089,SVOCs,mg/kg,0.1,53.0,13.0,40.0,0.0,0.755,0.4,1.0,16.0,
+2-Chloronaphthalene,Arup 2021 Seg005 p.28-63,continuous,,B090,SVOCs,mg/kg,0.1,53.0,0.0,53.0,0.0,1.0,,,,
+Dimethylphthalate,Arup 2021 Seg005 p.28-63,continuous,,B091,SVOCs,mg/kg,0.1,53.0,0.0,53.0,0.0,1.0,,,,
+"2,6-Dinitrotoluene",Arup 2021 Seg005 p.28-63,continuous,,B092,SVOCs,mg/kg,0.1,53.0,0.0,53.0,0.0,1.0,,,,
+Acenaphthylene,Arup 2021 Seg005 p.28-63,continuous,,B093,SVOCs,mg/kg,0.05,53.0,13.0,40.0,0.0,0.755,0.18,0.37,9.2,A019
+Acenaphthene,Arup 2021 Seg005 p.28-63,continuous,,B094,SVOCs,mg/kg,0.05,53.0,17.0,36.0,0.0,0.679,0.21,0.64,31.0,A020
+"2,4-Dinitrotoluene",Arup 2021 Seg005 p.28-63,continuous,,B095,SVOCs,mg/kg,0.2,53.0,0.0,53.0,0.0,1.0,,,,
+Dibenzofuran,Arup 2021 Seg005 p.28-63,continuous,,B096,SVOCs,mg/kg,0.2,53.0,10.0,43.0,0.0,0.811,0.3,0.95,47.0,
+4-Chlorophenyl phenyl ether,Arup 2021 Seg005 p.28-63,continuous,,C001,SVOCs,mg/kg,0.3,53.0,0.0,53.0,0.0,1.0,,,,
+Diethyl phthalate,Arup 2021 Seg005 p.28-63,continuous,,C002,SVOCs,mg/kg,0.2,53.0,0.0,53.0,0.0,1.0,,,,
+4-Nitroaniline,Arup 2021 Seg005 p.28-63,continuous,,C003,SVOCs,mg/kg,0.2,53.0,0.0,53.0,0.0,1.0,,,,
+Fluorene,Arup 2021 Seg005 p.28-63,continuous,,C004,SVOCs,mg/kg,0.05,53.0,16.0,37.0,0.0,0.698,0.25,0.775,48.0,A021
+Azobenzene,Arup 2021 Seg005 p.28-63,continuous,,C005,SVOCs,mg/kg,0.3,53.0,0.0,53.0,0.0,1.0,,,,
+Bromophenyl phenyl ether,Arup 2021 Seg005 p.28-63,continuous,,C006,SVOCs,mg/kg,0.2,53.0,0.0,53.0,0.0,1.0,,,,
+Hexachlorobenzene,Arup 2021 Seg005 p.28-63,continuous,,C007,SVOCs,mg/kg,0.3,53.0,0.0,53.0,0.0,1.0,,,,
+Phenanthrene,Arup 2021 Seg005 p.28-63,continuous,,C008,SVOCs,mg/kg,0.05,53.0,45.0,8.0,0.0,0.151,0.27,1.4,320.0,A022
+Anthracene,Arup 2021 Seg005 p.28-63,continuous,,C009,SVOCs,mg/kg,0.05,53.0,37.0,16.0,0.0,0.302,0.13,0.53,91.0,A023
+Carbazole,Arup 2021 Seg005 p.28-63,continuous,,C010,SVOCs,mg/kg,0.3,53.0,9.0,44.0,0.0,0.83,0.3,1.0,38.0,
+Dibutyl phthalate,Arup 2021 Seg005 p.28-63,continuous,,C011,SVOCs,mg/kg,0.2,53.0,0.0,53.0,0.0,1.0,,,,
+Anthraquinone,Arup 2021 Seg005 p.28-63,continuous,,C012,SVOCs,mg/kg,0.3,53.0,3.0,50.0,0.0,0.943,0.4,0.4,26.0,
+Fluoranthene,Arup 2021 Seg005 p.28-63,continuous,,C013,SVOCs,mg/kg,0.05,53.0,46.0,7.0,0.0,0.132,0.32,3.0999999999999996,300.0,A024
+Pyrene,Arup 2021 Seg005 p.28-63,continuous,,C014,SVOCs,mg/kg,0.05,53.0,46.0,7.0,0.0,0.132,0.35,2.9,290.0,A025
+Butyl benzyl phthalate,Arup 2021 Seg005 p.28-63,continuous,,C015,SVOCs,mg/kg,0.3,53.0,0.0,53.0,0.0,1.0,,,,
+Benzo(a)anthracene,Arup 2021 Seg005 p.28-63,continuous,,C016,SVOCs,mg/kg,0.05,53.0,44.0,9.0,0.0,0.17,0.25,2.2,170.0,A026
+Chrysene,Arup 2021 Seg005 p.28-63,continuous,,C017,SVOCs,mg/kg,0.05,53.0,44.0,9.0,0.0,0.17,0.18,1.6,120.0,A027
+Benzo(b)fluoranthene,Arup 2021 Seg005 p.28-63,continuous,,C018,SVOCs,mg/kg,0.05,53.0,42.0,11.0,0.0,0.208,0.22,2.45,170.0,A028
+Benzo(k)fluoranthene,Arup 2021 Seg005 p.28-63,continuous,,C019,SVOCs,mg/kg,0.05,53.0,42.0,11.0,0.0,0.208,0.16,1.045,53.0,A029
+Benzo(a)pyrene,Arup 2021 Seg005 p.28-63,continuous,,C020,SVOCs,mg/kg,0.05,53.0,42.0,11.0,0.0,0.208,0.18,1.85,130.0,A030
+"Indeno(1,2,3-cd)pyrene",Arup 2021 Seg005 p.28-63,continuous,,C021,SVOCs,mg/kg,0.05,53.0,38.0,15.0,0.0,0.283,0.2,1.2,66.0,A031
+"Di-benzo(a,h)anthracene",Arup 2021 Seg005 p.28-63,continuous,,C022,SVOCs,mg/kg,0.05,53.0,25.0,28.0,0.0,0.528,0.2,0.46,18.0,A032
+Benzo(ghi)perylene,Arup 2021 Seg005 p.28-63,continuous,,C023,SVOCs,mg/kg,0.05,53.0,38.0,15.0,0.0,0.283,0.25,1.35,67.0,A033
+PCB Congener 077,Arup 2021 Seg005 p.28-63,continuous,,C025,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+PCB Congener 081,Arup 2021 Seg005 p.28-63,continuous,,C026,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+PCB Congener 105,Arup 2021 Seg005 p.28-63,continuous,,C027,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+PCB Congener 114,Arup 2021 Seg005 p.28-63,continuous,,C028,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+PCB Congener 118,Arup 2021 Seg005 p.28-63,continuous,,C029,PCBs,mg/kg,0.001,34.0,6.0,28.0,0.0,0.824,0.002,0.0055,0.023,C042
+PCB Congener 123,Arup 2021 Seg005 p.28-63,continuous,,C030,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+PCB Congener 126,Arup 2021 Seg005 p.28-63,continuous,,C031,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+PCB Congener 156,Arup 2021 Seg005 p.28-63,continuous,,C032,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+PCB Congener 157,Arup 2021 Seg005 p.28-63,continuous,,C033,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+PCB Congener 167,Arup 2021 Seg005 p.28-63,continuous,,C034,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+PCB Congener 169,Arup 2021 Seg005 p.28-63,continuous,,C035,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+PCB Congener 189,Arup 2021 Seg005 p.28-63,continuous,,C036,PCBs,mg/kg,0.001,34.0,0.0,34.0,0.0,1.0,,,,
+Total PCBs,Arup 2021 Seg005 p.28-63,continuous,,C037,PCBs,mg/kg,0.012,34.0,1.0,33.0,0.0,0.971,0.023,0.023,0.023,C047
+PCB Congener 28,Arup 2021 Seg005 p.28-63,continuous,,C039,PCBs,mg/kg,0.001,11.0,3.0,8.0,0.0,0.727,0.005,0.006,0.011,
+PCB Congener 52,Arup 2021 Seg005 p.28-63,continuous,,C040,PCBs,mg/kg,0.001,11.0,3.0,8.0,0.0,0.727,0.003,0.003,0.011,
+PCB Congener 101,Arup 2021 Seg005 p.28-63,continuous,,C041,PCBs,mg/kg,0.001,11.0,3.0,8.0,0.0,0.727,0.004,0.015,0.022,
+PCB Congener 118,Arup 2021 Seg005 p.28-63,continuous,,C042,PCBs,mg/kg,0.001,11.0,3.0,8.0,0.0,0.727,0.004,0.011,0.025,C029
+PCB Congener 138,Arup 2021 Seg005 p.28-63,continuous,,C043,PCBs,mg/kg,0.001,11.0,3.0,8.0,0.0,0.727,0.007,0.02,0.032,
+PCB Congener 153,Arup 2021 Seg005 p.28-63,continuous,,C044,PCBs,mg/kg,0.001,11.0,4.0,7.0,0.0,0.636,0.005,0.011000000000000001,0.041,
+PCB Congener 180,Arup 2021 Seg005 p.28-63,continuous,,C045,PCBs,mg/kg,0.001,11.0,3.0,8.0,0.0,0.727,0.004,0.005,0.042,
+Total PCBs,Arup 2021 Seg005 p.28-63,continuous,,C047,PCBs,mg/kg,0.007,11.0,3.0,8.0,0.0,0.727,0.034,0.11,0.15,C037
+PFBS C4 Sulphonate,Arup 2021 Seg005 p.28-63,continuous,,C049,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PHPS C5 Sulphonate,Arup 2021 Seg005 p.28-63,continuous,,C050,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFHxS C6 Sulphonate,Arup 2021 Seg005 p.28-63,continuous,,C051,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFHpS C7 Sulphonate,Arup 2021 Seg005 p.28-63,continuous,,C052,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFOS C8 Sulphonate,Arup 2021 Seg005 p.28-63,continuous,,C053,PFAS Suite 3,µg/kg,0.1,5.0,4.0,1.0,0.0,0.2,0.2,15.65,39.0,
+PFNS C9 Sulphonate,Arup 2021 Seg005 p.28-63,continuous,,C054,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFDS C10 Sulphonate,Arup 2021 Seg005 p.28-63,continuous,,C055,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFUdS C11 Sulphonate,Arup 2021 Seg005 p.28-63,continuous,,C056,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFDoS C12 Sulphonate,Arup 2021 Seg005 p.28-63,continuous,,C057,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFBA C4 Carboxylic acid,Arup 2021 Seg005 p.28-63,continuous,,C058,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFPeA C5 Carboxylic acid,Arup 2021 Seg005 p.28-63,continuous,,C059,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFHxA C6 Carboxylic acid,Arup 2021 Seg005 p.28-63,continuous,,C060,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFHpA C7 Carboxylic acid,Arup 2021 Seg005 p.28-63,continuous,,C061,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFOA C8 Carboxylic acid,Arup 2021 Seg005 p.28-63,continuous,,C062,PFAS Suite 3,µg/kg,0.1,5.0,1.0,4.0,0.0,0.8,1.1,1.1,1.1,
+PFNA C9 Carboxylic acid,Arup 2021 Seg005 p.28-63,continuous,,C063,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFDA C10 Carboxylic acid,Arup 2021 Seg005 p.28-63,continuous,,C064,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFUdA C11 Carboxylic acid,Arup 2021 Seg005 p.28-63,continuous,,C065,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+PFDoA C12 Carboxylic acid,Arup 2021 Seg005 p.28-63,continuous,,C066,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+FOSA C8 Sulphonamides,Arup 2021 Seg005 p.28-63,continuous,,C067,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+NMeFOSA C9 Sulphonamides,Arup 2021 Seg005 p.28-63,continuous,,C068,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+NEtFOSA C10 Sulphonamides,Arup 2021 Seg005 p.28-63,continuous,,C069,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+NMeFOSE C11 Sulphonamidoethanols,Arup 2021 Seg005 p.28-63,continuous,,C070,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+NEtFOSE C12 Sulphonamidoethanols,Arup 2021 Seg005 p.28-63,continuous,,C071,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+FOSAA C10 Sulphonamidoacetic acids,Arup 2021 Seg005 p.28-63,continuous,,C072,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+NMeFOSAA C11 Sulphonamidoacetic acids,Arup 2021 Seg005 p.28-63,continuous,,C073,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+NEtFOSAA C12 Sulphonamidoacetic acids,Arup 2021 Seg005 p.28-63,continuous,,C074,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+4:2FTOH C6 Telomer alcohols,Arup 2021 Seg005 p.28-63,continuous,,C075,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+6:2FTOH C8 Telomer alcohols,Arup 2021 Seg005 p.28-63,continuous,,C076,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+8:2FTOH C10 Telomer alcohols,Arup 2021 Seg005 p.28-63,continuous,,C077,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+10:2FTOH C12 Telomer alcohols,Arup 2021 Seg005 p.28-63,continuous,,C078,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+6:2FTA C8 Telomer acids,Arup 2021 Seg005 p.28-63,continuous,,C079,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+8:2FTA C10 Telomer acids,Arup 2021 Seg005 p.28-63,continuous,,C080,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+10:2FTA C12 Telomer acids,Arup 2021 Seg005 p.28-63,continuous,,C081,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+6:2FTUA C8 Telomer unsaturated acids,Arup 2021 Seg005 p.28-63,continuous,,C082,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+8:2FTUA C10 Telomer unsaturated acids,Arup 2021 Seg005 p.28-63,continuous,,C083,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+10:2FTUA C12 Telomer unsaturated acids,Arup 2021 Seg005 p.28-63,continuous,,C084,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+4:2FTS C6 Telomer Sulphonates,Arup 2021 Seg005 p.28-63,continuous,,C085,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+6:2FTS C8 Telomer Sulphonates,Arup 2021 Seg005 p.28-63,continuous,,C086,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,
+8:2FTS C10 Telomer Sulphonates,Arup 2021 Seg005 p.28-63,continuous,,C087,PFAS Suite 3,µg/kg,0.1,5.0,0.0,5.0,0.0,1.0,,,,

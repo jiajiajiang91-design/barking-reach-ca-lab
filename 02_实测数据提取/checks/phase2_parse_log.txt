@@ -1,0 +1,9 @@
+sample blocks: 53; distinct hole IDs: 18
+determinand rows: 2159
+recalculation check (entered x factor x moisture = compound conc.): {'na': 52, 'ok': 2107}
+rows per sample: {44: 13, 40: 10, 39: 26, 38: 1, 45: 3}
+units: {'pH': 52, 'mg/kg': 2107}
+rows whose printed name is not in the PLAIN mapping: 0
+log messages: 0
+
+

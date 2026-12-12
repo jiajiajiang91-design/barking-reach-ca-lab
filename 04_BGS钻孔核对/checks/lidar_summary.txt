@@ -1,0 +1,28 @@
+source: ea_lidar_composite_dtm_1m_site_bbox_wcs.tif
+raster: 500 x 950 px, 1 m, EPSG:27700 (origin E 548850.0, N 182800.0)
+valid cells: 475000; nodata cells: 0
+elevation range (all valid): -9.705 to 22.643 mOD
+percentiles (all valid, mOD): p0=-9.705, p1=-0.327, p5=0.433, p10=1.257, p25=1.611, p50=1.961, p75=3.461, p90=4.975, p95=5.249, p99=8.772, p100=22.643
+percentiles (cells >= -2 mOD, n=474580, mOD): p0=-1.966, p1=-0.321, p5=0.545, p10=1.259, p25=1.612, p50=1.962, p75=3.464, p90=4.975, p95=5.250, p99=8.773, p100=22.643
+
+cells below -2 mOD: 420
+  bounding box: E 549114.5-549140.5, N 182238.5-182257.5
+  elevation range: -9.705 to -2.020 mOD
+  centroid: E 549127.3, N 182248.1
+
+cells below 0 mOD: 21351 (top connected components):
+  C1: n=20680, E 549204.5-549349.5, N 182519.5-182725.5, z -0.362 to -0.001 mOD
+  C2: n=529, E 549112.5-549141.5, N 182237.5-182259.5, z -9.705 to -0.018 mOD
+  C3: n=120, E 549218.5-549232.5, N 182512.5-182526.5, z -0.128 to -0.001 mOD
+  C4: n=13, E 549203.5-549206.5, N 182532.5-182537.5, z -0.065 to -0.001 mOD
+
+Interpretation (corrected 2026-12-03):
+  - Component C1 (20,680 cells, NE E 549204.5-549349.5, N 182519.5-182725.5, z -0.362 to 0.000 mOD)
+    is the flat water surface of Dagenham Breach east/northeast of the site.
+  - Component C2 (529 cells < 0 mOD, containing all 420 cells < -2 mOD, E 549112.5-549141.5,
+    N 182237.5-182259.5, z down to -9.705 mOD) is completely isolated inside dry land (+1.5 to +2.2 mOD)
+    ~260 m southwest of Dagenham Breach. Overlaid on Arup Drawing 4 (Seg001 p.94), it matches the
+    circular concrete Cooling Water Pump House / intake caisson of the demolished power station.
+  - It is NOT the Dagenham Breach water body (correcting the earlier erroneous note). For grid
+    modelling, treat it as a demolished subterranean structure/void (or exclude from natural ground
+    elevation statistics); do not treat it as natural water or Made Ground thickness.

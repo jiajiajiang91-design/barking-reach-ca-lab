@@ -1,0 +1,85 @@
+== indicator x indicator, Spearman rho (holes) ==
+b                As     Pb    BaP    BaA    BbF    DBA     CN    TPH  PCB118  asb_detected  level
+a                                                                                                
+As            1.000  0.668  0.268  0.268  0.275  0.266  0.454  0.139  -0.085         0.286  0.609
+Pb            0.668  1.000  0.441  0.455  0.465  0.427  0.451  0.291   0.053         0.367  0.629
+BaP           0.268  0.441  1.000  0.983  0.990  0.914  0.217  0.571  -0.025         0.394  0.352
+BaA           0.268  0.455  0.983  1.000  0.983  0.886  0.228  0.591   0.026         0.395  0.332
+BbF           0.275  0.465  0.990  0.983  1.000  0.917  0.207  0.591   0.049         0.400  0.356
+DBA           0.266  0.427  0.914  0.886  0.917  1.000  0.227  0.537  -0.010         0.342  0.387
+CN            0.454  0.451  0.217  0.228  0.207  0.227  1.000  0.174  -0.123         0.248  0.451
+TPH           0.139  0.291  0.571  0.591  0.591  0.537  0.174  1.000   0.231         0.364  0.246
+PCB118       -0.085  0.053 -0.025  0.026  0.049 -0.010 -0.123  0.231   1.000         0.204 -0.043
+asb_detected  0.286  0.367  0.394  0.395  0.400  0.342  0.248  0.364   0.204         1.000  0.120
+level         0.609  0.629  0.352  0.332  0.356  0.387  0.451  0.246  -0.043         0.120  1.000
+
+tests: 136 ; with adjusted p < 0.05: 55 ; signed tests: 122 ; of these also inside zones (adjusted p < 0.05): 15
+not testable: ['bgs_mg_thickness_m (fewer than 8 pairs)', 'd5_chemical (fewer than 3 locations on one side)', 'd5_electrical (one value only at the sampled locations)', 'd5_water_tank (one value only at the sampled locations)', 'd6_rail_1966 (one value only at the sampled locations)', 'll2005_in_tank_ring (one value only at the sampled locations)']
+
+== variable x indicator (effect; * adjusted p < 0.05) ==
+indicator                        As     Pb     BaP      CN     TPH asb_detected   level
+variable                                                                               
+depth_m                       0.35*   0.16   -0.11   0.41*    0.02         0.09        
+pH                           -0.31*  -0.16    0.14  -0.37*    0.15         0.13        
+TOC                           0.35*  0.31*    0.15   0.37*   0.28*         0.11        
+moisture                      0.39*  0.30*   -0.11   0.44*   -0.04         0.02        
+zone                          0.22*  0.23*    0.05   0.55*   0.10*        0.28*   0.29*
+bb_fill_age                    0.22   0.09    0.14   0.44*   0.25*         0.12   0.22*
+bb_excav_2_4m                 -0.06   0.04    0.01   -0.11   -0.02         0.05   -0.08
+d6_infilled                   0.50*  0.48*   0.30*   0.68*   0.31*        0.28*   0.58*
+d6_landuse                    0.08*   0.02    0.03   0.07*    0.04         0.16    0.03
+d6_landuse_any               -0.26*  -0.14  -0.22*  -0.20*   -0.20        -0.09  -0.25*
+d6_rail_1916                   0.16  -0.04   -0.09   -0.10   -0.13        -0.09   -0.08
+d6_rail_1939                  -0.05  -0.08    0.15   -0.06   -0.01        -0.12   -0.00
+d4_excav_depth_m              -0.09  -0.04    0.09   -0.09    0.15         0.12   -0.03
+d5_station_structure           0.10   0.04    0.04   -0.00   -0.03        -0.00   -0.06
+d5_fuel_oil                   0.26*   0.16    0.14   0.27*    0.16         0.10   0.30*
+ll2005_dist_tank_label_m      -0.01  -0.15   -0.20   -0.02   -0.12        -0.21   -0.04
+ea_hld_dagenham_dock_dist_m  -0.31*  -0.18   -0.12  -0.39*  -0.32*        -0.17  -0.24*
+lidar_dtm_mean_mOD            0.46*  0.54*   0.39*   0.54*   0.27*        0.33*   0.47*
+lidar_dtm_range_m             0.21*  0.26*    0.19   0.24*   0.26*         0.18    0.20
+obs_black_ash                 0.38*  0.27*    0.15   0.33*    0.13         0.08   0.34*
+
+== the same inside zones (signed tests only; pairs counted in zones where the variable takes more than one value) ==
+indicator                       As     Pb    BaP      CN    TPH asb_detected  level
+variable                                                                           
+depth_m                      0.25*  -0.02  -0.15    0.10  -0.05         0.03       
+pH                           -0.19  -0.01   0.14  -0.22*   0.13         0.18       
+TOC                          0.34*  0.26*   0.16   0.34*  0.32*         0.10       
+moisture                     0.36*   0.17  -0.13   0.25*  -0.00        -0.02       
+bb_fill_age                  -0.05  -0.14   0.04    0.24   0.05         0.05  -0.10
+bb_excav_2_4m                -0.00   0.22   0.10   -0.08  -0.06         0.13  -0.06
+d6_infilled                  0.43*  0.36*   0.22    0.35   0.23         0.18   0.35
+d6_landuse_any               -0.17  -0.10  -0.20    0.02  -0.09        -0.09  -0.19
+d6_rail_1916                  0.15  -0.07  -0.10   -0.16  -0.13        -0.10  -0.09
+d6_rail_1939                 -0.13  -0.13   0.17   -0.11   0.01        -0.12  -0.02
+d4_excav_depth_m              0.02   0.10   0.16    0.01   0.11         0.17   0.09
+d5_station_structure          0.14   0.05   0.01    0.07  -0.05        -0.01  -0.10
+d5_fuel_oil                   0.22   0.08   0.08   -0.01   0.09         0.02   0.22
+ll2005_dist_tank_label_m      0.00  -0.14  -0.23    0.02  -0.19        -0.16   0.00
+ea_hld_dagenham_dock_dist_m  -0.23  -0.06  -0.00  -0.24*  -0.05        -0.07   0.03
+lidar_dtm_mean_mOD            0.15  0.32*  0.35*    0.09  0.26*        0.28*   0.13
+lidar_dtm_range_m             0.09   0.12   0.12    0.03   0.21         0.14   0.08
+obs_black_ash                 0.22   0.11   0.09    0.09   0.13         0.04   0.20
+
+pairs per variable (min-max over indicators):
+  depth_m: n 164-167
+  pH: n 163-165
+  TOC: n 163-166
+  moisture: n 164-167
+  zone: n 133-133
+  bb_fill_age: n 109-109
+  bb_excav_2_4m: n 133-133
+  d6_infilled: n 133-133
+  d6_landuse: n 129-129
+  d6_landuse_any: n 133-133
+  d6_rail_1916: n 133-133
+  d6_rail_1939: n 133-133
+  d4_excav_depth_m: n 133-133
+  d5_station_structure: n 133-133
+  d5_fuel_oil: n 133-133
+  ll2005_dist_tank_label_m: n 108-108
+  ea_hld_dagenham_dock_dist_m: n 133-133
+  lidar_dtm_mean_mOD: n 133-133
+  lidar_dtm_range_m: n 133-133
+  obs_black_ash: n 117-117

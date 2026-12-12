@@ -1,0 +1,11 @@
+variable,n,minimum,median,upper_quartile,mean,maximum,max_over_median,sliding_scale,ln_mean_minus_median,ln_values_within_0p2,skewness_raw,skewness_log10
+As,166,3.7,23.5,56.0,287.1398,14000.0,595.7,mean above upper quartile (fat-tailed side),0.422,False,8.05,1.67
+Pb,166,12.0,250.0,677.5,1016.9337,18000.0,72.0,mean above upper quartile (fat-tailed side),0.08,True,4.37,0.37
+BaP,167,0.05,1.0,2.7,3.5458,130.0,130.0,mean above upper quartile (fat-tailed side),-0.353,False,8.31,-0.06
+CN,166,1.0,1.0,4.75,40.2952,900.0,900.0,mean above upper quartile (fat-tailed side),1.095,False,4.61,1.64
+BaA,167,0.05,1.2,3.05,4.1042,170.0,141.7,mean above upper quartile (fat-tailed side),-0.304,False,9.73,-0.22
+BbF,167,0.05,1.2,3.3,4.3086,170.0,141.7,mean above upper quartile (fat-tailed side),-0.399,False,8.92,-0.12
+DBA,167,0.05,0.05,0.425,0.5328,18.0,360.0,mean above upper quartile (fat-tailed side),1.066,False,7.67,1.01
+PCB118,45,0.001,0.001,0.001,0.0027,0.025,25.0,mean above upper quartile (fat-tailed side),0.382,False,3.68,2.25
+TPH,167,20.0,240.0,530.0,483.3353,6300.0,26.2,mean between median and upper quartile (log-symmetric side),-0.294,False,3.96,-0.09
+asb_pct,72,0.001,0.001,0.00425,0.0816,1.53,1530.0,mean above upper quartile (fat-tailed side),1.193,False,4.24,1.84

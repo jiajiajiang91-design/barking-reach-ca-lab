@@ -1,0 +1,34 @@
+python 3.13.5 | numpy 2.1.3 | pandas 2.2.3
+INPUT 04_BGS钻孔核对/data/bgs_holes.csv | 104401 bytes | sha256 c48a3ebc67cf80f3d4e1c89ef8055dbb8a7909a54da4f2c4886e2ed0b2c7b6c8
+INPUT 06_网格与起始状态/data/grid_cells.csv | 324665 bytes | sha256 da7b85ffc51a63d3bf9929c3bf97c0b3970dff5c2db366ca322d54edb08e6dbd
+INPUT 03_孔位定位核实/data/holes_master.csv | 13062 bytes | sha256 4c48d3a71ca33d8cd1d8ddbe4566bb899fbf7f7009e27ee86284752817742ebc
+records in source: 55 | with coordinates: 55 | with mg_thickness_m: 50
+precision values (verbatim): {'± METRE': 46, '± 10 METRES': 9}
+made_ground_logged values (verbatim): {'yes': 50, 'no': 5}
+source: 04_BGS钻孔核对/data/bgs_holes.csv (55 records)
+grid bbox (outer cell edges): E 548925-549250, N 182020-182785
+records inside the grid bbox: 54; outside: 1 (checks/public_bgs_points_excluded.csv)
+  of those inside: on a grid cell 48; in the bbox but on no cell 6
+  with mg_thickness_m: 50 inside the bbox, 46 on a cell
+  distinct cells holding at least one record: 47; cells holding more than one: 1
+
+by investigation (records in bbox / on a cell / on a cell with mg thickness; precision):
+  Balfour Beatty Phase 1 (1991): 4 / 4 / 4; ± METRE x4
+  Balfour Beatty Phase 2 (1991-92): 16 / 16 / 16; ± METRE x16
+  Balfour Beatty Phase 2 (1991-92), inspection pit: 6 / 6 / 6; ± METRE x6
+  Balfour Beatty Phase 2 (1991-92), trial pit: 15 / 15 / 15; ± METRE x15
+  CTRL GI data set (1989): 4 / 2 / 0; ± METRE x4
+  Contract Barking East (1989), not Balfour 1991/92: 5 / 1 / 1; ± 10 METRES x5
+  Pike Lane, Dagenham Docks (1980): 4 / 4 / 4; ± 10 METRES x4
+
+mg_thickness_m, records on a cell (n=46): min 0.60, median 1.45, max 5.80 m
+  Breach: n=12, min 0.60, median 3.92, max 5.80 m
+  Central: n=28, min 0.70, median 1.20, max 3.95 m
+  North: n=6, min 0.80, median 1.50, max 2.10 m
+records on a cell with precision '± 10 METRES' (cell assignment not reliable at 5 m): 5 (CHEQUERS LANE TPEP2, PIKE LANE SITE - DAGENHAM DOCK TP11, PIKE LANE SITE - DAGENHAM DOCK TP12, PIKE LANE SITE - DAGENHAM DOCK TP13, PIKE LANE SITE - DAGENHAM DOCK TP14)
+records sharing identical coordinates: 4 (CHEQUERS LANE BHE1 @ 548930,182020; CHEQUERS LANE TPEP1 @ 548930,182020; CHEQUERS LANE BHE3 @ 548950,182470; CHEQUERS LANE TPEP3 @ 548950,182470)
+cells with more than one record: R123C039: EB12 (1.0), EB12A (1.7)
+OUTPUT 09_数据清洗与图层/data/bgs_made_ground_points.csv | 10072 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_bgs_points_excluded.csv | 222 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_bgs_points_summary.txt | 1702 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_bgs_points.png | 120557 bytes 

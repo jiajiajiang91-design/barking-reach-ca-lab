@@ -1,0 +1,13 @@
+item,before,after,rule_or_note,counted_from
+Results printed (sample x determinand),"29162 in 304 samples, all strata",17903 in 167 Made Ground samples,other strata are kept in data/samples_clean.csv and not analysed here,checks/01_value_classes.csv
+Row unit,167 Made Ground samples,121 holes; 117 cells of 5 m,"highest value over the samples of a hole, then over the holes of a cell",data/holes_clean.csv; data/cells_clean.csv
+Determinands,254 printed,109 detected at least once in Made Ground; 143 never detected; 2 written as text,a determinand that is never detected takes one value only and cannot inform a model; it stays in the inventory,data/variable_inventory.csv
+Columns carried into step 3,,"9 concentrations, asbestos (detected, type, content), pH, organic carbon, moisture",the indicators of folder 07; no determinand was added or dropped here,data/samples_clean.csv
+"Results below the detection limit, columns carried forward",438 printed as '< x',"438 written at the limit, each with a flag column",never counted as above a criterion,checks/03_completeness.csv; data/cleaning_decisions.csv
+"Not tested, columns carried forward",226 empty cells,226 empty cells,left empty; nothing filled in,checks/03_completeness.csv; data/cleaning_decisions.csv
+Text in result cells (Made Ground),240 results,0,"asbestos split into detected, mineral type, content; pH 'U/S' left empty and flagged",checks/01_record_issues.csv
+Spellings of asbestos type,13,"4 minerals, one yes-no column each",a sample may hold several minerals,checks/01_record_issues.csv
+Determinands printed in two suites,"25 determinands, 1750 sample pairs",one value per sample,645 of 646 pairs with both detected are the same number,checks/03_duplicate_analyses.csv
+Values removed as outliers,,0,CL:AIRE 2020 p.29,data/cleaning_decisions.csv
+Values smoothed or interpolated,,0,no smoothing step exists in this folder,scripts/03_clean.py
+Four PAH indicators,4 columns,4 columns kept; rank correlation between them 0.89 to 0.99,they carry nearly the same information; benzo(a)pyrene can stand for the group,checks/08_indicator_correlation.csv

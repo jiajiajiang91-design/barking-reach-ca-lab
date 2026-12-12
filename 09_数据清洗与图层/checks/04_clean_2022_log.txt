@@ -1,0 +1,51 @@
+screening table rows paired with the 53 samples: 53 ; rows left over (suspected ACM pieces, not soil samples): 5
+Phase 2 samples: 53 in 18 holes; stratum from the logs: {'MG': 41, 'ALV': 10, 'PEAT': 2}
+stratum from the logs against the geology row printed in the screening table: 53 of 53 samples agree; disagree: []
+samples within 0.1 m of the base of the Made Ground: [{'sample_ref': 'BH061[2]', 'depth_m': 1.25, 'strata': 'MG'}, {'sample_ref': 'BH063[2]', 'depth_m': 2.75, 'strata': 'MG'}, {'sample_ref': 'BH070A[4]', 'depth_m': 2.5009, 'strata': 'MG'}]
+
+Made Ground: 41 samples in 18 holes; level by hole (0 low, 1 medium, 2 high): {0: 15, 1: 3}
+holes by zone: {'Central': 9, 'Breach': 5, 'North': 4}
+Made Ground samples with an asbestos screen: 41 (detected 16); holes screened: 18 (detected 9); samples with both hydrocarbon totals: 41 (both below the limit: 13)
+
+locations (5 m cells) with a Made Ground sample: 133 (Phase 1 only 117, Phase 2 only 16, both 0)
+level by location: {0: 103, 1: 14, 2: 16} ; by zone: {'North': 29, 'Central': 55, 'Texaco': 19, 'Breach': 30}
+
+== Made Ground holes, the two phases side by side (criterion: C4SL POSpark for As, Pb, BaP; Arup commercial GAC for the others) ==
+indicator   phase  holes  below_detection_limit  median     p75  maximum  criterion  holes_at_or_above
+       As Phase 1    121                      0   25.00  52.000  14000.0     170.00                 17
+       As Phase 2     18                      0   36.50  90.500    630.0     170.00                  3
+       Pb Phase 1    121                      0  250.00 710.000  18000.0    1300.00                 21
+       Pb Phase 2     18                      0  250.00 545.000   1700.0    1300.00                  1
+      BaP Phase 1    121                     26    1.40   3.500    130.0      21.00                  5
+      BaP Phase 2     18                      1    1.55   2.550     12.0      21.00                  0
+       CN Phase 1    121                     75    1.00   4.000    900.0     168.00                  9
+       CN Phase 2     18                     10    1.00   8.825    560.0     168.00                  2
+      BaA Phase 1    121                     22    1.60   4.000    170.0     167.00                  1
+      BaA Phase 2     18                      1    1.65   3.500     17.0     167.00                  0
+      BbF Phase 1    121                     26    1.70   3.900    170.0      44.30                  3
+      BbF Phase 2     18                      1    2.00   3.075     11.0      44.30                  0
+      DBA Phase 1    121                     58    0.25   0.480     18.0       3.53                  4
+      DBA Phase 2     18                     10    0.05   0.375      1.5       3.53                  0
+
+== Depth-stratified Made Ground summary (Phase 1 + Phase 2, 208 samples across 133 cells) ==
+     horizon       zone  n_samples  n_locations  n_level_known  exceed_park_n  exceed_park_share  high_comm_n  asb_screened_n  asb_detected_n  As_median  Pb_median  BaP_median
+cover_0_0p6m Whole site         46           46             45              3             0.0667            1              46              15       17.0      200.0       1.350
+cover_0_0p6m      North          8            8              8              0             0.0000            0               8               3       15.0      160.0       1.550
+cover_0_0p6m    Central         22           22             22              1             0.0455            0              22               4       15.0      175.0       1.100
+cover_0_0p6m     Texaco          7            7              7              2             0.2857            1               7               4       33.0      760.0       2.800
+cover_0_0p6m     Breach          9            9              8              0             0.0000            0               9               4       19.5      205.0       1.400
+shallow_0_1m Whole site        100           92             91             10             0.1099            5              92              33       18.0      210.0       1.300
+shallow_0_1m      North         23           21             21              2             0.0952            1              21              11       17.0      170.0       1.900
+shallow_0_1m    Central         49           46             46              3             0.0652            1              46              13       17.0      180.0       1.100
+shallow_0_1m     Texaco         14           13             13              4             0.3077            3              13               5       33.0      740.0       1.200
+shallow_0_1m     Breach         14           12             11              1             0.0909            0              12               4       22.0      290.0       1.500
+  deep_gt_1m Whole site        108           69             69             24             0.3478           13              69              41       38.0      290.0       1.200
+  deep_gt_1m      North         12           10             10              1             0.1000            0              10               5       22.5      245.0       1.450
+  deep_gt_1m    Central         22           20             20              0             0.0000            0              20              12       27.5      205.0       0.545
+  deep_gt_1m     Texaco         11           10             10              5             0.5000            2              10               2       62.0      175.0       0.190
+  deep_gt_1m     Breach         63           29             29             18             0.6207           11              29              22      100.0     1200.0       2.400
+  all_depths Whole site        208          133            133             30             0.2256           16             133              67       25.0      250.0       1.700
+  all_depths      North         35           29             29              3             0.1034            1              29              16       18.0      240.0       1.900
+  all_depths    Central         71           55             55              3             0.0545            1              55              22       19.0      200.0       1.000
+  all_depths     Texaco         25           19             19              5             0.2632            3              19               7       31.0      580.0       1.200
+  all_depths     Breach         77           30             30             19             0.6333           11              30              22      100.0     1350.0       2.500

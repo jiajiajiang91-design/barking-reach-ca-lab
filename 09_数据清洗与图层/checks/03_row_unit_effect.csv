@@ -1,0 +1,6 @@
+variable,holes_with_several_samples,criterion,n_compared,highest_is_shallowest,highest_is_deeper,above_only_in_deeper_sample,above_in_shallowest
+As,32,170.0,32,12,20,6,5
+Pb,32,1300.0,32,12,20,6,11
+BaP,32,21.0,32,20,12,1,2
+CN,32,168.0,32,14,18,5,2
+TPH,32,,32,14,18,0,0

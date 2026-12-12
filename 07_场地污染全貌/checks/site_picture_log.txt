@@ -1,0 +1,96 @@
+Phase 1 Made Ground: samples 167 ; holes 121 ; determinands 228 ; holes without a zone: []
+
+== indicators (Made Ground samples) ==
+                   indicator                                               basis  criterion  samples_tested  samples_above  holes_above  max_value  depth_median  above_within_1m
+                     Arsenic                                  final C4SL POSpark  170.00000             166             25           17  14000.000         2.700                4
+                     Arsenic                               final C4SL commercial  640.00000             166             12           10  14000.000         2.000                3
+                        Lead                                  final C4SL POSpark 1300.00000             166             28           21  18000.000         1.900                6
+                        Lead                               final C4SL commercial 2300.00000             166             17           14  18000.000         2.100                4
+              Benzo(a)pyrene                                  final C4SL POSpark   21.00000             167              5            5    130.000         1.000                3
+              Benzo(a)pyrene                               final C4SL commercial   77.00000             167              1            1    130.000         0.900                1
+                     Cadmium                                  final C4SL POSpark  880.00000             166              0            0     77.000           NaN                0
+                     Cadmium                               final C4SL commercial  410.00000             166              0            0     77.000           NaN                0
+                 Chromium VI                                  final C4SL POSpark  250.00000             166              0            0      1.300           NaN                0
+                 Chromium VI                               final C4SL commercial   49.00000             166              0            0      1.300           NaN                0
+                     Benzene                                  final C4SL POSpark  230.00000             167              0            0        NaN           NaN                0
+                     Benzene                               final C4SL commercial   98.00000             167              0            0        NaN           NaN                0
+               Total cyanide           Arup commercial GAC (acute; free cyanide)  168.00000             166             11            9    900.000         2.800                1
+          Benzo(a)anthracene                                 Arup commercial GAC  167.00000             167              1            1    170.000         0.900                1
+        Benzo(b)fluoranthene                                 Arup commercial GAC   44.30000             167              3            3    170.000         3.100                1
+       Dibenz(a,h)anthracene                                 Arup commercial GAC    3.53000             167              4            4     18.000         2.000                2
+                     PCB 118                                 Arup commercial GAC    0.00017              45              9            9      0.025         0.600                7
+                    Asbestos                                  detected in screen        NaN             164             72           60        NaN         1.175               30
+                    Asbestos quantified at or above 0.1 % (hazardous-waste line)    0.10000              72              9            8      1.530         1.400                4
+Total petroleum hydrocarbons                          hazardous-waste line (WM3) 1000.00000             167             17           15   6300.000         2.800                5
+
+holes above, by zone:
+                   indicator                                               basis  holes_above_North  holes_above_Central  holes_above_Texaco  holes_above_Breach
+                     Arsenic                                  final C4SL POSpark                  0                    1                   6                  10
+                     Arsenic                               final C4SL commercial                  0                    0                   5                   5
+                        Lead                                  final C4SL POSpark                  2                    0                   5                  14
+                        Lead                               final C4SL commercial                  1                    0                   4                   9
+              Benzo(a)pyrene                                  final C4SL POSpark                  1                    2                   0                   2
+              Benzo(a)pyrene                               final C4SL commercial                  0                    1                   0                   0
+                     Cadmium                                  final C4SL POSpark                  0                    0                   0                   0
+                     Cadmium                               final C4SL commercial                  0                    0                   0                   0
+                 Chromium VI                                  final C4SL POSpark                  0                    0                   0                   0
+                 Chromium VI                               final C4SL commercial                  0                    0                   0                   0
+                     Benzene                                  final C4SL POSpark                  0                    0                   0                   0
+                     Benzene                               final C4SL commercial                  0                    0                   0                   0
+               Total cyanide           Arup commercial GAC (acute; free cyanide)                  0                    0                   1                   8
+          Benzo(a)anthracene                                 Arup commercial GAC                  0                    1                   0                   0
+        Benzo(b)fluoranthene                                 Arup commercial GAC                  0                    1                   0                   2
+       Dibenz(a,h)anthracene                                 Arup commercial GAC                  0                    2                   0                   2
+                     PCB 118                                 Arup commercial GAC                  5                    1                   2                   1
+                    Asbestos                                  detected in screen                 14                   18                   7                  21
+                    Asbestos quantified at or above 0.1 % (hazardous-waste line)                  1                    1                   2                   4
+Total petroleum hydrocarbons                          hazardous-waste line (WM3)                  0                    6                   0                   9
+
+== holes with Made Ground samples: 121 ==
+above a park health criterion (six C4SL substances): 30
+above a commercial criterion (C4SL commercial, or Arup GAC for cyanide, PAHs, PCB 118): 34
+asbestos detected: 60 ; asbestos the only finding: 29
+at a hazardous-waste line (asbestos 0.1 % or petroleum hydrocarbons 1,000 mg/kg): 22
+any of the above: 79 ; none: 42
+         park_health  commercial_health  asbestos_detected  hazardous_waste_line  any  holes
+zone                                                                                        
+North              3                  6                 14                     1   17     25
+Central            3                  3                 18                     7   24     47
+Texaco             7                  8                  7                     2   14     22
+Breach            17                 17                 21                    12   24     27
+
+== asbestos screen against depth (Made Ground samples) ==
+          samples  detected  share
+band                              
+0-0.6 m        39        14   0.36
+0.6-1 m        41        16   0.39
+1-2 m          42        21   0.50
+2-4 m          24        17   0.71
+over 4 m       18         4   0.22
+asbestos quantified: 72 samples; below 0.001 %: 40; 0.001 to below 0.01 %: 19; 0.01 to below 0.1 %: 4; at or above 0.1 %: 9; maximum 1.530 %
+
+== samples above, by family and depth band (a sample can count in more than one family) ==
+          samples  holes  park_health  commercial_health  asbestos_detected  hazardous_waste_line  any
+band                                                                                                  
+0-0.6 m        39     39            3                  8                 14                     5   19
+0.6-1 m        42     42            7                  6                 16                     4   25
+1-2 m          42     40           12                  8                 21                     3   27
+2-4 m          24     22           14                 13                 17                    10   21
+over 4 m       20     10            8                  7                  4                     4   11
+holes with a sample within 1 m: 79; of these, above a park health criterion within 1 m: 10; asbestos detected within 1 m: 30; any family within 1 m: 44
+
+== holes with a finding, by contaminant group of the Environment Agency options appraisal matrix ==
+(a finding: above a park or commercial criterion; asbestos detected; petroleum hydrocarbons at the hazardous-waste line)
+                       group  holes  holes_within_1m  holes_also_asbestos                                                                    biological_soil_options
+                Heavy metals     27                7                   17                                                                                       none
+                        PAHs      5                3                    3 Biopiles; Bioventing; Biosparging; Landfarming; Slurry phase biotreatment; Windrow turning
+                        VOCs      0                0                    0 Biopiles; Bioventing; Biosparging; Landfarming; Slurry phase biotreatment; Windrow turning
+                    Cyanides      9                1                    7                                                                  Slurry phase biotreatment
+                        PCBs      9                7                    5                                                                                       none
+                    Asbestos     60               30                   60                                                                                       none
+Non-halogenated hydrocarbons     15                5                   10 Biopiles; Bioventing; Biosparging; Landfarming; Slurry phase biotreatment; Windrow turning
+groups for which the matrix lists biopiles, landfarming or windrow turning: ['PAHs', 'VOCs', 'Non-halogenated hydrocarbons']
+holes with a finding in such a group: 17; of these, also a finding in a group without these options: 12; asbestos detected: 11
+holes with a finding only in groups without these options: 62
+
+depth of all Made Ground samples: median 1.10 m; within 0.6 m: 39; within 1 m: 81 of 167

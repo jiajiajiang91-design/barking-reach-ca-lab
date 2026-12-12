@@ -1,0 +1,22 @@
+variable,kind,written_as,transform,scale_min,scale_max,scale_from,extra_columns,note
+As,continuous (concentration),As_n,log10 then min-max,3.7,14000.0,"Phase 1 Made Ground samples, n=166",As_tested;As_bdl,minimum is the lowest detected value
+Pb,continuous (concentration),Pb_n,log10 then min-max,12.0,18000.0,"Phase 1 Made Ground samples, n=166",Pb_tested;Pb_bdl,minimum is the lowest detected value
+BaP,continuous (concentration),BaP_n,log10 then min-max,0.05,130.0,"Phase 1 Made Ground samples, n=167",BaP_tested;BaP_bdl,minimum is the detection limit
+CN,continuous (concentration),CN_n,log10 then min-max,1.0,900.0,"Phase 1 Made Ground samples, n=166",CN_tested;CN_bdl,minimum is the detection limit
+BaA,continuous (concentration),BaA_n,log10 then min-max,0.05,170.0,"Phase 1 Made Ground samples, n=167",BaA_tested;BaA_bdl,minimum is the detection limit
+BbF,continuous (concentration),BbF_n,log10 then min-max,0.05,170.0,"Phase 1 Made Ground samples, n=167",BbF_tested;BbF_bdl,minimum is the detection limit
+DBA,continuous (concentration),DBA_n,log10 then min-max,0.05,18.0,"Phase 1 Made Ground samples, n=167",DBA_tested;DBA_bdl,minimum is the detection limit
+PCB118,continuous (concentration),PCB118_n,log10 then min-max,0.001,0.025,"Phase 1 Made Ground samples, n=45",PCB118_tested;PCB118_bdl,minimum is the detection limit
+TPH,continuous (concentration),TPH_n,log10 then min-max,20.0,6300.0,"Phase 1 Made Ground samples, n=167",TPH_tested;TPH_bdl,minimum is the detection limit
+asb_pct,continuous (concentration),asb_pct_n,log10 then min-max,0.001,1.53,"Phase 1 Made Ground samples, n=72",asb_pct_tested;asb_pct_bdl,minimum is the detection limit
+depth_m,continuous,depth_m_n,min-max,0.15,12.2,"Phase 1 Made Ground samples, n=167",,
+pH,continuous,pH_n,min-max,6.7,12.0,"Phase 1 Made Ground samples, n=165",,
+TOC,continuous,TOC_n,min-max,0.1,8.9,"Phase 1 Made Ground samples, n=166",,
+moisture,continuous,moisture_n,min-max,1.7,73.0,"Phase 1 Made Ground samples, n=167",,
+zone,category,zone_North;zone_Central;zone_Texaco;zone_Breach,one yes-no column per class,0.0,1.0,Arup Drawing 50 via the 5 m grid (folder 06),,
+asb_detected,yes-no,asb_detected,0 / 1,0.0,1.0,"printed rows A004, A005",,empty where asbestos was not screened
+asb_chrysotile,yes-no,asb_chrysotile,0 / 1,0.0,1.0,"printed rows A004, A005",,empty where asbestos was not screened
+asb_amosite,yes-no,asb_amosite,0 / 1,0.0,1.0,"printed rows A004, A005",,empty where asbestos was not screened
+asb_crocidolite,yes-no,asb_crocidolite,0 / 1,0.0,1.0,"printed rows A004, A005",,empty where asbestos was not screened
+asb_anthophyllite,yes-no,asb_anthophyllite,0 / 1,0.0,1.0,"printed rows A004, A005",,empty where asbestos was not screened
+level,"ordered (low, medium, high)",level_n,class index / 2,0.0,1.0,"arsenic, lead, benzo(a)pyrene against C4SL POSpark and commercial values (Jiajia, 2026-12-03; folder 05)",,assumes equal steps between classes; hole table only

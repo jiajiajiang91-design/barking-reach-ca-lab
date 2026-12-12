@@ -1,0 +1,27 @@
+﻿table,code_column,code,count,closed_rings,total_length_m,vertices,chg_date_earliest..latest(YYMMDD; yy>=50 read as 19yy),labels_whose_nearest_line_is_this_code_within_5m,labels_enclosed_by_a_closed_ring_of_this_code,labels_whose_nearest_point_is_this_code_within_5m,label_texts_with_this_text_code
+landline_line_2005,feat_code,0001,100,19,5077.8,739,830830..050808,1 x1; BM 3.09m x1; Power x1; Station x1; Tank x3,Tank x6,,
+landline_line_2005,feat_code,0004,33,0,1513.1,160,920901..050808,Conveyor x1; Conveyors x1,,,
+landline_line_2005,feat_code,0015,12,0,2237.5,220,920701..050808,,,,
+landline_line_2005,feat_code,0021,71,0,5662.3,1390,700101..050706,1.2m x3; 1.8m x1; Shelter x1,,,
+landline_line_2005,feat_code,0030,273,43,12384.4,1749,700101..050808,1.2m x2; BM 1.83m x1; Chy x2; Depot x1; El x1; El Sub Sta x1; L Twr x1; Sub Sta x1; Tanks x2; WB x4,Tank x2,,
+landline_line_2005,feat_code,0032,175,12,12377.7,4788,700101..050808,1.2m x1; Depot x1; Path x1; Tank x1; Tanks x2,Tanks x1,,
+landline_line_2005,feat_code,0035,1,0,180.1,25,831101..831101,,,,
+landline_line_2005,feat_code,0043,5,0,856.3,20,010605..021029,ETL x2,,,
+landline_line_2005,feat_code,0052,1,0,1.4,2,920701..920701,,,,
+landline_line_2005,feat_code,0059,5,0,627.9,466,920901..050701,,,,
+landline_line_2005,feat_code,0079,3,0,1007.3,35,010831..011119,Boro Const & Ward Bdy x1; CHEQUERS LANE x2; CR x2; Shelter x1,,,
+landline_line_2005,feat_code,0098,11,0,3091.1,184,971106..050706,BM 1.81m x1; BREACH LANE x1; Boro Const & Ward Bdy x1,,,
+landline_line_2005,feat_code,0374,7,2,899.3,308,831101..000203,Dagenham Breach x1,,,
+landline_line_2005,feat_code,0376,7,2,928.9,337,831101..050603,,,,
+landline_point_2005,feat_code,0026,3,,,,700101..840927,,,BM 3.09m x1,
+landline_point_2005,feat_code,0027,6,,,,700101..901001,,,1.2m x3; Shelter x1,
+landline_point_2005,feat_code,0049,4,,,,010831..010831,,,,
+landline_point_2005,feat_code,0057,2,,,,840927..000203,,,L Twr x2,
+landline_point_2005,feat_code,0321,100,,,,840927..050808,,,Shelter x1; Tank x5; WB x1,
+landline_point_2005,feat_code,0397,6,,,,831101..050603,,,,
+landline_point_2005,feat_code,0400,4,,,,831101..050701,,,,
+landline_name_2005,text_code,1000,3,,,,,,,,BREACH LANE x1; CHEQUERS LANE x2
+landline_name_2005,text_code,1005,4,,,,,,,,Boro Const & Ward Bdy x2; CR x2
+landline_name_2005,text_code,1006,9,,,,,,,,1 x1; Depot x3; Power x1; Power Station x1; Shelter x1; Station x1; Works x1
+landline_name_2005,text_code,1009,40,,,,,,,,1.2m x6; 1.8m x1; BM 1.81m x1; BM 1.83m x1; BM 3.09m x1; Chy x2; Conveyor x1; Conveyors x1; ETL x2; El x1; El Sub Sta x1; L Twr x2; Path x1; Shelter x1; Sub Sta x1; Tank x8; Tanks x5; WB x4
+landline_name_2005,text_code,1010,2,,,,,,,,Dagenham Breach x2

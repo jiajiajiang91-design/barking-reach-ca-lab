@@ -1,0 +1,8 @@
+source_file,page,drawing,legend_group,legend_text_verbatim,symbol_as_seen,box_x0,box_y0,box_x1,box_y1,used
+PRA_012.pdf,17,16152-10-BB-896 R03,(hatch),1st RECLAIMED 1721-1862,"box with diagonal lines rising to the right (/), north to the left",485,2090,580,2160,yes
+PRA_012.pdf,17,16152-10-BB-896 R03,(hatch),1st RECLAIMED 1897-1920,"box with diagonal lines falling to the right (\)",485,2180,580,2250,yes
+PRA_012.pdf,17,16152-10-BB-896 R03,(hatch),1st RECLAIMED 1920-1940,"box with crossed diagonal lines (X)",918,2085,1015,2150,yes
+PRA_012.pdf,17,16152-10-BB-896 R03,(hatch),1st RECLAIMED POST 1940,"box with a square grid of lines",918,2175,1015,2242,yes
+PRA_012.pdf,17,16152-10-BB-896 R03,EXCAVATION DEPTHS,2-4m,solid black box,165,2100,250,2150,yes
+PRA_012.pdf,17,16152-10-BB-896 R03,EXCAVATION DEPTHS,4-6m,empty outlined box,165,2160,250,2210,no (outline-only symbol)
+PRA_012.pdf,17,16152-10-BB-896 R03,EXCAVATION DEPTHS,>6m,"symbol not legible in the scan (faint dots above a short line)",165,2220,250,2265,no (illegible)

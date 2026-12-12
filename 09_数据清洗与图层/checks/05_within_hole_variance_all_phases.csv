@@ -1,0 +1,6 @@
+variable,samples,holes,holes_with_two_or_more_samples,variance_within_hole,variance_between_holes,share_between_holes
+As,207,139,47,0.184,0.183,0.5
+Pb,207,139,47,0.324,0.102,0.24
+CN,207,139,47,0.547,0.091,0.14
+BaP,208,139,47,0.464,0.167,0.26
+TPH,208,139,47,0.308,0.122,0.28

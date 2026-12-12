@@ -1,0 +1,5 @@
+det_id,determinand,unit,n_tested,n_detected,n_not_detected,pct_detected,min_detected,max_detected,n_gt_0_001,n_ge_0_001,n_gt_0_01,n_gt_0_1,strata_breakdown,values
+A004,Asbestos in Soil Screen / Identification Name,Type,72,72,0,100,,,,,,,MG=72,"Amosite=12; Amosite &=1; Chrysotile=41; Chrysotile &=1; Chrysotile & Amosite=5; Chrysotile & Amosite & Crocidolite=2; Chrysotile & Anthophyllite=1; Chrysotile & Crocidolite=3; Chrysotile & Crocidolite & Amosite=1; Chrysotile,=1; Chrysotile- Loose Fibres=1; Chrysotile- Loose Fibrous Debris=1; Crocidolite=2"
+A005,Asbestos in Soil,Type,164,72,92,43.9,,,,,,,MG=164,Detected=72; Not-detected=92
+A006,Asbestos Quantification (Stage 2),%,72,32,40,44.4,0.001,1.53,29,32,13,9,MG=72,detected=32; below_lod(<0.001)=40; >0.001%=29; >0.01%=13; >0.1%=9
+A007,Asbestos Quantification Total,%,72,32,40,44.4,0.001,1.53,29,32,13,9,MG=72,detected=32; below_lod(<0.001)=40; >0.001%=29; >0.01%=13; >0.1%=9

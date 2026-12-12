@@ -1,0 +1,65 @@
+On-site BGS PDFs downloaded: 67 (index in_site_bbox=1: 67)
+BGS records read (readings_A-F.csv): 55; unread on-site scans: 12 (see checks/bgs_unread_onsite.csv)
+With 1991/92 Balfour Beatty join: 41 (4 PB + 16 EB + 15 EP [incl. EP5A] + 6 EC)
+by investigation:
+  Balfour Beatty Phase 2 (1991-92): 16
+  Balfour Beatty Phase 2 (1991-92), trial pit: 15
+  Balfour Beatty Phase 2 (1991-92), inspection pit: 6
+  Contract Barking East (1989), not Balfour 1991/92: 5
+  CTRL GI data set (1989): 5
+  Balfour Beatty Phase 1 (1991): 4
+  Pike Lane, Dagenham Docks (1980): 4
+
+1991/92 records by phase:
+  1992 Phase 2: 37
+  1991 Phase 1: 4
+
+1991 Phase 1: n=4, MG logged=4, MG thickness n=4 median=2.25 min=0.7 max=3.85
+1992 Phase 2: n=37, MG logged=37, MG thickness n=37 median=1.6 min=0.75 max=5.8
+
+MG thickness (m) by record:
+  1991 Phase 1 PB1      0.7    base_mOD=0.9      final=19.5   POWER STATION PB1
+  1991 Phase 1 PB2      3.85   base_mOD=-2.091   final=45.5   POWER STATION PB2
+  1991 Phase 1 PB3      1.3    base_mOD=0.123    final=20.0   POWER STATION PB3
+  1991 Phase 1 PB5      3.2    base_mOD=-0.721   final=20.0   POWER STATION PB5
+  1992 Phase 2 EB1      0.8    base_mOD=0.85     final=30.0   POWER STATION EB1
+  1992 Phase 2 EB10     0.9    base_mOD=0.8      final=30.0   POWER STATION EB10
+  1992 Phase 2 EB11     0.75   base_mOD=0.8      final=30.0   POWER STATION EB11
+  1992 Phase 2 EB12     1.0    base_mOD=0.55     final=1.0    POWER STATION EB12
+  1992 Phase 2 EB12A    1.7    base_mOD=-0.15    final=30.0   POWER STATION EB12A
+  1992 Phase 2 EB24     5.8    base_mOD=-3.2     final=30.0   POWER STATION EB24
+  1992 Phase 2 EB25     5.1    base_mOD=-2.55    final=30.0   POWER STATION EB25
+  1992 Phase 2 EB26     0.9    base_mOD=0.95     final=0.9    POWER STATION EB26
+  1992 Phase 2 EB26A    3.95   base_mOD=-2.15    final=30.0   POWER STATION EB26A
+  1992 Phase 2 EB27     3.7    base_mOD=-2.0     final=30.0   POWER STATION EB27
+  1992 Phase 2 EB3      1.5    base_mOD=0.15     final=30.0   POWER STATION EB3
+  1992 Phase 2 EB5      1.6    base_mOD=0.0      final=30.0   POWER STATION EB5
+  1992 Phase 2 EB6      1.5    base_mOD=-0.1     final=30.0   POWER STATION EB6
+  1992 Phase 2 EB7      1.0    base_mOD=0.55     final=30.0   POWER STATION EB7
+  1992 Phase 2 EB8      2.4    base_mOD=-0.85    final=39.5   POWER STATION EB8
+  1992 Phase 2 EB9      2.1    base_mOD=-0.45    final=39.5   POWER STATION EB9
+  1992 Phase 2 TP EC34  1.4    base_mOD=0.1      final=1.8    POWER STATION TP EC34
+  1992 Phase 2 TP EC36  2.1    base_mOD=0.15     final=2.1    POWER STATION TP EC36
+  1992 Phase 2 TP EC39C 1.2    base_mOD=0.85     final=1.2    POWER STATION TP EC39C
+  1992 Phase 2 TP EC40  1.2    base_mOD=nan      final=1.2    POWER STATION TP EC40
+  1992 Phase 2 TP EC41  1.15   base_mOD=0.15     final=1.15   POWER STATION TP EC41
+  1992 Phase 2 TP EC47  0.9    base_mOD=0.45     final=1.1    POWER STATION TP EC47
+  1992 Phase 2 TP EP1   1.0    base_mOD=0.65     final=4.7    POWER STATION TP EP1
+  1992 Phase 2 TP EP10  4.0    base_mOD=-1.5     final=4.0    POWER STATION TP EP10
+  1992 Phase 2 TP EP11  4.0    base_mOD=-1.0     final=4.0    POWER STATION TP EP11
+  1992 Phase 2 TP EP12  4.0    base_mOD=-1.2     final=4.0    POWER STATION TP EP12
+  1992 Phase 2 TP EP13  0.75   base_mOD=1.22     final=0.75   POWER STATION TP EP13
+  1992 Phase 2 TP EP14  1.4    base_mOD=0.57     final=2.6    POWER STATION TP EP14
+  1992 Phase 2 TP EP2   1.2    base_mOD=0.39     final=3.5    POWER STATION TP EP2
+  1992 Phase 2 TP EP3   2.7    base_mOD=-0.95    final=3.0    POWER STATION TP EP3
+  1992 Phase 2 TP EP4   1.3    base_mOD=0.7      final=4.0    POWER STATION TP EP4
+  1992 Phase 2 TP EP5   1.6    base_mOD=0.75     final=1.6    POWER STATION TP EP5
+  1992 Phase 2 TP EP5A  2.0    base_mOD=0.34     final=3.7    POWER STATION TP EP5A
+  1992 Phase 2 TP EP6   3.5    base_mOD=-1.48    final=4.6    POWER STATION TP EP6
+  1992 Phase 2 TP EP7   3.5    base_mOD=-1.8     final=3.5    POWER STATION TP EP7
+  1992 Phase 2 TP EP8   4.2    base_mOD=-2.0     final=4.2    POWER STATION TP EP8
+  1992 Phase 2 TP EP9   3.5    base_mOD=-1.2     final=3.5    POWER STATION TP EP9
+
+Coverage note: Arup PRA_001 Table 7 (PDF p.27) says 1992 Phase 2 had 33 boreholes and 14 trial pits. The BGS scans read here cover 4 1991 PB boreholes, 16 EB boreholes, 15 EP trial pits (including EP5A), and 6 EC inspection pits (total 41). Remaining 1992 holes are not in the BGS set.
+Part 3 sample-level chemistry note: PRA_015.pdf pp.58-71 (1991/92 scanned soil chemistry tables) have NOT been transcribed into a 1991/92 sample-to-BGS join table; this table joins at the borehole/log level only.
+Coordinate note: easting/northing are BGS index coordinates (precision +/-1 m), not the partially legible coordinates printed on the scans. MG thickness is from the log, not from the index length.

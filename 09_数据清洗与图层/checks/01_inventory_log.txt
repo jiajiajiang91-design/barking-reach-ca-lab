@@ -1,0 +1,42 @@
+rows (sample x determinand results): 29162 ; samples: 304 ; determinands with results: 255
+samples by stratum: {'MG': 167, 'ALV': 49, 'PEAT': 32, 'RTD': 27, 'LMBE': 13, 'TS': 12, 'CHALK': 4}
+Made Ground: samples 167 ; holes 121 ; results 17903
+
+== how results are written ==
+                           all strata  Made Ground  share all strata  share Made Ground
+how the result is written                                                              
+below detection limit           19693        11095             0.675              0.620
+number                           9218         6568             0.316              0.367
+text                              251          240             0.009              0.013
+total                           29162        17903             1.000              1.000
+
+variables listed: 260 (sample attributes 6 + determinands 254 )
+determinand kinds: {'continuous': 252, 'category': 1, 'yes-no': 1}
+note: row A059 'TIC' is a text row of the print (3 Made Ground entries 'PAHs'); it is counted among the results above and is not listed as a determinand, so the group table adds up to 3 results fewer and the print holds 255 rows for 254 determinands
+determinands never tested in Made Ground: 0 ; tested but never detected: 143 ; detected at least once: 109
+
+== by determinand group (Made Ground) ==
+                     group  determinands  results  detected  below_detection_limit  text  never_detected  share_below_detection_limit
+    Petroleum Hydrocarbons            31   3560.0    1476.0                 2084.0   0.0               8                        0.585
+                      VOCs            56   2968.0       6.0                 2962.0   0.0              51                        0.998
+                     SVOCs            55   2915.0     599.0                 2316.0   0.0              31                        0.795
+            Speciated PAHs            16   2672.0    1622.0                 1050.0   0.0               0                        0.393
+ Heavy Metals / Metalloids            14   2324.0    1886.0                  438.0   0.0               0                        0.188
+Monoaromatics & Oxygenates             6   1002.0       4.0                  998.0   0.0               4                        0.996
+        (no group heading)             7    881.0     398.0                  247.0 236.0               3                        0.280
+                      PCBs            21    530.0      32.0                  498.0   0.0              11                        0.940
+        General Inorganics             6    519.0     402.0                  116.0   1.0               0                        0.224
+              PFAS Suite 3            39    195.0       5.0                  190.0   0.0              37                        0.974
+                 Total PAH             1    167.0     132.0                   35.0   0.0               0                        0.210
+             Total Phenols             1    166.0       5.0                  161.0   0.0               0                        0.970
+    Miscellaneous Organics             1      1.0       1.0                    0.0   0.0               0                        0.000
+
+== records that need a cleaning decision ==
+issue
+Made Ground holes sharing one 5 m cell           4
+same determinand reported in two suites         27
+sampling date outside the 2020 investigation     2
+text in a result cell                           18
+
+Made Ground samples per hole: {1: 89, 2: 24, 3: 4, 4: 2, 5: 2}
+Made Ground holes: 121 ; grid cells holding them: 117

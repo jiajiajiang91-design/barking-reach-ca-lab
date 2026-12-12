@@ -1,0 +1,258 @@
+phase1_det_id,phase1_group,phase1_subgroup,phase1_determinand,unit,in_phase2_hazwasteonline,phase2_printed_name,equivalence,phase2_n_samples,phase2_n_above_lod
+A001,,,Stone Content,%,absent,,,0,0
+A002,,,Moisture Content,%,absent,,,0,0
+A003,,,Total mass of sample received,kg,absent,,,0,0
+A004,,,Asbestos in Soil Screen / Identification Name,Type,absent,,,0,0
+A005,,,Asbestos in Soil,Type,absent,,,0,0
+A006,,,Asbestos Quantification (Stage 2),%,absent,,,0,0
+A007,,,Asbestos Quantification Total,%,absent,,,0,0
+A009,General Inorganics,,pH - Automated,pH Units,present,pH,same,52,52
+A010,General Inorganics,,Total Cyanide,mg/kg,present,cyanides,same,53,15
+A011,General Inorganics,,Complex Cyanide,mg/kg,absent,,,0,0
+A012,General Inorganics,,Free Cyanide,mg/kg,absent,,,0,0
+A013,General Inorganics,,Thiocyanate as SCN,mg/kg,absent,,,0,0
+A014,General Inorganics,,Total Organic Carbon (TOC),%,absent,,,0,0
+A016,Total Phenols,,Total Phenols (monohydric),mg/kg,present,phenol,approximate,53,0
+A018,Speciated PAHs,,Naphthalene,mg/kg,present,naphthalene,same,53,8
+A019,Speciated PAHs,,Acenaphthylene,mg/kg,present,acenaphthylene,same,53,11
+A020,Speciated PAHs,,Acenaphthene,mg/kg,present,acenaphthene,same,53,8
+A021,Speciated PAHs,,Fluorene,mg/kg,present,fluorene,same,53,13
+A022,Speciated PAHs,,Phenanthrene,mg/kg,present,phenanthrene,same,53,36
+A023,Speciated PAHs,,Anthracene,mg/kg,present,anthracene,same,53,21
+A024,Speciated PAHs,,Fluoranthene,mg/kg,present,fluoranthene,same,53,38
+A025,Speciated PAHs,,Pyrene,mg/kg,present,pyrene,same,53,38
+A026,Speciated PAHs,,Benzo(a)anthracene,mg/kg,present,benzo[a]anthracene,same,53,36
+A027,Speciated PAHs,,Chrysene,mg/kg,present,chrysene,same,53,36
+A028,Speciated PAHs,,Benzo(b)fluoranthene,mg/kg,present,benzo[b]fluoranthene,same,53,33
+A029,Speciated PAHs,,Benzo(k)fluoranthene,mg/kg,present,benzo[k]fluoranthene,same,53,33
+A030,Speciated PAHs,,Benzo(a)pyrene,mg/kg,present,benzo[a]pyrene; benzo[def]chrysene,same,53,33
+A031,Speciated PAHs,,"Indeno(1,2,3-cd)pyrene",mg/kg,present,indeno[123-cd]pyrene,same,53,30
+A032,Speciated PAHs,,"Di-benzo(a,h)anthracene",mg/kg,present,"dibenz[a,h]anthracene",same,53,13
+A033,Speciated PAHs,,Benzo(ghi)perylene,mg/kg,present,benzo[ghi]perylene,same,53,30
+A035,Total PAH,,Speciated Total EPA-16 PAHs,mg/kg,absent,,,0,0
+A037,Heavy Metals / Metalloids,,Antimony (aqua regia extractable),mg/kg,present,antimony,same,53,42
+A038,Heavy Metals / Metalloids,,Arsenic (aqua regia extractable),mg/kg,present,arsenic,same,53,53
+A039,Heavy Metals / Metalloids,,Beryllium (aqua regia extractable),mg/kg,present,beryllium,same,53,53
+A040,Heavy Metals / Metalloids,,Boron (water soluble),mg/kg,present,boron,approximate,53,53
+A041,Heavy Metals / Metalloids,,Cadmium (aqua regia extractable),mg/kg,present,cadmium,same,53,12
+A042,Heavy Metals / Metalloids,,Chromium (hexavalent),mg/kg,present,chromium in chromium(VI) compounds,same,13,0
+A043,Heavy Metals / Metalloids,,Chromium (aqua regia extractable),mg/kg,present,chromium in chromium(III) compounds,approximate,53,53
+A044,Heavy Metals / Metalloids,,Copper (aqua regia extractable),mg/kg,present,copper,same,53,53
+A045,Heavy Metals / Metalloids,,Lead (aqua regia extractable),mg/kg,present,lead,same,53,53
+A046,Heavy Metals / Metalloids,,Mercury (aqua regia extractable),mg/kg,present,mercury,same,53,13
+A047,Heavy Metals / Metalloids,,Nickel (aqua regia extractable),mg/kg,present,nickel,same,53,53
+A048,Heavy Metals / Metalloids,,Selenium (aqua regia extractable),mg/kg,present,selenium,same,53,3
+A049,Heavy Metals / Metalloids,,Vanadium (aqua regia extractable),mg/kg,present,vanadium,same,53,53
+A050,Heavy Metals / Metalloids,,Zinc (aqua regia extractable),mg/kg,present,zinc,same,53,53
+A052,Monoaromatics & Oxygenates,,Benzene,mg/kg,present,benzene,same,53,0
+A053,Monoaromatics & Oxygenates,,Toluene,mg/kg,present,toluene,same,53,0
+A054,Monoaromatics & Oxygenates,,Ethylbenzene,mg/kg,present,ethylbenzene,same,53,0
+A055,Monoaromatics & Oxygenates,,p & m-xylene,mg/kg,present,xylene,approximate,53,0
+A056,Monoaromatics & Oxygenates,,o-xylene,mg/kg,present,xylene,approximate,53,0
+A057,Monoaromatics & Oxygenates,,MTBE (Methyl Tertiary Butyl Ether),mg/kg,present,tert-butyl methyl ether; MTBE; 2-methoxy-2-methylpropane,same,53,0
+A059,Petroleum Hydrocarbons,,TIC,,absent,,,0,0
+A060,Petroleum Hydrocarbons,TIC,Mineral Oil (C10 - C40),mg/kg,absent,,,0,0
+A061,Petroleum Hydrocarbons,TIC,Petroleum Range Organics (C6 - C10),mg/kg,absent,,,0,0
+A062,Petroleum Hydrocarbons,TIC,TPH C10 - C40,mg/kg,absent,,,0,0
+A063,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC5 - EC6,mg/kg,absent,,,0,0
+A064,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC6 - EC8,mg/kg,absent,,,0,0
+A065,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC8 - EC10,mg/kg,absent,,,0,0
+A066,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC10 - EC12,mg/kg,absent,,,0,0
+A067,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC12 - EC16,mg/kg,absent,,,0,0
+A068,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC16 - EC21,mg/kg,absent,,,0,0
+A069,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC21 - EC35,mg/kg,absent,,,0,0
+A070,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic >EC35 - EC40,mg/kg,absent,,,0,0
+A071,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic > EC35 - EC44,mg/kg,absent,,,0,0
+A072,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic (EC5 - EC35),mg/kg,absent,,,0,0
+A073,Petroleum Hydrocarbons,TIC,TPH-CWG - Aliphatic (EC5 - EC44),mg/kg,absent,,,0,0
+A074,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC5 - EC7,mg/kg,absent,,,0,0
+A075,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC7 - EC8,mg/kg,absent,,,0,0
+A076,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC8 - EC10,mg/kg,absent,,,0,0
+A077,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC10 - EC12,mg/kg,absent,,,0,0
+A078,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC12 - EC16,mg/kg,absent,,,0,0
+A079,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC16 - EC21,mg/kg,absent,,,0,0
+A080,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC21 - EC35,mg/kg,absent,,,0,0
+A081,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic >EC35 - EC40,mg/kg,absent,,,0,0
+A082,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic > EC35 - EC44,mg/kg,absent,,,0,0
+A083,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic (EC5 - EC35),mg/kg,absent,,,0,0
+A084,Petroleum Hydrocarbons,TIC,TPH-CWG - Aromatic (EC5 - EC44),mg/kg,absent,,,0,0
+A085,Petroleum Hydrocarbons,TIC,Total TPH - Aliphatic and Aromatic,mg/kg,present,TPH (C6 to C40) petroleum group,approximate,53,29
+A086,Petroleum Hydrocarbons,TIC,TPH (C8 - C10),mg/kg,absent,,,0,0
+B001,Petroleum Hydrocarbons,TIC,TPH (C5 - C10),mg/kg,absent,,,0,0
+B002,Petroleum Hydrocarbons,TIC,TPH (C8 - C40),mg/kg,absent,,,0,0
+B003,Petroleum Hydrocarbons,TIC,TPH (C35 - C40),mg/kg,absent,,,0,0
+B004,Petroleum Hydrocarbons,TIC,TPH (C10 - C25),mg/kg,absent,,,0,0
+B006,Miscellaneous Organics,,EPH (C8 - C40),mg/kg,absent,,,0,0
+B008,VOCs,,Chloromethane,mg/kg,absent,,,0,0
+B009,VOCs,,Chloroethane,mg/kg,absent,,,0,0
+B010,VOCs,,Bromomethane,mg/kg,absent,,,0,0
+B011,VOCs,,Vinyl Chloride,mg/kg,present,vinyl chloride; chloroethylene,same,16,0
+B012,VOCs,,Trichlorofluoromethane,mg/kg,absent,,,0,0
+B013,VOCs,,"1,1-Dichloroethene",mg/kg,absent,,,0,0
+B014,VOCs,,"1,1,2-Trichloro 1,2,2-Trifluoroethane",mg/kg,absent,,,0,0
+B015,VOCs,,"Cis-1,2-dichloroethene",mg/kg,absent,,,0,0
+B016,VOCs,,MTBE (Methyl Tertiary Butyl Ether),mg/kg,absent,,,0,0
+B017,VOCs,,"1,1-Dichloroethane",mg/kg,present,"1,1-dichloroethane and 1,2-dichloroethane (combined)",approximate,53,53
+B018,VOCs,,"2,2-Dichloropropane",mg/kg,absent,,,0,0
+B019,VOCs,,Trichloromethane,mg/kg,absent,,,0,0
+B020,VOCs,,"1,1,1-Trichloroethane",mg/kg,absent,,,0,0
+B021,VOCs,,"1,2-Dichloroethane",mg/kg,present,"1,1-dichloroethane and 1,2-dichloroethane (combined)",approximate,53,53
+B022,VOCs,,"1,1-Dichloropropene",mg/kg,absent,,,0,0
+B023,VOCs,,"Trans-1,2-dichloroethene",mg/kg,absent,,,0,0
+B024,VOCs,,Benzene,mg/kg,absent,,,0,0
+B025,VOCs,,Tetrachloromethane,mg/kg,present,carbon tetrachloride; tetrachloromethane,same,16,0
+B026,VOCs,,"1,2-Dichloropropane",mg/kg,absent,,,0,0
+B027,VOCs,,Trichloroethene,mg/kg,present,trichloroethylene; trichloroethene,same,16,0
+B028,VOCs,,Dibromomethane,mg/kg,absent,,,0,0
+B029,VOCs,,Bromodichloromethane,mg/kg,absent,,,0,0
+B030,VOCs,,"Cis-1,3-dichloropropene",mg/kg,absent,,,0,0
+B031,VOCs,,"Trans-1,3-dichloropropene",mg/kg,absent,,,0,0
+B032,VOCs,,Toluene,mg/kg,absent,,,0,0
+B033,VOCs,,"1,1,2-Trichloroethane",mg/kg,absent,,,0,0
+B034,VOCs,,"1,3-Dichloropropane",mg/kg,absent,,,0,0
+B035,VOCs,,Dibromochloromethane,mg/kg,absent,,,0,0
+B036,VOCs,,Tetrachloroethene,mg/kg,absent,,,0,0
+B037,VOCs,,"1,2-Dibromoethane",mg/kg,absent,,,0,0
+B038,VOCs,,Chlorobenzene,mg/kg,absent,,,0,0
+B039,VOCs,,"1,1,1,2-Tetrachloroethane",mg/kg,absent,,,0,0
+B040,VOCs,,Ethylbenzene,mg/kg,absent,,,0,0
+B041,VOCs,,p & m-Xylene,mg/kg,absent,,,0,0
+B042,VOCs,,Styrene,mg/kg,absent,,,0,0
+B043,VOCs,,Tribromomethane,mg/kg,absent,,,0,0
+B044,VOCs,,o-Xylene,mg/kg,absent,,,0,0
+B045,VOCs,,"1,1,2,2-Tetrachloroethane",mg/kg,absent,,,0,0
+B046,VOCs,,Isopropylbenzene,mg/kg,absent,,,0,0
+B047,VOCs,,Bromobenzene,mg/kg,absent,,,0,0
+B048,VOCs,,n-Propylbenzene,mg/kg,absent,,,0,0
+B049,VOCs,,2-Chlorotoluene,mg/kg,absent,,,0,0
+B050,VOCs,,4-Chlorotoluene,mg/kg,absent,,,0,0
+B051,VOCs,,"1,3,5-Trimethylbenzene",mg/kg,absent,,,0,0
+B052,VOCs,,tert-Butylbenzene,mg/kg,absent,,,0,0
+B053,VOCs,,"1,2,4-Trimethylbenzene",mg/kg,absent,,,0,0
+B054,VOCs,,sec-Butylbenzene,mg/kg,absent,,,0,0
+B055,VOCs,,"1,3-Dichlorobenzene",mg/kg,absent,,,0,0
+B056,VOCs,,p-Isopropyltoluene,mg/kg,absent,,,0,0
+B057,VOCs,,"1,2-Dichlorobenzene",mg/kg,absent,,,0,0
+B058,VOCs,,"1,4-Dichlorobenzene",mg/kg,absent,,,0,0
+B059,VOCs,,Butylbenzene,mg/kg,absent,,,0,0
+B060,VOCs,,"1,2-Dibromo-3-chloropropane",mg/kg,absent,,,0,0
+B061,VOCs,,"1,2,4-Trichlorobenzene",mg/kg,absent,,,0,0
+B062,VOCs,,Hexachlorobutadiene,mg/kg,absent,,,0,0
+B063,VOCs,,"1,2,3-Trichlorobenzene",mg/kg,absent,,,0,0
+B065,SVOCs,,Aniline,mg/kg,absent,,,0,0
+B066,SVOCs,,Phenol,mg/kg,absent,,,0,0
+B067,SVOCs,,2-Chlorophenol,mg/kg,absent,,,0,0
+B068,SVOCs,,Bis(2-chloroethyl)ether,mg/kg,absent,,,0,0
+B069,SVOCs,,"1,3-Dichlorobenzene",mg/kg,absent,,,0,0
+B070,SVOCs,,"1,2-Dichlorobenzene",mg/kg,absent,,,0,0
+B071,SVOCs,,"1,4-Dichlorobenzene",mg/kg,absent,,,0,0
+B072,SVOCs,,Bis(2-chloroisopropyl)ether,mg/kg,absent,,,0,0
+B073,SVOCs,,2-Methylphenol,mg/kg,absent,,,0,0
+B074,SVOCs,,Hexachloroethane,mg/kg,absent,,,0,0
+B075,SVOCs,,Nitrobenzene,mg/kg,absent,,,0,0
+B076,SVOCs,,4-Methylphenol,mg/kg,absent,,,0,0
+B077,SVOCs,,Isophorone,mg/kg,absent,,,0,0
+B078,SVOCs,,2-Nitrophenol,mg/kg,absent,,,0,0
+B079,SVOCs,,"2,4-Dimethylphenol",mg/kg,absent,,,0,0
+B080,SVOCs,,Bis(2-chloroethoxy)methane,mg/kg,absent,,,0,0
+B081,SVOCs,,"1,2,4-Trichlorobenzene",mg/kg,absent,,,0,0
+B082,SVOCs,,Naphthalene,mg/kg,absent,,,0,0
+B083,SVOCs,,"2,4-Dichlorophenol",mg/kg,absent,,,0,0
+B084,SVOCs,,4-Chloroaniline,mg/kg,absent,,,0,0
+B085,SVOCs,,Hexachlorobutadiene,mg/kg,absent,,,0,0
+B086,SVOCs,,4-Chloro-3-methylphenol,mg/kg,absent,,,0,0
+B087,SVOCs,,"2,4,6-Trichlorophenol",mg/kg,absent,,,0,0
+B088,SVOCs,,"2,4,5-Trichlorophenol",mg/kg,absent,,,0,0
+B089,SVOCs,,2-Methylnaphthalene,mg/kg,absent,,,0,0
+B090,SVOCs,,2-Chloronaphthalene,mg/kg,absent,,,0,0
+B091,SVOCs,,Dimethylphthalate,mg/kg,absent,,,0,0
+B092,SVOCs,,"2,6-Dinitrotoluene",mg/kg,absent,,,0,0
+B093,SVOCs,,Acenaphthylene,mg/kg,absent,,,0,0
+B094,SVOCs,,Acenaphthene,mg/kg,absent,,,0,0
+B095,SVOCs,,"2,4-Dinitrotoluene",mg/kg,absent,,,0,0
+B096,SVOCs,,Dibenzofuran,mg/kg,present,dibenzofuran,same,16,1
+C001,SVOCs,,4-Chlorophenyl phenyl ether,mg/kg,absent,,,0,0
+C002,SVOCs,,Diethyl phthalate,mg/kg,absent,,,0,0
+C003,SVOCs,,4-Nitroaniline,mg/kg,absent,,,0,0
+C004,SVOCs,,Fluorene,mg/kg,absent,,,0,0
+C005,SVOCs,,Azobenzene,mg/kg,absent,,,0,0
+C006,SVOCs,,Bromophenyl phenyl ether,mg/kg,absent,,,0,0
+C007,SVOCs,,Hexachlorobenzene,mg/kg,present,hexachlorobenzene,same,16,0
+C008,SVOCs,,Phenanthrene,mg/kg,absent,,,0,0
+C009,SVOCs,,Anthracene,mg/kg,absent,,,0,0
+C010,SVOCs,,Carbazole,mg/kg,absent,,,0,0
+C011,SVOCs,,Dibutyl phthalate,mg/kg,absent,,,0,0
+C012,SVOCs,,Anthraquinone,mg/kg,absent,,,0,0
+C013,SVOCs,,Fluoranthene,mg/kg,absent,,,0,0
+C014,SVOCs,,Pyrene,mg/kg,absent,,,0,0
+C015,SVOCs,,Butyl benzyl phthalate,mg/kg,absent,,,0,0
+C016,SVOCs,,Benzo(a)anthracene,mg/kg,absent,,,0,0
+C017,SVOCs,,Chrysene,mg/kg,absent,,,0,0
+C018,SVOCs,,Benzo(b)fluoranthene,mg/kg,absent,,,0,0
+C019,SVOCs,,Benzo(k)fluoranthene,mg/kg,absent,,,0,0
+C020,SVOCs,,Benzo(a)pyrene,mg/kg,absent,,,0,0
+C021,SVOCs,,"Indeno(1,2,3-cd)pyrene",mg/kg,absent,,,0,0
+C022,SVOCs,,"Di-benzo(a,h)anthracene",mg/kg,absent,,,0,0
+C023,SVOCs,,Benzo(ghi)perylene,mg/kg,absent,,,0,0
+C025,PCBs,,PCB Congener 077,mg/kg,absent,,,0,0
+C026,PCBs,,PCB Congener 081,mg/kg,absent,,,0,0
+C027,PCBs,,PCB Congener 105,mg/kg,absent,,,0,0
+C028,PCBs,,PCB Congener 114,mg/kg,absent,,,0,0
+C029,PCBs,,PCB Congener 118,mg/kg,absent,,,0,0
+C030,PCBs,,PCB Congener 123,mg/kg,absent,,,0,0
+C031,PCBs,,PCB Congener 126,mg/kg,absent,,,0,0
+C032,PCBs,,PCB Congener 156,mg/kg,absent,,,0,0
+C033,PCBs,,PCB Congener 157,mg/kg,absent,,,0,0
+C034,PCBs,,PCB Congener 167,mg/kg,absent,,,0,0
+C035,PCBs,,PCB Congener 169,mg/kg,absent,,,0,0
+C036,PCBs,,PCB Congener 189,mg/kg,absent,,,0,0
+C037,PCBs,,Total PCBs,mg/kg,absent,,,0,0
+C038,PCBs,,PCBs by GC-MS,,absent,,,0,0
+C039,PCBs,PCBs by GC-MS,PCB Congener 28,mg/kg,absent,,,0,0
+C040,PCBs,PCBs by GC-MS,PCB Congener 52,mg/kg,absent,,,0,0
+C041,PCBs,PCBs by GC-MS,PCB Congener 101,mg/kg,absent,,,0,0
+C042,PCBs,PCBs by GC-MS,PCB Congener 118,mg/kg,absent,,,0,0
+C043,PCBs,PCBs by GC-MS,PCB Congener 138,mg/kg,absent,,,0,0
+C044,PCBs,PCBs by GC-MS,PCB Congener 153,mg/kg,absent,,,0,0
+C045,PCBs,PCBs by GC-MS,PCB Congener 180,mg/kg,absent,,,0,0
+C046,PCBs,,Total PCBs by GC-MS,,absent,,,0,0
+C047,PCBs,Total PCBs by GC-MS,Total PCBs,mg/kg,absent,,,0,0
+C049,PFAS Suite 3,,PFBS C4 Sulphonate,µg/kg,absent,,,0,0
+C050,PFAS Suite 3,,PHPS C5 Sulphonate,µg/kg,absent,,,0,0
+C051,PFAS Suite 3,,PFHxS C6 Sulphonate,µg/kg,absent,,,0,0
+C052,PFAS Suite 3,,PFHpS C7 Sulphonate,µg/kg,absent,,,0,0
+C053,PFAS Suite 3,,PFOS C8 Sulphonate,µg/kg,absent,,,0,0
+C054,PFAS Suite 3,,PFNS C9 Sulphonate,µg/kg,absent,,,0,0
+C055,PFAS Suite 3,,PFDS C10 Sulphonate,µg/kg,absent,,,0,0
+C056,PFAS Suite 3,,PFUdS C11 Sulphonate,µg/kg,absent,,,0,0
+C057,PFAS Suite 3,,PFDoS C12 Sulphonate,µg/kg,absent,,,0,0
+C058,PFAS Suite 3,,PFBA C4 Carboxylic acid,µg/kg,absent,,,0,0
+C059,PFAS Suite 3,,PFPeA C5 Carboxylic acid,µg/kg,absent,,,0,0
+C060,PFAS Suite 3,,PFHxA C6 Carboxylic acid,µg/kg,absent,,,0,0
+C061,PFAS Suite 3,,PFHpA C7 Carboxylic acid,µg/kg,absent,,,0,0
+C062,PFAS Suite 3,,PFOA C8 Carboxylic acid,µg/kg,absent,,,0,0
+C063,PFAS Suite 3,,PFNA C9 Carboxylic acid,µg/kg,absent,,,0,0
+C064,PFAS Suite 3,,PFDA C10 Carboxylic acid,µg/kg,absent,,,0,0
+C065,PFAS Suite 3,,PFUdA C11 Carboxylic acid,µg/kg,absent,,,0,0
+C066,PFAS Suite 3,,PFDoA C12 Carboxylic acid,µg/kg,absent,,,0,0
+C067,PFAS Suite 3,,FOSA C8 Sulphonamides,µg/kg,absent,,,0,0
+C068,PFAS Suite 3,,NMeFOSA C9 Sulphonamides,µg/kg,absent,,,0,0
+C069,PFAS Suite 3,,NEtFOSA C10 Sulphonamides,µg/kg,absent,,,0,0
+C070,PFAS Suite 3,,NMeFOSE C11 Sulphonamidoethanols,µg/kg,absent,,,0,0
+C071,PFAS Suite 3,,NEtFOSE C12 Sulphonamidoethanols,µg/kg,absent,,,0,0
+C072,PFAS Suite 3,,FOSAA C10 Sulphonamidoacetic acids,µg/kg,absent,,,0,0
+C073,PFAS Suite 3,,NMeFOSAA C11 Sulphonamidoacetic acids,µg/kg,absent,,,0,0
+C074,PFAS Suite 3,,NEtFOSAA C12 Sulphonamidoacetic acids,µg/kg,absent,,,0,0
+C075,PFAS Suite 3,,4:2FTOH C6 Telomer alcohols,µg/kg,absent,,,0,0
+C076,PFAS Suite 3,,6:2FTOH C8 Telomer alcohols,µg/kg,absent,,,0,0
+C077,PFAS Suite 3,,8:2FTOH C10 Telomer alcohols,µg/kg,absent,,,0,0
+C078,PFAS Suite 3,,10:2FTOH C12 Telomer alcohols,µg/kg,absent,,,0,0
+C079,PFAS Suite 3,,6:2FTA C8 Telomer acids,µg/kg,absent,,,0,0
+C080,PFAS Suite 3,,8:2FTA C10 Telomer acids,µg/kg,absent,,,0,0
+C081,PFAS Suite 3,,10:2FTA C12 Telomer acids,µg/kg,absent,,,0,0
+C082,PFAS Suite 3,,6:2FTUA C8 Telomer unsaturated acids,µg/kg,absent,,,0,0
+C083,PFAS Suite 3,,8:2FTUA C10 Telomer unsaturated acids,µg/kg,absent,,,0,0
+C084,PFAS Suite 3,,10:2FTUA C12 Telomer unsaturated acids,µg/kg,absent,,,0,0
+C085,PFAS Suite 3,,4:2FTS C6 Telomer Sulphonates,µg/kg,absent,,,0,0
+C086,PFAS Suite 3,,6:2FTS C8 Telomer Sulphonates,µg/kg,absent,,,0,0
+C087,PFAS Suite 3,,8:2FTS C10 Telomer Sulphonates,µg/kg,absent,,,0,0

@@ -1,0 +1,43 @@
+== 1. C4SL final values by land use (mg/kg), Policy Companion Document p13 ==
+land_use        POSpark  POSresi  allotments  commercial  residential with home-grown produce  residential without home-grown produce
+substance                                                                                                                            
+Arsenic           170.0     79.0       49.00       640.0                                37.00                                    40.0
+Benzene           230.0    140.0        0.18        98.0                                 0.87                                     3.3
+Benzo(a)pyrene     21.0     10.0        5.70        77.0                                 5.00                                     5.3
+Cadmium           880.0    220.0        3.90       410.0                                22.00                                   150.0
+Chromium VI       250.0     21.0      170.00        49.0                                21.00                                    21.0
+Lead             1300.0    630.0       80.00      2300.0                               200.00                                   310.0
+
+commercial is the highest of the six land uses: {'Arsenic': True, 'Benzene': False, 'Benzo(a)pyrene': True, 'Cadmium': False, 'Chromium VI': False, 'Lead': True}
+
+lines used (lower, upper): {'As': (170.0, 640.0), 'Pb': (1300.0, 2300.0), 'BaP': (21.0, 77.0)}
+single-line flags: {'CN': 168.0, 'TPH': 1000.0} (CN: Arup commercial GAC; TPH: WM3 0.1 % waste line)
+
+== 2. Made Ground samples per band ==
+indicator  lower  upper  n_tested  low  medium  high  holes_medium  holes_high
+       As  170.0  640.0       166  141      13    12            11          10
+       Pb 1300.0 2300.0       166  138      11    17             9          14
+      BaP   21.0   77.0       167  162       4     1             4           1
+
+== 3. Made Ground locations (max over depth): overall level = highest of As, Pb, BaP ==
+locations: 117 {'low': 89, 'high': 16, 'medium': 12}
+level    low  medium  high  all
+zone                           
+Breach    10       6    11   27
+Central   43       2     1   46
+North     23       2     1   26
+Texaco    13       2     3   18
+all       89      12    16  117
+
+level per substance (locations):
+   As {'low': 102, 'medium': 7, 'high': 8}
+   Pb {'low': 97, 'medium': 7, 'high': 13}
+   BaP {'low': 112, 'medium': 4, 'high': 1}
+
+which substance sets the level: {('high', 'As'): 2, ('high', 'As;Pb'): 6, ('high', 'BaP'): 1, ('high', 'Pb'): 7, ('medium', 'As'): 2, ('medium', 'As;BaP'): 2, ('medium', 'BaP'): 2, ('medium', 'Pb'): 6}
+
+== 4. Single-line flags against the level ==
+CN_ge_168 by level: {'low': 3, 'medium': 4, 'high': 2} ; by zone among low: {'Breach': 2, 'Texaco': 1}
+   low-level locations with this flag: BH044; BH038; TP032
+TPH_ge_1000 by level: {'low': 5, 'medium': 5, 'high': 5} ; by zone among low: {'Central': 5}
+   low-level locations with this flag: BH024; TP022; TP021; TP038A; TP017

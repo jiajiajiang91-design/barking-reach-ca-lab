@@ -1,0 +1,5 @@
+zone,n_samples,n_holes,As_n,As_exceed,As_median,Pb_n,Pb_exceed,Pb_median,BaP_n,BaP_exceed,BaP_median,CN_n,CN_exceed,CN_median,TPH_n,TPH_exceed,TPH_median,Asb_n,Asb_exceed,Asb_median
+Breach,64,27,63,17,42.0,63,19,390.0,64,2,1.3,63,10,5.0,64,11,280.0,62,32,1.0
+Central,51,47,51,1,17.0,51,0,200.0,51,2,0.78,51,0,0.5,51,6,330.0,51,18,0.0
+North,29,26,29,0,18.0,29,3,240.0,29,1,1.9,29,0,0.5,29,0,218.0,28,15,1.0
+Texaco,23,21,23,7,31.0,23,6,350.0,23,0,0.79,23,1,1.0,23,0,70.0,23,7,0.0

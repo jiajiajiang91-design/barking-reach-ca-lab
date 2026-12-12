@@ -1,0 +1,5 @@
+zone,locations,cover,pah,tph,share_cover,soil_cells,unsampled_cells,cover_cells_by_share,cover_m3_by_share
+Breach,27,24,2,9,0.889,1266,1239,1125.0,16875.0
+Central,46,18,2,6,0.391,3355,3309,1312.0,19680.0
+North,25,17,1,0,0.68,1395,1370,949.0,14235.0
+Texaco,19,12,0,0,0.632,812,793,513.0,7695.0

@@ -1,0 +1,48 @@
+== d6_infilled  x  Arup zone (06_网格与起始状态/data/grid_cells.csv) (cells) ==
+zone         Breach  Central  North  Texaco
+d6_infilled                                
+0               218     3341   1314     791
+1              1048       29     81      21
+
+== bb_fill_age  x  Arup zone (06_网格与起始状态/data/grid_cells.csv) (cells) ==
+zone                     Breach  Central  North  Texaco
+bb_fill_age                                            
+1st RECLAIMED 1721-1862       9      350    285       0
+1st RECLAIMED 1897-1920     401     1250    982      67
+1st RECLAIMED 1920-1940     699     1353      0       0
+1st RECLAIMED POST 1940     103        0      0       0
+none                         54      417    128     745
+
+== d4_excav_depth_m  x  bb_excav_2_4m (cells) ==
+bb_excav_2_4m        0   1
+d4_excav_depth_m          
+0.0               4928  46
+0.5                973   0
+1.0                363  81
+3.0                152  10
+5.0                159  68
+14.0                51  12
+
+== d4_excav_depth_m  x  d5_structure_any (cells) ==
+d5_structure_any     0    1
+d4_excav_depth_m           
+0.0               4612  362
+0.5                573  400
+1.0                182  262
+3.0                 19  143
+5.0                166   61
+14.0                 0   63
+
+== d6_infilled  x  bb_fill_age (cells) ==
+bb_fill_age  1st RECLAIMED 1721-1862  1st RECLAIMED 1897-1920  1st RECLAIMED 1920-1940  1st RECLAIMED POST 1940  none
+d6_infilled                                                                                                          
+0                                561                     2464                     1353                        0  1286
+1                                 83                      236                      699                      103    58
+
+== bb_excav_2_4m  x  bb_fill_age (cells) ==
+bb_fill_age    1st RECLAIMED 1721-1862  1st RECLAIMED 1897-1920  1st RECLAIMED 1920-1940  1st RECLAIMED POST 1940  none
+bb_excav_2_4m                                                                                                          
+0                                  644                     2686                     2048                      103  1145
+1                                    0                       14                        4                        0   199
+
+These tables only compare the drawing layers with each other and with the Arup zone. No contamination data is used.

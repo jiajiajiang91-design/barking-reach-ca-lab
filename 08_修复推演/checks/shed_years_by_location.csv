@@ -1,0 +1,6 @@
+location,bap_max,also_cover_group,also_tph,years_slow,years_fast
+BH002,23.0,True,False,1,1
+BH048,61.0,True,True,2,2
+TP018,22.0,False,False,1,1
+TP039,130.0,False,True,4,3
+TP048,50.0,True,True,2,2

@@ -1,0 +1,58 @@
+{
+ "n_sheets": 40,
+ "n_labels_total": 250,
+ "n_distinct_hole_ids": 44,
+ "sheet_registration": {
+  "boundary_rmse_m_max": 0.1359870531362347,
+  "free_scale_min": 0.9998181471481816,
+  "free_scale_max": 1.0000794518566758
+ },
+ "label_anchor_minus_hole": {
+  "n": 243,
+  "median_E": -0.017147021950222552,
+  "median_N": 16.968152132292744,
+  "raw_rmse_m": 16.626042804666806,
+  "raw_max_m": 30.935405842285768
+ },
+ "after_removing_median_offset": {
+  "rmse_m": 4.5806394024334605,
+  "median_m": 0.44047691441799264,
+  "p95_m": 7.8052536715422285,
+  "max_m": 31.046130540893667,
+  "share_within_5m": 0.9218106995884774
+ },
+ "affine_fit_anchor_to_hole": {
+  "rmse_m": 4.451988848818105,
+  "max_m": 29.468972124425548
+ },
+ "id_test": {
+  "labels_nearest_is_same_id": 238,
+  "labels_total": 250,
+  "ids_confirmed_on_every_label": 42,
+  "ids_confirmed_on_some_label": 1,
+  "ids_never_confirmed": "BH036A"
+ },
+ "raster_symbols_vs_routeD": {
+  "n": 340,
+  "rmse_m": 0.8312564872126146,
+  "max_m": 2.495367560949581,
+  "by_class_rmse_m": {
+   "BH_15m_RiverTerraceDeposits": 0.5496311104615469,
+   "BH_30m_ThanetSand": 0.6092981564879939,
+   "BH_40m_Chalk": 1.5312674849623236,
+   "BH_Alluvium": 1.7073579007113855,
+   "BH_MadeGround": 0.3330277901435351
+  }
+ },
+ "BH036A": {
+  "n_sheets_with_label": 7,
+  "n_sheets_symbol_found": 7,
+  "raster_E": 549068.8357837319,
+  "raster_N": 182182.81266387858,
+  "raster_spread_max_m": 0.12913858858177532,
+  "label_pred_E": 549069.0842577792,
+  "label_pred_N": 182182.99518876616,
+  "routeD_BH036_E": 549068.885,
+  "routeD_BH036_N": 182183.192
+ }
+}

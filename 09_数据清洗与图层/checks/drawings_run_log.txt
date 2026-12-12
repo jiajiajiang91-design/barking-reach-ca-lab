@@ -1,0 +1,12 @@
+run order: 21 (pypdf interpreter), 22, 23, 24, 25, 26, 27, 28 (anaconda interpreter)
+
+data/archive_drawings_cells.csv                     662769 bytes  sha256 967cbaf5180718a9
+checks/drawings_registration_arup.json                1900 bytes  sha256 b1bdb0a0e545972c
+checks/drawings_bb17_registration.json                 621 bytes  sha256 e7bd2ad91097e7da
+checks/drawings_class_counts.csv                      2518 bytes  sha256 a00b8fb9b74415d1
+checks/drawings_work/cells_d04.csv                  152276 bytes  sha256 d24b1658fca0ec2f
+checks/drawings_work/cells_d05.csv                  169839 bytes  sha256 698510bc5e7c3981
+checks/drawings_work/cells_d06.csv                  295364 bytes  sha256 8af48296ca59de82
+checks/drawings_work/cells_bb17.csv                 278722 bytes  sha256 c3f5d6bebb551693
+
+rows 6843, columns: cell_id, d4_excav_depth_m, d4_excav_frac, d4_excav_depth_max_m, d5_structure, d5_structure_frac, d6_landuse, d6_landuse_tint_frac, d6_infilled, d6_infilled_frac, d6_hatch_any, d6_rail_1916, d6_rail_1939, d6_rail_1966, bb_fill_age, bb_fill_age_frac, bb_excav_2_4m, bb_excav_2_4m_frac

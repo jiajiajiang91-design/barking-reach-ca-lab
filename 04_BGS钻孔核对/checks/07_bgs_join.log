@@ -1,0 +1,18 @@
+On-site BGS PDFs downloaded: 67 (index in_site_bbox=1: 67)
+BGS records read (readings_A-F.csv): 55; unread on-site scans: 12 (see checks/bgs_unread_onsite.csv)
+With 1991/92 Balfour Beatty join: 41 (4 PB + 16 EB + 15 EP [incl. EP5A] + 6 EC)
+by investigation:
+  Balfour Beatty Phase 2 (1991-92): 16
+  Balfour Beatty Phase 2 (1991-92), trial pit: 15
+  Balfour Beatty Phase 2 (1991-92), inspection pit: 6
+  Contract Barking East (1989), not Balfour 1991/92: 5
+  CTRL GI data set (1989): 5
+  Balfour Beatty Phase 1 (1991): 4
+  Pike Lane, Dagenham Docks (1980): 4
+
+1991/92 records by phase:
+  1992 Phase 2: 37
+  1991 Phase 1: 4
+
+1991 Phase 1: n=4, MG logged=4, MG thickness n=4 median=2.25 min=0.7 max=3.85
+1992 Phase 2: n=37, MG logged=37, MG thickness n=37 median=1.6 min=0.75 max=5.8

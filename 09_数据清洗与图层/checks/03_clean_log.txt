@@ -1,0 +1,84 @@
+samples: 304 ; Made Ground: 167 samples in 121 holes; 117 cells
+
+== completeness (Made Ground samples) ==
+    variable  mg_samples  tested  not_tested  holes_tested  holes_total  detected  below_detection_limit  share_below_detection_limit
+          As         167     166           1           121          121     166.0                    0.0                        0.000
+          Pb         167     166           1           121          121     166.0                    0.0                        0.000
+         BaP         167     167           0           121          121     123.0                   44.0                        0.263
+          CN         167     166           1           121          121      65.0                  101.0                        0.608
+         BaA         167     167           0           121          121     129.0                   38.0                        0.228
+         BbF         167     167           0           121          121     123.0                   44.0                        0.263
+         DBA         167     167           0           121          121      71.0                   96.0                        0.575
+      PCB118         167      45         122            43          121       9.0                   36.0                        0.800
+         TPH         167     167           0           121          121     130.0                   37.0                        0.222
+asb_detected         167     164           3           121          121       NaN                    NaN                          NaN
+     asb_pct         167      72          95            60          121      32.0                   40.0                        0.556
+          pH         167     165           2           121          121       NaN                    NaN                          NaN
+         TOC         167     166           1           121          121     164.0                    2.0                        0.012
+    moisture         167     167           0           121          121     167.0                    0.0                        0.000
+
+== effect of the rule for results below the detection limit ==
+variable  tested  below_detection_limit detection_limits_seen  median_limit  mean_limit  median_half_limit  mean_half_limit  median_zero  mean_zero
+      As     166                      0                              23.500    287.1398            23.5000         287.1398         23.5   287.1398
+      Pb     166                      0                             250.000   1016.9337           250.0000        1016.9337        250.0  1016.9337
+     BaP     167                     44                  0.05         1.000      3.5458             1.0000           3.5392          1.0     3.5326
+      CN     166                    101                   1.0         1.000     40.2952             0.5000          39.9910          0.0    39.6867
+     BaA     167                     38                  0.05         1.200      4.1042             1.2000           4.0985          1.2     4.0928
+     BbF     167                     44                  0.05         1.200      4.3086             1.2000           4.3020          1.2     4.2954
+     DBA     167                     96                  0.05         0.050      0.5328             0.0250           0.5184          0.0     0.5041
+  PCB118      45                     36                 0.001         0.001      0.0027             0.0005           0.0023          0.0     0.0019
+     TPH     167                     37                  20.0       240.000    483.3353           240.0000         481.1198        240.0   478.9042
+ asb_pct      72                     40                 0.001         0.001      0.0816             0.0005           0.0813          0.0     0.0810
+     TOC     166                      2                   0.1         2.100      2.5313             2.1000           2.5307          2.1     2.5301
+moisture     167                      0                              16.000     17.8976            16.0000          17.8976         16.0    17.8976
+
+== distribution type ==
+variable   n  minimum  median  upper_quartile      mean   maximum  max_over_median                                               sliding_scale  ln_mean_minus_median  ln_values_within_0p2  skewness_raw  skewness_log10
+      As 166    3.700  23.500        56.00000  287.1398 14000.000            595.7                 mean above upper quartile (fat-tailed side)                 0.422                 False          8.05            1.67
+      Pb 166   12.000 250.000       677.50000 1016.9337 18000.000             72.0                 mean above upper quartile (fat-tailed side)                 0.080                  True          4.37            0.37
+     BaP 167    0.050   1.000         2.70000    3.5458   130.000            130.0                 mean above upper quartile (fat-tailed side)                -0.353                 False          8.31           -0.06
+      CN 166    1.000   1.000         4.75000   40.2952   900.000            900.0                 mean above upper quartile (fat-tailed side)                 1.095                 False          4.61            1.64
+     BaA 167    0.050   1.200         3.05000    4.1042   170.000            141.7                 mean above upper quartile (fat-tailed side)                -0.304                 False          9.73           -0.22
+     BbF 167    0.050   1.200         3.30000    4.3086   170.000            141.7                 mean above upper quartile (fat-tailed side)                -0.399                 False          8.92           -0.12
+     DBA 167    0.050   0.050         0.42500    0.5328    18.000            360.0                 mean above upper quartile (fat-tailed side)                 1.066                 False          7.67            1.01
+  PCB118  45    0.001   0.001         0.00100    0.0027     0.025             25.0                 mean above upper quartile (fat-tailed side)                 0.382                 False          3.68            2.25
+     TPH 167   20.000 240.000       530.00000  483.3353  6300.000             26.2 mean between median and upper quartile (log-symmetric side)                -0.294                 False          3.96           -0.09
+ asb_pct  72    0.001   0.001         0.00425    0.0816     1.530           1530.0                 mean above upper quartile (fat-tailed side)                 1.193                 False          4.24            1.84
+
+== same determinand printed in two suites ==
+determinands: 25 ; sample pairs: 1750 ; both detected: 646 ; identical: 645 ; one detected only: 3
+
+holes: 121 ; cells: 117 ; level by hole (0 low, 1 medium, 2 high): {0: 91, 1: 12, 2: 18} ; by cell: {0: 89, 1: 12, 2: 16}
+
+== effect of taking the highest value per hole ==
+variable  holes_with_several_samples  criterion  n_compared  highest_is_shallowest  highest_is_deeper  above_only_in_deeper_sample  above_in_shallowest
+      As                          32      170.0          32                     12                 20                            6                    5
+      Pb                          32     1300.0          32                     12                 20                            6                   11
+     BaP                          32       21.0          32                     20                 12                            1                    2
+      CN                          32      168.0          32                     14                 18                            5                    2
+     TPH                          32        NaN          32                     14                 18                            0                    0
+
+== level per hole under the two row units ==
+ level  holes_highest_sample  holes_shallowest_sample
+   low                    91                       98
+medium                    12                       11
+  high                    18                       12
+
+== difference between two results, by scale: median absolute difference of log10 values (0.30 = factor 2, 1.0 = factor 10) ==
+                                               0       1       2       3       4
+variable                                      As      Pb     BaP      CN     TPH
+share_of_locations_below_detection_limit     0.0     0.0   0.205   0.615   0.179
+same_hole_two_depths                        0.41   0.626   0.681   0.837   0.402
+n_same_hole                                   66      66      68      66      68
+nearest_location_same_zone                 0.247   0.482   0.787     0.0   0.661
+n_nearest                                     82      82      82      82      82
+nearest_distance_median_m                   28.1    28.1    28.1    28.1    28.1
+any_two_locations_same_zone                0.284   0.468   0.772     0.0   0.607
+n_same_zone                                 1857    1857    1857    1857    1857
+two_locations_different_zones              0.391   0.634   0.763   0.602   0.648
+n_different_zones                           4929    4929    4929    4929    4929
+p_nearest_closer_than_shuffled            0.0326  0.4307  0.7111  0.8906  0.8168
+share_of_log_variance_between_zones        0.248   0.288    0.06    0.51   0.122
+p_nearest_adjusted_over_5_variables        0.163  0.8906  0.8906  0.8906  0.8906
+
+cleaning decisions written: 11

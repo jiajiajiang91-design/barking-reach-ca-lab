@@ -1,0 +1,10 @@
+Phase 1 hole IDs: 122
+with coordinates: 122
+without coordinates: 0 []
+coord_source counts: {'routeD_vec': 119, 'routeD_vec_adjacent_redrill': 1, 'routeD_vec_colocated': 1, 'routeD_vec_ambiguous': 1}
+working uncertainty tiers (m): [0.5, 1.0, 3.0]
+Route C agreement: n=118 median=0.113 m max=1.335 m
+Route A agreement: n=14 median=0.989 m max=2.094 m
+Route B agreement: n=42 median=0.404 m max=2.471 m
+Phase 2 holes with coordinates: 22
+master rows: 144

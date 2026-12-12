@@ -1,0 +1,20 @@
+source: 01_资料/公开数据/ea_historic_landfill_bbox1km.geojson (declared crs EPSG:27700; coordinates used as stored)
+polygons in file: 6; polygons whose bbox overlaps the grid bbox: EAHLD11427
+
+ea_hld_dagenham_dock: no=6834, yes=9 (of 6843 cells)
+  by zone (yes): Breach=3/1266, Central=6/3370, North=0/1395, Texaco=0/812
+ea_hld_any: no=6834, yes=9 (of 6843 cells)
+  by zone (yes): Breach=3/1266, Central=6/3370, North=0/1395, Texaco=0/812
+ea_hld_ref: (none)=6834, EAHLD11427=9
+cells where ea_hld_any differs from ea_hld_dagenham_dock: 0
+
+sensitivity to boundary position (EAHLD11427): cell centres within d of the polygon boundary
+  d <=  1.0 m: 20 cells
+  d <=  2.5 m: 44 cells
+  d <=  5.0 m: 96 cells
+  d <= 10.0 m: 211 cells
+extent of yes cells (centres): E 549172.5-549247.5, N 182307.5-182502.5
+distance of the yes cell centres from the polygon boundary: min 0.14 m, max 0.74 m (all yes cells lie on the grid's eastern edge)
+ea_hld_dagenham_dock_dist_m: min 0.00, median 135.94, max 321.44 m; n=6843, blank=0
+  by zone (median): Breach=47.0, Central=121.0, North=211.1, Texaco=215.4
+holes of holes_master.csv inside EAHLD11427: 0 of 144 (plot overlay only; no contamination data used)

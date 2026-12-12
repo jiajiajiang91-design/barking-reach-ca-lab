@@ -1,0 +1,31 @@
+file: 01_资料/公开数据/ea_lidar_composite_dtm_1m_site_bbox_wcs.tif
+raster: 500 x 950 px, dtype float32
+ModelTransformationTag (34264): [1.0, 0.0, 0.0, 548850.0, 0.0, -1.0, 0.0, 182800.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+GeoKeyDirectoryTag (34735): [1, 1, 2, 3, 1024, 0, 1, 1, 1025, 0, 1, 1, 3072, 0, 1, 27700]
+  GTModelTypeGeoKey(1024)=1 (1 = projected), GTRasterTypeGeoKey(1025)=1 (1 = PixelIsArea), ProjectedCSTypeGeoKey(3072)=27700
+GDAL_NODATA (42113): -3.4028234663852886E38
+=> upper-left corner E 548850.0, N 182800.0; pixel 1 m; extent E 548850-549350, N 181850-182800
+valid pixels: 475000 of 475000; min -9.705, max 22.643 mOD
+
+check 1 - pixels below -2 mOD (pump-shaft pit located in 04_BGS钻孔核对):
+  n = 420; pixel edges E 549114-549141, N 182238-182258; pixel centres E 549114.5-549140.5, N 182238.5-182257.5; min -9.705 mOD
+  expected: 420 px, E 549114-549141, N 182238-182258, min -9.705 mOD  ->  MATCH
+  (this confirms the file is read the same way as in folder 04; it is not an independent position check)
+
+check 2 - Land-Line 2005 text labels 'Dagenham Breach' looked up in the DTM (label anchor point):
+  name id 29 at E 549324.85, N 182665.85: DTM -0.324 mOD; 21 x 21 px window min -0.338, max -0.263, share of pixels <= 0 mOD 1.00
+  name id 41 at E 549200.85, N 182478.45: DTM 1.295 mOD; 21 x 21 px window min 0.502, max 3.647, share of pixels <= 0 mOD 0.00
+  (only a coarse check: one label lies on a flat surface just below 0 mOD, the other on ground above 0 mOD;
+   the file does not say what each label names)
+
+check 3 - independent of folder 04: edge of the largest connected area below 0 mOD in the DTM against the
+          Land-Line 2005 lines (vector data, surveyed separately from the LIDAR)
+  largest area below 0 mOD: 20680 px; edge pixels not on the raster border: 624 (E 549204.5-549348.5, N 182519.5-182725.5)
+  median distance from the edge pixels to the nearest line, per feat_code: 0059=1.9, 0376=3.8, 0374=7.7, 0032=22.4, 0030=26.6, 0021=28.8, 0035=41.3, 0015=59.1, 0098=60.1, 0001=102.2, 0004=105.2, 0043=178.0, 0079=274.4, 0052=304.7 m
+  the code with the lowest median is 0059 (picked by this number only; the file does not describe the code)
+  feat_code 0059, no shift: median 1.90 m, p75 4.66 m, share within 2 m 0.51
+  shifting the DTM edge by whole metres within +/-10 m (441 shifts): lowest median 1.85 m at dE -1, dN -2; median at shifts of 5 m: (+5,+0) 4.50, (-5,+0) 4.15, (+0,+5) 4.34, (+0,-5) 3.38; at 10 m: (+10,+0) 7.80, (-10,+0) 6.95, (+0,+10) 7.63, (+0,-10) 6.44
+  reading: the DTM and the 2005 vector line work agree to about 2 m at this edge; the two were surveyed at
+  different dates, so part of the residual can be real change. No shift is applied to the DTM.
+
+grid cells containing at least one pit pixel (< -2 mOD): 26 (listed in checks/public_lidar_pit_cells.csv; values of structure_2019 there: ['nan', 'pump_station_shaft'])

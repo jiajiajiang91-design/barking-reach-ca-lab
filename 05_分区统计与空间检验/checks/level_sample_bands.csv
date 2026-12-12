@@ -1,0 +1,4 @@
+indicator,lower,upper,n_tested,low,medium,high,holes_medium,holes_high
+As,170.0,640.0,166,141,13,12,11,10
+Pb,1300.0,2300.0,166,138,11,17,9,14
+BaP,21.0,77.0,167,162,4,1,4,1

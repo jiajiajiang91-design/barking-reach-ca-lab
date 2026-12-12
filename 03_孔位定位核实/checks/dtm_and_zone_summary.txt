@@ -1,0 +1,18 @@
+Independent DTM Elevation Gross-Error Check (Seg004 pp.52-62 Z mOD vs EA 1 m Composite DTM)
+  Standpipe boreholes matched: 48 (unmatched: ['BH014S'])
+  DTM - Z_seg004: median=+0.033 m, IQR=(+0.003, +0.056) m
+  |DTM - Z_seg004|: p90=0.099 m, max=0.344 m (BH020)
+  Note: Standpipe Z may be cover level and LIDAR composite dates vary; this is a gross-error check only.
+        Agreement within 0.10 m (p90) / 0.34 m (max) confirms no systematic BNG frame shift.
+
+Site Bounding Box (all 122 Phase 1 rows): E 548939.3-549244.4, N 182027.9-182757.4
+  All coordinates lie well within site bbox E 548850-549350, N 181850-182800.
+
+Key-Hole Spatial Consistency with Arup Seg001 Text:
+  TP006    E=549133.2  N=182679.9  sym=V016  | North (Seg001 p.40: lead 18,000 mg/kg 'in the north')
+  BH036    E=549068.9  N=182183.2  sym=V085  | Texaco SW (Seg001 p.40: 'BH036 and BH036A in the Texaco area')
+  BH036A   E=549068.9  N=182183.2  sym=V085  | Texaco SW (Seg001 p.40: adjacent to BH036, 14,000 mg/kg As/Pb)
+  TP039    E=548986.8  N=182248.2  sym=V075  | Texaco SW (Seg001 p.41: PAH maxima)
+  BH030    E=549229.3  N=182272.3  sym=V074  | Dagenham Breach SE (Seg001 p.48/54: Breach groundwater/gas)
+  BH038    E=549216.6  N=182164.0  sym=V091  | Dagenham Breach SE (Seg001 p.32: Breach PID 192.4 ppm)
+  BH046    E=549125.0  N=182073.7  sym=V112  | Dagenham Breach SE (Seg001 p.33/54: south/Breach)

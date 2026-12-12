@@ -1,0 +1,47 @@
+item,seg001_pdf_page,printed_in_main_report,recomputed_from_parsed_table,regex_used_to_read_printed_figure,result
+"Table 11 cyanide, Made Ground: maximum",39,900,900,"Cyanide MG 168 ([\d,]+) (\d+) (\d+)",confirmed
+"Table 11 cyanide, Made Ground: number tested",39,165,166,"Cyanide MG 168 ([\d,]+) (\d+) (\d+)",DIFFERENT
+"Table 11 cyanide, Made Ground: number above criteria",39,11,11 (>) / 11 (>=),"Cyanide MG 168 ([\d,]+) (\d+) (\d+)",confirmed
+"Table 12 arsenic, Made Ground: maximum",40,"14,000",14000,"Arsenic MG 635 ([\d,]+) (\d+) (\d+)",confirmed
+"Table 12 arsenic, Made Ground: number tested",40,166,166,"Arsenic MG 635 ([\d,]+) (\d+) (\d+)",confirmed
+"Table 12 arsenic, Made Ground: number above criteria",40,12,12 (>) / 12 (>=),"Arsenic MG 635 ([\d,]+) (\d+) (\d+)",confirmed
+"Text 5.2.2 arsenic, Made Ground: samples above criterion",40,12,12 (>) / 12 (>=),"\((\d+) samples from (\w+) exploratory holes\), had concentrations of arsenic",confirmed
+Text 5.2.2 arsenic: holes with a Made Ground sample above 635 (text says 'eight'),40,eight,10 hole IDs as printed in the table header,,see note: TP064(1) and TP064(2) are separate IDs in the table
+"Table 12 arsenic, Alluvium (table strata ALV + PEAT): maximum",40,"2,300",2300,"ALV ([\d,]+) (\d+) (\d+) Lead",confirmed
+"Table 12 arsenic, Alluvium (table strata ALV + PEAT): number tested",40,80,81,"ALV ([\d,]+) (\d+) (\d+) Lead",DIFFERENT
+"Table 12 arsenic, Alluvium (table strata ALV + PEAT): number above criteria",40,1,1 (>) / 1 (>=),"ALV ([\d,]+) (\d+) (\d+) Lead",confirmed
+"Table 12 arsenic, Alluvium: number tested if only strata code ALV is used",40,80,49,,information only
+"Table 12 lead, Made Ground: maximum",40,"18,000",18000,"Lead MG 2,300 ([\d,]+) (\d+) (\d+)",confirmed
+"Table 12 lead, Made Ground: number tested",40,166,166,"Lead MG 2,300 ([\d,]+) (\d+) (\d+)",confirmed
+"Table 12 lead, Made Ground: number above criteria",40,17,16 (>) / 17 (>=),"Lead MG 2,300 ([\d,]+) (\d+) (\d+)",confirmed only if results equal to the criterion are counted (>=)
+"Text 5.2.2 lead, Made Ground: samples above criterion",40,17,16 (>) / 17 (>=),\((\d+) samples from (\d+) exploratory holes\) had concentrations of lead,confirmed only if results equal to the criterion are counted (>=)
+"Text 5.2.2 lead, Made Ground: holes",40,13,14 (>) / 14 (>=),\((\d+) samples from (\d+) exploratory holes\) had concentrations of lead,DIFFERENT
+"Table 13 Benzo(a)anthracene, Made Ground: maximum",41,170,170,Benzo\(a\)anthracene MG [\d.]+ ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 Benzo(a)anthracene, Made Ground: number tested",41,167,167,Benzo\(a\)anthracene MG [\d.]+ ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 Benzo(a)anthracene, Made Ground: number above criteria",41,1,1 (>) / 1 (>=),Benzo\(a\)anthracene MG [\d.]+ ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 Benzo(b)fluoranthene, Made Ground: maximum",41,170,170,Benzo\(b\)fluoranthene MG [\d.]+ ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 Benzo(b)fluoranthene, Made Ground: number tested",41,167,167,Benzo\(b\)fluoranthene MG [\d.]+ ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 Benzo(b)fluoranthene, Made Ground: number above criteria",41,3,3 (>) / 3 (>=),Benzo\(b\)fluoranthene MG [\d.]+ ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 Benzo(a)pyrene, Made Ground: maximum",41,130,130,Benzo\(a\)pyrene MG [\d.]+ ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 Benzo(a)pyrene, Made Ground: number tested",41,167,167,Benzo\(a\)pyrene MG [\d.]+ ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 Benzo(a)pyrene, Made Ground: number above criteria",41,3,3 (>) / 3 (>=),Benzo\(a\)pyrene MG [\d.]+ ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 Di-benzo(a,h)anthracene, Made Ground: maximum",41,18,18,"Di-benzo\(a,h\)anthracene MG [\d.]+ ([\d.]+) (\d+) (\d+)",confirmed
+"Table 13 Di-benzo(a,h)anthracene, Made Ground: number tested",41,167,167,"Di-benzo\(a,h\)anthracene MG [\d.]+ ([\d.]+) (\d+) (\d+)",confirmed
+"Table 13 Di-benzo(a,h)anthracene, Made Ground: number above criteria",41,4,4 (>) / 4 (>=),"Di-benzo\(a,h\)anthracene MG [\d.]+ ([\d.]+) (\d+) (\d+)",confirmed
+"Table 13 PCB congener 118, Made Ground (both PCB suites pooled): maximum",41,0.025,0.025,Congener 118 MG 0\.00017 ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 PCB congener 118, Made Ground (both PCB suites pooled): number tested",41,45,45,Congener 118 MG 0\.00017 ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 PCB congener 118, Made Ground (both PCB suites pooled): number above criteria",41,9,9 (>) / 9 (>=),Congener 118 MG 0\.00017 ([\d.]+) (\d+) (\d+),confirmed
+"Table 13 PCB congener 118, Alluvium (ALV + PEAT) (both PCB suites pooled): maximum",41,0.008,0.008,ALV ([\d.]+) (\d+) (\d+) 5\.2\.4,confirmed
+"Table 13 PCB congener 118, Alluvium (ALV + PEAT) (both PCB suites pooled): number tested",41,10,11,ALV ([\d.]+) (\d+) (\d+) 5\.2\.4,DIFFERENT
+"Table 13 PCB congener 118, Alluvium (ALV + PEAT) (both PCB suites pooled): number above criteria",41,1,1 (>) / 1 (>=),ALV ([\d.]+) (\d+) (\d+) 5\.2\.4,confirmed
+Text 5.2.5 asbestos detected in % of Made Ground samples: percent detected,42,44,44,Asbestos was detected in (\d+)% of Made Ground samples,confirmed
+"Table 16 asbestos, Made Ground number tested: number tested",44,183,164,Asbestos MG (\d+) Detected in (\d+)% of samples analysed,DIFFERENT
+"Table 16 asbestos, Made Ground number tested: percent detected",44,44,44,Asbestos MG (\d+) Detected in (\d+)% of samples analysed,confirmed
+"Asbestos screen, Made Ground: parsed detected / screened",table pp28-61,,72 / 164 = 43.9%,,information only
+"Asbestos screen, all strata: parsed detected / screened (table prints '72 out of 164')",table p28,72 out of 164,72 out of 164,,confirmed
+Table 15 asbestos quantification values over 0.01% (numeric values; one further Table 15 entry is 'Bulk'),42-43,1.53; 1.375; 0.712; 0.658; 0.381; 0.345; 0.308; 0.194; 0.18; 0.029; 0.026; 0.015,1.53; 1.38; 0.712; 0.658; 0.381; 0.345; 0.308; 0.194; 0.18; 0.029; 0.026; 0.015; 0.012,,DIFFERENT: only in Table 15 []; only in the Appendix F1 table [0.012]
+Table 15: locations of parsed values over 0.01%,table,,TP052 2.8 m = 1.53; BH026 0.9 m = 1.38; TP047 2.1 m = 0.712; BH051 0.35 m = 0.658; BH050 1.4 m = 0.381; BH034 2.5 m = 0.345; TP060(1) 0.55 m = 0.308; BH050 4.5 m = 0.194; TP065(1) 0.6 m = 0.18; TP041 1.5 m = 0.029; TP053 1.1 m = 0.026; BH014 1.1 m = 0.015; BH021 0.9 m = 0.012,,information only
+Sample columns in the table,28-63,304 (expected by the brief),304,,confirmed
+Distinct hole IDs in the table header,28-63,about 122 (expected by the brief),122,,information only
+"Arsenic >= 10,000 mg/kg (text: BH036 and BH036A up to 14,000)",40,"BH036 / BH036A up to 14,000",BH036 0.9 m = 10000; BH036A 1.5 m = 14000,,information only
+"Lead > 10,000 mg/kg (text: 'The only locations with lead above 10,000mg/kg were BH036A and TP006')",40,BH036A and TP006,BH036A 1.5 m = 14000; TP006 0.8 m = 18000,,confirmed

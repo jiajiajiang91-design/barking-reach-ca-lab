@@ -1,0 +1,52 @@
+issue,record,as_printed,count
+sampling date outside the 2020 investigation,TP058 1.70 m (MG),20/03/2010,
+sampling date outside the 2020 investigation,BH012 2.00 m (PEAT),13/03/2010,
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Chrysotile,41.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Amosite,12.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Chrysotile & Amosite,5.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Chrysotile & Crocidolite,3.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Chrysotile & Amosite & Crocidolite,2.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Crocidolite,2.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,"Chrysotile,",1.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Chrysotile- Loose Fibres,1.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Chrysotile & Crocidolite & Amosite,1.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Chrysotile- Loose Fibrous Debris,1.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Chrysotile &,1.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Amosite &,1.0
+text in a result cell,A004 Asbestos in Soil Screen / Identification Name,Chrysotile & Anthophyllite,1.0
+text in a result cell,A005 Asbestos in Soil,Not-detected,92.0
+text in a result cell,A005 Asbestos in Soil,Detected,72.0
+text in a result cell,A009 pH - Automated,U/S,8.0
+text in a result cell,A009 pH - Automated,U/S*,4.0
+text in a result cell,A059 TIC,PAHs,3.0
+same determinand reported in two suites,"1,2,4-Trichlorobenzene",B061;B081,70.0
+same determinand reported in two suites,"1,2-Dichlorobenzene",B057;B070,70.0
+same determinand reported in two suites,"1,3-Dichlorobenzene",B055;B069,70.0
+same determinand reported in two suites,"1,4-Dichlorobenzene",B058;B071,70.0
+same determinand reported in two suites,Acenaphthene,A020;B094,70.0
+same determinand reported in two suites,Acenaphthylene,A019;B093,70.0
+same determinand reported in two suites,Anthracene,A023;C009,70.0
+same determinand reported in two suites,Benzene,A052;B024,70.0
+same determinand reported in two suites,Benzo(a)anthracene,A026;C016,70.0
+same determinand reported in two suites,Benzo(a)pyrene,A030;C020,70.0
+same determinand reported in two suites,Benzo(b)fluoranthene,A028;C018,70.0
+same determinand reported in two suites,Benzo(ghi)perylene,A033;C023,70.0
+same determinand reported in two suites,Benzo(k)fluoranthene,A029;C019,70.0
+same determinand reported in two suites,Chrysene,A027;C017,70.0
+same determinand reported in two suites,"Di-benzo(a,h)anthracene",A032;C022,70.0
+same determinand reported in two suites,Ethylbenzene,A054;B040,70.0
+same determinand reported in two suites,Fluoranthene,A024;C013,70.0
+same determinand reported in two suites,Fluorene,A021;C004,70.0
+same determinand reported in two suites,Hexachlorobutadiene,B062;B085,70.0
+same determinand reported in two suites,"Indeno(1,2,3-cd)pyrene",A031;C021,70.0
+same determinand reported in two suites,MTBE (Methyl Tertiary Butyl Ether),A057;B016,70.0
+same determinand reported in two suites,Naphthalene,A018;B082,70.0
+same determinand reported in two suites,PCB Congener 118,C029;C042,0.0
+same determinand reported in two suites,Phenanthrene,A022;C008,70.0
+same determinand reported in two suites,Pyrene,A025;C014,70.0
+same determinand reported in two suites,Toluene,A053;B032,70.0
+same determinand reported in two suites,Total PCBs,C037;C047,0.0
+Made Ground holes sharing one 5 m cell,R039C040,TP064(1);TP064(2),2.0
+Made Ground holes sharing one 5 m cell,R053C047,BH036;BH036A,2.0
+Made Ground holes sharing one 5 m cell,R057C039,TP063(1);TP063(2),2.0
+Made Ground holes sharing one 5 m cell,R063C027,TP062(1);TP062(2),2.0

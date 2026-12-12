@@ -1,0 +1,14 @@
+python 3.13.5 | numpy 2.1.3 | pandas 2.2.3
+INPUT 09_数据清洗与图层/checks/public_part_landfill.csv | 161061 bytes | sha256 af581e59b49d7623c0f408c83cc4dbdda5dcc17921cb0ba084f2a6529e6ecdb8
+INPUT 09_数据清洗与图层/checks/public_part_landline.csv | 150975 bytes | sha256 388a9933c03e82bdd53d5ca3d8234cba10465092760c17df81cd99a98153f1c5
+INPUT 09_数据清洗与图层/checks/public_part_lidar.csv | 169610 bytes | sha256 f0fe5547da877956a8da11b524bfc1ab75bf38dbf725d682bdc75aebd1530913
+rows: 6843 | columns: cell_id, ea_hld_dagenham_dock, ea_hld_any, ea_hld_dagenham_dock_dist_m, lidar_dtm_mean_mOD, lidar_dtm_range_m, ll2005_dist_tank_label_m, ll2005_in_tank_ring
+  {'layer': 'ea_hld_dagenham_dock', 'type': 'yes-no', 'cells': 6843, 'blank': 0, 'yes': 9, 'no': 6834, 'yes_by_zone': 'Breach=3; Central=6; North=0; Texaco=0'}
+  {'layer': 'ea_hld_any', 'type': 'yes-no', 'cells': 6843, 'blank': 0, 'yes': 9, 'no': 6834, 'yes_by_zone': 'Breach=3; Central=6; North=0; Texaco=0'}
+  {'layer': 'ea_hld_dagenham_dock_dist_m', 'type': 'continuous', 'cells': 6843, 'blank': 0, 'min': 0.0, 'median': 135.94, 'max': 321.44, 'median_by_zone': 'Breach=47.00; Central=120.96; North=211.10; Texaco=215.37'}
+  {'layer': 'lidar_dtm_mean_mOD', 'type': 'continuous', 'cells': 6843, 'blank': 0, 'min': -9.372, 'median': 1.847, 'max': 5.076, 'median_by_zone': 'Breach=2.62; Central=1.77; North=1.81; Texaco=1.99'}
+  {'layer': 'lidar_dtm_range_m', 'type': 'continuous', 'cells': 6843, 'blank': 0, 'min': 0.006, 'median': 0.12, 'max': 11.341, 'median_by_zone': 'Breach=0.15; Central=0.11; North=0.12; Texaco=0.12'}
+  {'layer': 'll2005_dist_tank_label_m', 'type': 'continuous', 'cells': 6843, 'blank': 0, 'min': 0.64, 'median': 61.98, 'max': 169.66, 'median_by_zone': 'Breach=55.29; Central=74.34; North=40.53; Texaco=70.12'}
+  {'layer': 'll2005_in_tank_ring', 'type': 'yes-no', 'cells': 6843, 'blank': 0, 'yes': 88, 'no': 6755, 'yes_by_zone': 'Breach=32; Central=0; North=56; Texaco=0'}
+OUTPUT 09_数据清洗与图层/data/archive_public_cells.csv | 296720 bytes 
+OUTPUT 09_数据清洗与图层/checks/public_layer_summary.csv | 1909 bytes 

@@ -1,0 +1,28 @@
+         variable                        kind                   transform  scale_min  scale_max
+               As  continuous (concentration)          log10 then min-max      3.700  14000.000
+               Pb  continuous (concentration)          log10 then min-max     12.000  18000.000
+              BaP  continuous (concentration)          log10 then min-max      0.050    130.000
+               CN  continuous (concentration)          log10 then min-max      1.000    900.000
+              BaA  continuous (concentration)          log10 then min-max      0.050    170.000
+              BbF  continuous (concentration)          log10 then min-max      0.050    170.000
+              DBA  continuous (concentration)          log10 then min-max      0.050     18.000
+           PCB118  continuous (concentration)          log10 then min-max      0.001      0.025
+              TPH  continuous (concentration)          log10 then min-max     20.000   6300.000
+          asb_pct  continuous (concentration)          log10 then min-max      0.001      1.530
+          depth_m                  continuous                     min-max      0.150     12.200
+               pH                  continuous                     min-max      6.700     12.000
+              TOC                  continuous                     min-max      0.100      8.900
+         moisture                  continuous                     min-max      1.700     73.000
+             zone                    category one yes-no column per class      0.000      1.000
+     asb_detected                      yes-no                       0 / 1      0.000      1.000
+   asb_chrysotile                      yes-no                       0 / 1      0.000      1.000
+      asb_amosite                      yes-no                       0 / 1      0.000      1.000
+  asb_crocidolite                      yes-no                       0 / 1      0.000      1.000
+asb_anthophyllite                      yes-no                       0 / 1      0.000      1.000
+            level ordered (low, medium, high)             class index / 2      0.000      1.000
+
+samples_encoded: (167, 46) ; holes_encoded: (121, 47)
+range check, holes table: min 0.0 max 1.0
+columns with empty cells (not tested): {'PCB118_n': 78, 'PCB118_bdl': 78, 'asb_pct_n': 61, 'asb_pct_bdl': 61}
+
+example, BH002: {'hole_id': 'BH002', 'zone_North': 1.0, 'zone_Central': 0.0, 'zone_Texaco': 0.0, 'zone_Breach': 0.0, 'depth_max_m_n': 0.0705, 'As_n': 0.192, 'Pb_n': 0.4096, 'BaP_n': 0.7797, 'asb_detected': 1.0, 'level_n': 0.5}

@@ -1,0 +1,91 @@
+   p63: BH060C paired by order only: ID line is 23.5 pt from the coordinate line (merged table cell)
+1. COORDINATES (Delta-Simons Table 1)
+   holes with coordinates: 22: BH054, BH055, BH056, BH057, BH058, BH059, BH060, BH060A, BH060B, BH060C, BH061, BH062, BH063, BH064, BH065, BH066, BH067, BH068A, BH068, BH069, BH070A, BH070
+   known check value BH054 ('549021.007', '182745.298'): CONFIRMED
+   known check value BH065 ('548964.38', '182199.74'): CONFIRMED
+   known check value BH057 ('549090.272', '182627.738'): CONFIRMED
+   sampled holes without coordinates: none
+   identical coordinates as printed for ['BH068A', 'BH068']: ('549212.94', '182292.138')
+   identical coordinates as printed for ['BH070A', 'BH070']: ('549202.127', '182200.539')
+
+2. SAMPLE LIST (HazWasteOnline 'Job summary' index vs parsed sample blocks)
+   index rows: 53; parsed sample blocks: 53
+   (sample name, depth) pairs identical in both: True
+   classification in index: {'Non Hazardous': 50, 'Hazardous': 3}; in blocks: {'Non Hazardous Waste': 50, 'Hazardous Waste': 3}
+
+3. COVERAGE of the Phase 1 screening-table rows by the Phase 2 HazWasteOnline data
+   Phase 1 rows: 257; present in Phase 2: 47; absent: 210
+   (no group: sample properties and asbestos): present 0, absent 7
+   General Inorganics: present 2, absent 4
+   Total Phenols: present 1, absent 0
+   Speciated PAHs: present 16, absent 0
+   Total PAH: present 0, absent 1
+   Heavy Metals / Metalloids: present 14, absent 0
+   Monoaromatics & Oxygenates: present 6, absent 0
+   Petroleum Hydrocarbons: present 1, absent 31
+   Miscellaneous Organics: present 0, absent 1
+   VOCs: present 5, absent 51
+   SVOCs: present 2, absent 53
+   PCBs: present 0, absent 23
+   PFAS Suite 3: present 0, absent 39
+   present rows with equivalence 'approximate':
+     A016 Total Phenols (monohydric)  <-  phenol
+     A040 Boron (water soluble)  <-  boron
+     A043 Chromium (aqua regia extractable)  <-  chromium in chromium(III) compounds
+     A055 p & m-xylene  <-  xylene
+     A056 o-xylene  <-  xylene
+     A085 Total TPH - Aliphatic and Aromatic  <-  TPH (C6 to C40) petroleum group
+     B017 1,1-Dichloroethane  <-  1,1-dichloroethane and 1,2-dichloroethane (combined)
+     B021 1,2-Dichloroethane  <-  1,1-dichloroethane and 1,2-dichloroethane (combined)
+   absent rows in the groups General Inorganics / Heavy Metals / Monoaromatics / Petroleum Hydrocarbons and the asbestos rows:
+     A004 Asbestos in Soil Screen / Identification Name
+     A005 Asbestos in Soil
+     A006 Asbestos Quantification (Stage 2)
+     A007 Asbestos Quantification Total
+     A011 Complex Cyanide
+     A012 Free Cyanide
+     A013 Thiocyanate as SCN
+     A014 Total Organic Carbon (TOC)
+     A059 TIC
+     A060 Mineral Oil (C10 - C40)
+     A061 Petroleum Range Organics (C6 - C10)
+     A062 TPH C10 - C40
+     A063 TPH-CWG - Aliphatic >EC5 - EC6
+     A064 TPH-CWG - Aliphatic >EC6 - EC8
+     A065 TPH-CWG - Aliphatic >EC8 - EC10
+     A066 TPH-CWG - Aliphatic >EC10 - EC12
+     A067 TPH-CWG - Aliphatic >EC12 - EC16
+     A068 TPH-CWG - Aliphatic >EC16 - EC21
+     A069 TPH-CWG - Aliphatic >EC21 - EC35
+     A070 TPH-CWG - Aliphatic >EC35 - EC40
+     A071 TPH-CWG - Aliphatic > EC35 - EC44
+     A072 TPH-CWG - Aliphatic (EC5 - EC35)
+     A073 TPH-CWG - Aliphatic (EC5 - EC44)
+     A074 TPH-CWG - Aromatic >EC5 - EC7
+     A075 TPH-CWG - Aromatic >EC7 - EC8
+     A076 TPH-CWG - Aromatic >EC8 - EC10
+     A077 TPH-CWG - Aromatic >EC10 - EC12
+     A078 TPH-CWG - Aromatic >EC12 - EC16
+     A079 TPH-CWG - Aromatic >EC16 - EC21
+     A080 TPH-CWG - Aromatic >EC21 - EC35
+     A081 TPH-CWG - Aromatic >EC35 - EC40
+     A082 TPH-CWG - Aromatic > EC35 - EC44
+     A083 TPH-CWG - Aromatic (EC5 - EC35)
+     A084 TPH-CWG - Aromatic (EC5 - EC44)
+     A086 TPH (C8 - C10)
+     B001 TPH (C5 - C10)
+     B002 TPH (C8 - C40)
+     B003 TPH (C35 - C40)
+     B004 TPH (C10 - C25)
+   Phase 2 determinand counts (samples with the determinand / all 53):
+     1,1- and 1,2-dichloroethane (combined) 53; MTBE 53; TPH C6-C40 (single total) 53; acenaphthene 53; acenaphthylene 53; anthracene 53; antimony 53; arsenic 53; benzene 53; benzo(a)anthracene 53; benzo(a)pyrene 53; benzo(b)fluoranthene 53; benzo(ghi)perylene 53; benzo(k)fluoranthene 53; beryllium 53; boron 53; cadmium 53; chromium (III) 53; chromium (VI) 13; chrysene 53; copper 53; cyanide (total, see README) 53; dibenz(a,h)anthracene 53; dibenzofuran 16; ethylbenzene 53; fluoranthene 53; fluorene 53; hexachlorobenzene 16; indeno(1,2,3-cd)pyrene 53; lead 53; mercury 53; naphthalene 53; nickel 53; pH 52; phenanthrene 53; phenol 53; pyrene 53; selenium 53; tetrachloromethane 16; toluene 53; trichloroethene 16; vanadium 53; vinyl chloride 16; xylene (total) 53; zinc 53
+
+4. CROSS-CHECK against the Phase 2 main text (Phase2_GCRA_p0001-0100.pdf)
+   '53 samples were tested for a range of inorganics' found on PDF page(s) [21]; parsed sample blocks = 53
+   '560mg/l at BH068' / '220mg/l at BH070A' found on PDF page(s) [21] (the text prints the unit as mg/l; Table 7 heads the column mg/kg)
+   parsed cyanide: BH068 4.3 m = 560; BH070A[3] 2.5 m = 220; all parsed cyanide results above 168 mg/kg: [('BH068', '4.3', '560'), ('BH070A[3]', '2.5', '220')]
+   Table 7 line 'Total cyanide MG 168 560 53 2' found on PDF page(s) [22]
+   parsed arsenic maximum: (630.0, 'BH070', '3.2'); the figure '630' appears in the main text on PDF page(s) []
+   parsed lead maximum: (1700.0, 'BH070', '3.2'); the figure '1,700' or '1700' appears in the main text on PDF page(s) []
+   strata split quoted in the main text: 'of these 41 were from the Made Ground, ten were from Alluvium and two were from peat' found on PDF page(s) [21]
+   NOTE: the HazWasteOnline blocks do not state the stratum of a sample, so the 41 / 10 / 2 split cannot be reproduced at sample level from the machine-readable data.
