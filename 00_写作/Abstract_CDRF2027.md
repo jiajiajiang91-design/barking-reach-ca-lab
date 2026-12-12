@@ -1,0 +1,39 @@
+# Fill History and Neural Cellular Automata: Made-Ground Contamination and Park Remediation at Barking Reach
+
+*DigitalFUTURES CDRF 2027 · Conference Theme: Matter Intelligence (UCL Bartlett)*  
+*Formatted 4-page PDF with figures: [`CDRF2027_Abstract_Barking_Reach.pdf`](CDRF2027_Abstract_Barking_Reach.pdf)*
+
+## Abstract
+
+At the former Barking Power Station, east London, eighteenth- to twentieth-century reclamation and Dagenham Breach infilling left made ground up to 15 m thick. Shallow demolition rubble, 1990s construction-redistributed fill, building hardstanding, and black ashy fill in the upper 0.8 m overlie deeper deposits with cohesive made ground generally below 1.0 m. The 2021 commercial scheme sealed 88% of the site under buildings and hardstanding, limiting 600 mm clean cover to 12% soft landscaping (16/133 commercial exceedances); shifting to an unsealed public-park scenario exposes all 17.07 ha of soil (30/133 park exceedances), posing a *Matter Intelligence* earthwork problem: retaining fill in situ, avoiding deep excavation, or importing 600 mm cover. Geo-environmental reports summarise zone-by-stratum statistics, whereas cell-by-cell design using cellular automata (CA) assumes spatial autocorrelation.
+
+This study tests whether made-ground contamination follows archival fill stratigraphy over borehole proximity once upper disturbance adds vertical heterogeneity, and whether initialising or training CA on fill-history layers delineates deep contaminated infill from reusable soil for depth-stratified park earthworks and cover allocation.
+
+Investigations in 2020 and 2022 yielded 208 made-ground samples from 139 exploratory holes (133 locations), paired with 33 archival layers (1992–2021 drawings and records) on a 5 m grid (6,843 cells). Fifteen binary, ordinal, and continuous layers (23 channels) passed unsupervised frequency screening across whole-column maxima, shallow fill (0–1.0 m), and deep fill (below 1.0 m). Four methods predicted five log-concentrations, asbestos detection, and contamination levels per cell: zone median, 24-step source-prior diffusion CA (contrasted with zero-layer nearest-neighbour CA), random forest, and a 16-step, 732-parameter reaction-diffusion neural cellular automaton (RD-NCA). Stratified five-fold cross-validation (three repeats) and 100 m blocks evaluated skill (error reduction) and area under the receiver operating characteristic curve (AUC); out-of-fold thresholds evaluated 90%-recall cover scenarios under public-park Category 4 Screening Levels.
+
+Fill stratigraphy governed contamination once vertical heterogeneity was separated. On whole-column maxima, within-borehole vertical variance reached 50–86% and masked planar autocorrelation at 27–28 m spacing (adjusted permutation p = 0.067–0.65), leaving zero-layer nearest-neighbour CA below baseline on 6/7 outcomes (level skill −0.44). Stratification isolated two regimes: within 0–1.0 m, 10/91 locations (11.0%) exceeded park criteria with scattered distribution (AUC 0.49–0.55); below 1.0 m, 24/69 (34.8%) exceeded park criteria, within-zone autocorrelation re-emerged for lead and cyanide (adjusted p = 0.015, 0.011), and layer-informed models reached 0.79–0.84 AUC. Infilled land correlated with all seven indicators site-wide (Spearman ρ = 0.28–0.68; 19/27 inside versus 11/106 outside) and within zones for arsenic and lead. Coupling layers lifted RD-NCA (+0.27 level skill; 0.84 mean AUC) and source-prior CA (+0.27; 0.85) above zone median (+0.24; 0.83) and random forest (+0.24; 0.82), maintaining +0.16–0.22 skill (0.75–0.77 AUC) across 100 m blocks versus 0.38 AUC from boreholes alone. Without preset weights, RD-NCA extracted zone (+0.020 importance) and infill (+0.019) boundaries from 15 layers, outperformed random forest on level in 13/15 splits without single-cell speckle, and led at 20 sparse locations (0.82 versus 0.76–0.79 AUC). Without layers, RD-NCA propagated borehole values 20–40 m (+0.11 skill); with layers, borehole influence decayed within 20 m and layers-only matched the full model (+0.27). In an indicative 90%-recall scenario across 15 splits, whole-column cover averaged 10.50 ha for RD-NCA (5.05–16.79 ha; 62,970 m³; baselines 10.91–12.60 ha) versus 17.07 ha (102,420 m³) full-site cover, whereas stratifying below 1.0 m narrowed the deep infill core to 4.38–6.18 ha.
+
+At Barking Reach, coupling fill history with RD-NCA informs depth-stratified remediation: below 1.0 m, concentrating cut-free park grading on the 4.38–6.18 ha deep infill core and targeting deep borehole verification across 213 un-infilled Dagenham Breach margin cells; within 0–1.0 m, using shallow verification to allocate 600 mm clean cover versus in-situ retention.
+
+## Keywords
+
+Made ground; Brownfield remediation; Neural cellular automata; Spatial prediction; Earthwork material flows
+
+## Submission Figures
+
+- **Figure 1.** Measured contamination level across 133 sampled locations (2020 and 2022 investigations), observed black ashy made ground within the upper 0.8 m, mapped infilled land, period of first reclamation, and Spearman rank correlations between 17 recorded disturbance variables (binary, ordinal, and continuous) and seven measured contamination indicators at Barking Reach (framed cells remain significant within zones after Benjamini–Hochberg adjustment). ([View clean figure](../09_数据清洗与图层/figures/bare/fig08_data_layers_relations.png))
+- **Figure 2.** Site-wide predicted probability of medium or high contamination level across the four methods on the 5 m grid, probability difference between the reaction-diffusion neural cellular automaton (RD-NCA) and the zone median outside the mapped infill of Dagenham Breach, input-source ablation comparing site layers and measured values, and permutation feature importance across the 15 site layers. ([View clean figure](../10_训练与对比/figures/bare/fig12_comparison.png))
+- **Figure 3.** Whole-column 600 mm clean-cover scenario across the 15 cross-validation splits on the 17.07 ha soil grid under public-park screening criteria (15 m³ per cell): mean cover area (with minimum-to-maximum range bars at 90% target recall) against out-of-fold recall across the four methods, and spatial proportion of the 15 splits assigning clean cover to each cell at 90% target recall. ([View clean figure](../10_训练与对比/figures/bare/fig17_remediation_decision.png))
+
+## References
+
+- Arup (2019). *Barking Power Station: Ground Contamination Preliminary Risk Assessment and Site Investigation Scheme*. Planning application 20/01094/FULL, London Borough of Barking and Dagenham.
+- Arup (2021). *Barking Power Station: Ground Contamination Risk Assessment and Initial Remediation Strategy* (Segments 1–7). Planning application 21/00903/AOD, London Borough of Barking and Dagenham.
+- Arup (2022). *Barking Power Station: Phase 2 Ground Contamination Risk Assessment*. Planning application 21/00903/AOD, London Borough of Barking and Dagenham.
+- Batty, M. (2005). *Cities and Complexity: Understanding Cities with Cellular Automata, Agent-Based Models, and Fractals*. Cambridge, MA: MIT Press.
+- Breiman, L. (2001). Random forests. *Machine Learning*, 45(1), 5–32.
+- CL:AIRE (2014). *Development of Category 4 Screening Levels for Assessment of Land Affected by Contamination* (SP1010). London: CL:AIRE.
+- CL:AIRE (2020). *Comparing Soil Contamination Data with a Critical Concentration*. London: CL:AIRE.
+- Hellawell, E. E., & Hughes, S. J. (2021). Asbestos contamination on brownfield development sites in the UK. *Environmental Research*, 198, 110480.
+- Mordvintsev, A., Randazzo, E., Niklasson, E., & Levin, M. (2020). Growing neural cellular automata. *Distill*, 5(2), e23.
+- Rosenbaum, M. S., McMillan, A. A., Powell, J. H., Cooper, A. H., Culshaw, M. G., & Northmore, K. J. (2003). Classification of artificial (man-made) ground. *Engineering Geology*, 69(3–4), 399–409.
