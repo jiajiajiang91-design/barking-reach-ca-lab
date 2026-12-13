@@ -66,7 +66,7 @@ def channel_cn(c):
 
 TN = {"As": "砷", "Pb": "铅", "CN": "总氰化物", "BaP": "苯并(a)芘", "TPH": "石油烃", "asb_detected": "检出石棉",
       "lev_ge_medium": "污染等级≥中（达公园筛选值）", "lev_high": "污染等级=高（达商业筛选值）", "level": "污染等级"}
-MN = {"site": "基准", "zone": "分区中位数", "zone_infill": "分区×回填查表", "voronoi_1nn": "无图层最近邻 CA", "rule_ca": "规则型元胞自动机", "rf": "随机森林", "nca": "神经元胞自动机",
+MN = {"site": "基准", "zone": "分区基线", "zone_infill": "分区×回填查表", "voronoi_1nn": "无图层最近邻 CA", "rule_ca": "规则型元胞自动机", "rf": "随机森林", "nca": "神经元胞自动机",
       "nca_layers": "神经元胞自动机（仅图层）", "nca_seeds": "神经元胞自动机（仅实测值）"}
 MC = {"site": "#666666", "zone": "#f2a600", "zone_infill": "#b8860b", "voronoi_1nn": "#b36b00", "rule_ca": "#f47230", "rf": "#00b894", "nca": "#257de0", "nca_layers": "#9dc8f7", "nca_seeds": "#0e3d7e"}
 ZN = {"North": "North", "Central": "Central", "Texaco": "Texaco", "Breach": "Dagenham Breach"}
@@ -471,7 +471,7 @@ def _fill_missing(p, site_value):
 
 def run_experiment(S, progress=None, importance=False, with_nca=True):
     """Cross-validation with the given settings. Returns a dict with the splits, predictions, scores and fitted models.
-    with_nca=False runs the reference methods only (zone median, rule-based CA, random forest)."""
+    with_nca=False runs the reference methods only (zone baseline, rule-based CA, random forest)."""
     S = settings_of(S)
     variants = S["variants"] if with_nca else []
     t0 = time.time()

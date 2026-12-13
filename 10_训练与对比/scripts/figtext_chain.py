@@ -67,8 +67,8 @@ TEXT_CHAIN = {
     "fig13.k4": ("(1) Inputs varied: layers only, measured values only; (2) measured values removed at prediction; (3) neighbour exchange switched off and retrained; "
                  "(4) permutation importance of the %(l)d layers",
                  "① 改变输入源：仅图层、仅实测值；② 预测时移除实测值；③ 关闭邻域信息交换后重新训练；④ %(l)d 个图层的置换特征重要性"),
-    "fig13.k5": ("Three methods of different kinds: zone median, random forest (no neighbour exchange), neural CA; %(k)d alternative settings of the neural CA",
-                 "三种不同范式的方法：分区中位数、随机森林（无邻域信息交换）、神经元胞自动机；神经元胞自动机另测 %(k)d 组超参数设置"),
+    "fig13.k5": ("Three methods of different kinds: zone baseline, random forest (no neighbour exchange), neural CA; %(k)d alternative settings of the neural CA",
+                 "三种不同范式的方法：分区基线、随机森林（无邻域信息交换）、神经元胞自动机；神经元胞自动机另测 %(k)d 组超参数设置"),
     "fig13.k6": ("Random-effects analysis of variance of log10 concentrations, exploratory holes as groups; %(h)d holes with two or more Made Ground samples (2020 investigation)",
                  "log10 浓度的随机效应方差分解，以勘探孔为分组；%(h)d 个含两个及以上填土样品的勘探孔（2020 年勘察）"),
     "fig13.k7": ("Out-of-fold calibrated thresholds for 100%, 90% and 80% target recall (600 mm clean cover, 15 m³ per cell): recall against soil area covered",
@@ -85,8 +85,8 @@ TEXT_CHAIN = {
                  "infilled land %(a).3f, zone %(b).3f, other %(k)d layers at most %(c).4f",
                  "污染等级：图层 + 实测值 %(both).2f，仅图层 %(lay).2f，仅实测值 %(seed)s。平均误差降低比例的最大变化（7 项指标）：移除实测值 %(rm).4f，"
                  "关闭邻域信息交换 %(nb).3f。单图层随机置换后误差增加量：回填范围 %(a).3f，分区 %(b).3f，其余 %(k)d 个图层不超过 %(c).4f"),
-    "fig13.r5": ("Contamination level: zone median %(z).2f, random forest %(rf).2f, neural CA %(n).2f; %(k)d settings %(lo).2f–%(hi).2f",
-                 "污染等级：分区中位数 %(z).2f，随机森林 %(rf).2f，神经元胞自动机 %(n).2f；%(k)d 组设置 %(lo).2f–%(hi).2f"),
+    "fig13.r5": ("Contamination level: zone baseline %(z).2f, random forest %(rf).2f, neural CA %(n).2f; %(k)d settings %(lo).2f–%(hi).2f",
+                 "污染等级：分区基线 %(z).2f，随机森林 %(rf).2f，神经元胞自动机 %(n).2f；%(k)d 组设置 %(lo).2f–%(hi).2f"),
     "fig13.r6": ("Share between holes: arsenic %(a)d%%, lead %(b)d%%, benzo(a)pyrene %(c)d%%, petroleum hydrocarbons %(d)d%%; total cyanide %(e)d%% "
                  "(%(bdl)d%% of the samples below the detection limit; not quoted alone)",
                  "钻孔间方差占比：砷 %(a)d%%，铅 %(b)d%%，苯并(a)芘 %(c)d%%，石油烃 %(d)d%%；总氰化物 %(e)d%%（%(bdl)d%% 的样品低于检出限，不单独引用）"),
@@ -94,7 +94,7 @@ TEXT_CHAIN = {
                  "ha of %(tot).2f ha. Definition 2 (with asbestos), 90%% target recall: %(c)d%%–%(d)d%% of the soil",
                  "100%% 目标召回率：各方法需铺土体的 %(lo)d%%–%(hi)d%%。定义一、90%% 目标召回率：%(a).2f–%(b).2f 公顷（全场 %(tot).2f 公顷）。定义二（含石棉）、90%% 目标召回率：土体的 %(c)d%%–%(d)d%%"),
     "fig13.v1": ("Not supported on pooled depths at 28 m spacing", "全深度合并下不成立（28 m 间距）"),
-    "fig13.v2": ("Above baseline via source prior (similar to zone median)", "依靠污染源先验优于基准（与分区中位数相当）"),
+    "fig13.v2": ("Above baseline via source prior (similar to zone baseline)", "依靠污染源先验优于基准（与分区基线相当）"),
     "fig13.v3": ("Matches preset prior from 15 raw layers (%(a)s); leads on Pb", "无需预设权重即达同等精度（%(a)s）；铅误差更低"),
     "fig13.v4": ("Site layers govern once included; measured values decay within 20 m", "输入图层后由图层主导；实测值影响限于 20 m 内"),
     "fig13.v5": ("Level scores close; neighbour smoothing reduces speckle", "等级得分相近；邻域平滑消除单格孤立噪点"),
@@ -130,10 +130,10 @@ TEXT_CHAIN = {
     # ---- figure 14: steps 1-3
     "fig14.title": ("Fig. 14  Spatial autocorrelation premise and cross-validation of the two cellular automata", "图 14　空间自相关前提检验与两类元胞自动机的交叉验证"),
     "fig14.finding": ("At a median spacing of %(sp)d m on pooled depths, nearest pairs differ about as much as any pair in a zone; zero-layer 1-NN copying falls below baseline on 6 of 7 "
-                      "indicators, whereas recorded-source priors lift the rule-based CA to %(k)d of 7 above baseline (similar to the zone median), "
+                      "indicators, whereas recorded-source priors lift the rule-based CA to %(k)d of 7 above baseline (similar to the zone baseline), "
                       "and the trained neural CA matches it on level while having lower error on lead in %(pb)d of %(n)d splits.",
                       "在全深度合并间距中位数 %(sp)d m 下，同分区最近点对与任意点对的实测差别相近；无图层最近邻规则在 6/7 项上劣于基准，加入污染源先验使规则型元胞自动机在 %(k)d/7 项上优于基准"
-                      "（与分区中位数相当），训练的神经元胞自动机在污染等级上与之相当，在铅浓度上于 %(pb)d/%(n)d 次划分误差更低。"),
+                      "（与分区基线相当），训练的神经元胞自动机在污染等级上与之相当，在铅浓度上于 %(pb)d/%(n)d 次划分误差更低。"),
     "fig14.a": ("Median ratio of two measured values in a zone: nearest pair close to any pair (adjusted p %(plo).2f–%(phi).2f)",
                 "同分区内两个实测值相差倍数的中位数：最近两个位置与任意两个位置相近（校正后 p 为 %(plo).2f–%(phi).2f）"),
     "fig14.a.sub": ("Ratio: larger value divided by the smaller. n: %(nn)d nearest pairs (median spacing %(sp)d m), %(na)s pairs of any two locations in the same zone. "
@@ -197,10 +197,10 @@ TEXT_CHAIN = {
 
     # ---- figure 16: steps 5-6 and the random forest
     "fig16.title": ("Fig. 16  Limits set by the model and by the fill material", "图 16　模型结构与填土垂向异质性对平面预测的限制"),
-    "fig16.finding": ("Three methods of different kinds reach similar error reduction for the contamination level (zone median %(z).2f, random forest %(rf).2f, "
+    "fig16.finding": ("Three methods of different kinds reach similar error reduction for the contamination level (zone baseline %(z).2f, random forest %(rf).2f, "
                       "neural cellular automaton %(n).2f), and %(k)d alternative settings of the neural CA give %(lo).2f–%(hi).2f; between exploratory holes lies "
                       "%(a)d%% of the sample variance for arsenic and %(olo)d%%–%(ohi)d%% for lead, benzo(a)pyrene and petroleum hydrocarbons (estimate from %(h)d holes).",
-                      "三种不同范式的方法在全深度污染等级上的误差降低比例相近（分区中位数 %(z).2f，随机森林 %(rf).2f，神经元胞自动机 %(n).2f），"
+                      "三种不同范式的方法在全深度污染等级上的误差降低比例相近（分区基线 %(z).2f，随机森林 %(rf).2f，神经元胞自动机 %(n).2f），"
                       "神经元胞自动机另测 %(k)d 组超参数设置为 %(lo).2f–%(hi).2f；样品对数浓度方差中位于勘探孔之间的部分，砷占 %(a)d%%，铅、苯并(a)芘、石油烃占 %(olo)d%%–%(ohi)d%%"
                       "（由 %(h)d 个勘探孔估计）。"),
     "fig16.a": ("Information used for one cell: the random forest has no neighbour exchange and no measured values as input",
@@ -213,8 +213,8 @@ TEXT_CHAIN = {
     "fig16.row.fit": ("Sampled locations that\nset the rule", "确定规则所用的\n取样位置"),
     "fig16.zone_only": ("Zone + 3 source layers", "分区 + 3 个污染源层"),
     "fig16.all_layers": ("All %(l)d layers (%(c)d input channels)", "全部 %(l)d 个图层（%(c)d 个输入通道）"),
-    "fig16.fit.rule_ca": ("None fitted; the training and validation locations (%(lo)d–%(hi)d) supply the zone medians and measured values",
-                          "无需拟合参数；训练集与验证集位置（%(lo)d–%(hi)d 个）提供分区中位数与实测值"),
+    "fig16.fit.rule_ca": ("None fitted; the training and validation locations (%(lo)d–%(hi)d) supply the zone baselines and measured values",
+                          "无需拟合参数；训练集与验证集位置（%(lo)d–%(hi)d 个）提供分区基线与实测值"),
     "fig16.fit.nca": ("%(f1)d–%(f2)d training locations; %(v)s validation locations decide when training stops",
                       "训练集 %(f1)d–%(f2)d 个位置；验证集 %(v)s 个位置用于早停"),
     "fig16.fit.rf": ("%(lo)d–%(hi)d training and validation locations together", "合并训练集与验证集共 %(lo)d–%(hi)d 个位置"),
@@ -289,8 +289,8 @@ TEXT_CHAIN = {
                     "图 17　四种方法的洁净覆盖层面积、折外召回率与空间分布"),
     "fig17.finding": ("Across the 15 cross-validation splits with out-of-fold thresholds, 100%% target recall requires %(lo)d%%–%(hi)d%% of the soil; "
                       "at 90%% target recall under definition 1, mean cover areas span %(a).2f–%(b).2f ha of %(tot).2f ha with overlapping split ranges "
-                      "(neural CA %(nca_m).2f ha, range %(nca_lo).2f–%(nca_hi).2f ha; zone median %(z_m).2f ha, median %(z_med).2f ha).",
-                      "在 15 次交叉验证划分的折外标定阈值下，100%% 目标召回率需覆盖 %(lo)d%%–%(hi)d%% 的土体；按定义一在 90%% 目标召回率下，四种方法的平均覆盖面积为 %(a).2f–%(b).2f 公顷（全场土体 %(tot).2f 公顷），各次划分的范围彼此重叠（神经元胞自动机均值 %(nca_m).2f 公顷，范围 %(nca_lo).2f–%(nca_hi).2f；分区中位数均值 %(z_m).2f、中位数 %(z_med).2f 公顷）。"),
+                      "(neural CA %(nca_m).2f ha, range %(nca_lo).2f–%(nca_hi).2f ha; zone baseline %(z_m).2f ha, median %(z_med).2f ha).",
+                      "在 15 次交叉验证划分的折外标定阈值下，100%% 目标召回率需覆盖 %(lo)d%%–%(hi)d%% 的土体；按定义一在 90%% 目标召回率下，四种方法的平均覆盖面积为 %(a).2f–%(b).2f 公顷（全场土体 %(tot).2f 公顷），各次划分的范围彼此重叠（神经元胞自动机均值 %(nca_m).2f 公顷，范围 %(nca_lo).2f–%(nca_hi).2f；分区基线均值 %(z_m).2f、中位数 %(z_med).2f 公顷）。"),
     "fig17.a": ("Definition 1, park screening criteria (arsenic, lead or benzo(a)pyrene): mean cover area against out-of-fold recall",
                 "定义一，公园用地筛选值（砷、铅或苯并(a)芘）：平均覆盖面积与折外召回率"),
     "fig17.b": ("Definition 2, park screening criteria or asbestos detected: %(lo)d%%–%(hi)d%% mean soil cover at 90%% target recall",
@@ -321,8 +321,8 @@ TEXT_CHAIN = {
     "fig17.prov3": ("Cover specification: %(mm)d mm imported clean soil, %(m3)d m³ per 5 m cell; covering all 6,828 soil cells requires %(all)s m³ (17.07 ha).",
                     "覆盖规格：铺设 %(mm)d mm 洁净覆盖土，每个 5 m 网格单元 %(m3)d m³；全场 6,828 个土体元胞满铺共需 %(all)s m³（17.07 公顷）。"),
     "fig17.vol90": ("Mean cover volume across 15 splits at 90%% target recall (definition 1): neural CA %(nca)s m³ (%(nlo)s–%(nhi)s m³), rule-based CA %(rule)s m³, "
-                    "zone median %(zone)s m³ (median %(zmed)s m³), random forest %(rf)s m³; below 1.0 m, mean delineated areas at 90%% target recall range from %(dlo).2f to %(dhi).2f ha across methods, pairing deep cut-free grading within mapped infill with shallow-sampled cover allocation.",
-                    "定义一、90%% 目标召回率下的 15 次划分平均覆盖土体积：神经元胞自动机 %(nca)s m³（范围 %(nlo)s–%(nhi)s m³）、规则型 %(rule)s m³、分区中位数 %(zone)s m³（中位数 %(zmed)s m³）、随机森林 %(rf)s m³；在 1.0 m 以下深部填土层，四种方法在 90%% 目标召回率下划定的平均面积为 %(dlo).2f–%(dhi).2f 公顷，对应“深部回填区免深挖竖向比选 + 浅层取样配置覆土”的分层策略。"),
+                    "zone baseline %(zone)s m³ (median %(zmed)s m³), random forest %(rf)s m³; below 1.0 m, mean delineated areas at 90%% target recall range from %(dlo).2f to %(dhi).2f ha across methods, pairing deep cut-free grading within mapped infill with shallow-sampled cover allocation.",
+                    "定义一、90%% 目标召回率下的 15 次划分平均覆盖土体积：神经元胞自动机 %(nca)s m³（范围 %(nlo)s–%(nhi)s m³）、规则型 %(rule)s m³、分区基线 %(zone)s m³（中位数 %(zmed)s m³）、随机森林 %(rf)s m³；在 1.0 m 以下深部填土层，四种方法在 90%% 目标召回率下划定的平均面积为 %(dlo).2f–%(dhi).2f 公顷，对应“深部回填区免深挖竖向比选 + 浅层取样配置覆土”的分层策略。"),
     "fig17.ab.need": ("Measured exceedance locations: %(need)d of %(n)d sampled locations.",
                       "实测超标位置：%(n)d 个取样位置中 %(need)d 个。"),
     "fig17.ab.need.park_asb": ("Measured exceedance or asbestos detected: %(need)d of %(n)d sampled locations.",

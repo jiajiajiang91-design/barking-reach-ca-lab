@@ -11,7 +11,7 @@ Reproducible data pipeline, complete experimental figures (Figures 1–18), mode
 | Resource | Link | Description |
 |---|---|---|
 | **Interactive Cellular Automata Lab (Google Colab)** | **[▶ Open in Google Colab](https://colab.research.google.com/github/jiajiajiang91-design/barking-reach-ca-lab/blob/main/Barking_Reach_CA_Lab_Colab.ipynb)** | Run Cell 1 (~5 s) to launch the interactive web application in Colab or a full-screen browser tab with zero local setup |
-| **Formatted Abstract Submission (4-page PDF)** | [`00_写作/CDRF2027_Abstract_Barking_Reach.pdf`](00_写作/CDRF2027_Abstract_Barking_Reach.pdf) | Title, 457-word abstract (596 total PDF words), keywords, references, and the three clean submission figures |
+| **Formatted Abstract Submission (4-page PDF)** | [`00_写作/CDRF2027_Abstract_Barking_Reach.pdf`](00_写作/CDRF2027_Abstract_Barking_Reach.pdf) | Title, 458-word abstract (598 total PDF words), keywords, references, and the three clean submission figures |
 | **Abstract & Figure Captions (Markdown)** | [`00_写作/Abstract_CDRF2027.md`](00_写作/Abstract_CDRF2027.md) | Plain-text English abstract, figure captions, and bibliography |
 | **Core RD-NCA & Baselines Implementation** | [`10_训练与对比/scripts/mlcommon.py`](10_训练与对比/scripts/mlcommon.py) | Self-contained NumPy implementation of the 732-parameter Reaction-Diffusion NCA (zero-flux graph Laplacian, directional gradients, BPTT, AdamW), rule-based CA, random forest, and zone baselines |
 | **SHA-256 Reproducibility Checksums** | [`12_复跑与校验/SHA256SUMS.txt`](12_复跑与校验/SHA256SUMS.txt) | Cryptographic hashes verifying all 373 reproducible tables, logs, and scripts |

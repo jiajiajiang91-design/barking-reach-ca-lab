@@ -321,7 +321,7 @@
   function drawRule(map, k) { map.draw(i => colourOf(st.outcome, ruleVal(i, k)), { dots: dotsOf(trace.locs), sel: st.sel }); }
   function drawNca(map, k) { map.draw(i => colourOf(st.outcome, ncaVal(i, k)), { dots: dotsOf(trace.locs), sel: st.sel }); }
   function ruleNote(k) {
-    if (k === 0) return "第 0 步：按所在分区中位数与三项历史污染源图层赋初始先验值，取样位置载入实测值。";
+    if (k === 0) return "第 0 步：按所在分区基线与三项历史污染源图层赋初始先验值，取样位置载入实测值。";
     if (k > trace.ruleSteps) return `共 ${trace.ruleSteps} 步八邻域扩散，已达稳态。`;
     let m = 0;
     for (let i = 0; i < N; i++) m += Math.abs(ruleVal(i, k) - ruleVal(i, k - 1));
@@ -490,7 +490,7 @@
       const items = OUT7.map(o => ({ label: TN[o], v: skillOf(sm, "rule_ca", o), color: MC.rule_ca }));
       const better = items.filter(x => x.v > 0).length;
       fillSide(this.side, [
-        h("section", null, h("h2", null, "规则型元胞自动机"), h("p", null, "不设可训练参数：第 0 步由所在分区中位数叠加三项记录污染源图层（回填范围、燃油设施、1992 年图 2–4 m 开挖范围）构成初始先验场，取样位置置为实测值；随后在同分区八邻域内经 24 步扩散平滑收敛。")),
+        h("section", null, h("h2", null, "规则型元胞自动机"), h("p", null, "不设可训练参数：第 0 步由所在分区基线叠加三项记录污染源图层（回填范围、燃油设施、1992 年图 2–4 m 开挖范围）构成初始先验场，取样位置置为实测值；随后在同分区八邻域内经 24 步扩散平滑收敛。")),
         h("section", null, this.player.el, field("显示的指标", outcomeSelect())),
         h("section", null, legendMaps(true))],
         [h("section", null, h("h3", null, "5 折交叉验证：技能得分（误差降低比例）"), hbars(items, { width: 400, labelW: 130 }),
@@ -687,7 +687,7 @@
           src.reference ? h("p", { class: "small" }, src.sameSplits === false ? "竖线：论文主设置的结果（划分与本次不同）。" : "竖线：论文主设置在同一批划分上的结果。") : null),
         h("div", { style: "max-width:26rem" },
           a && b ? h("div", { class: "pair" }, h("div", null, h("div", { class: "t" }, "神经元胞自动机误差低于规则型元胞自动机"), h("div", { class: "n" }, `${a.splits_where_method_is_better} / ${a.splits} 次划分`)),
-            h("div", null, h("div", { class: "t" }, "神经元胞自动机误差低于分区中位数"), h("div", { class: "n" }, `${b.splits_where_method_is_better} / ${b.splits} 次划分`))) : null,
+            h("div", null, h("div", { class: "t" }, "神经元胞自动机误差低于分区基线"), h("div", { class: "n" }, `${b.splits_where_method_is_better} / ${b.splits} 次划分`))) : null,
           h("p", { class: "small" }, `${src.name}；${n} 次划分的平均。技能得分（误差降低比例）= 1 − 误差 ÷ 基准的误差。误差：浓度为 log10 单位的平均绝对误差，二值指标为 Brier 分数，污染等级为两项 Brier 分数之和。基准：非测试位置的中位数或比例。`),
           h("button", { class: "ghost", onclick: () => exportRun(src) }, "导出为单个文件"))));
     },
@@ -860,7 +860,7 @@
       host.replaceChildren(h("h2", null, "运行记录"), h("p", { class: "muted" }, "每次运行自动记录设置、随机种子和结果（lab/runs）。勾选记录，与论文主设置并排比较。表中数值为污染等级的误差降低比例（越高越好）。"));
       if (!runs.length) { host.append(h("p", null, "尚无记录。")); return; }
       const chosen = new Set(), cmp = h("div");
-      host.append(h("div", { class: "scroll", style: "max-height:45vh" }, h("table", { class: "t" }, h("thead", null, h("tr", null, ["", "时间", "名称", "与主设置的差别", "划分", "神经元胞自动机", "分区中位数", "随机森林", "规则型元胞自动机", "用时"].map((x, q) => h("th", { class: q < 5 ? "l" : null }, x)))),
+      host.append(h("div", { class: "scroll", style: "max-height:45vh" }, h("table", { class: "t" }, h("thead", null, h("tr", null, ["", "时间", "名称", "与主设置的差别", "划分", "神经元胞自动机", "分区基线", "随机森林", "规则型元胞自动机", "用时"].map((x, q) => h("th", { class: q < 5 ? "l" : null }, x)))),
         h("tbody", null, runs.map(r => h("tr", null, h("td", null, h("input", { type: "checkbox", onchange: e => { e.target.checked ? chosen.add(r.run) : chosen.delete(r.run); compare(); } })),
           h("td", { class: "l" }, String(r.time).replace("T", " ").slice(0, 16)), h("td", { class: "l" }, r.name || "—"), h("td", { class: "l", style: "white-space:normal;max-width:22rem" }, r.differences),
           h("td", { class: "l" }, r.scheme === "random" ? `随机 ${r.repeats} 轮` : "分块"), ...["nca", "zone", "rf", "rule_ca"].map(m => h("td", null, f2(r["level_skill_" + m]))), h("td", null, Math.round(r.seconds) + " 秒")))))), cmp);

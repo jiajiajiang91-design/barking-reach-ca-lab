@@ -6,7 +6,7 @@ Numbers are never written here: every %d and %s is filled by the figure script f
 TEXT_TRAIN = {
     # ---- the methods: one name each, in every figure
     "m.site": ("Baseline", "基准"),
-    "m.zone": ("Zone median", "分区中位数"),
+    "m.zone": ("Zone baseline", "分区基线"),
     "m.rule_ca": ("Rule-based CA", "规则型元胞自动机"),
     "m.rf": ("Random forest", "随机森林"),
     "m.nca": ("Neural CA", "神经元胞自动机"),
@@ -34,8 +34,8 @@ TEXT_TRAIN = {
     "fig09.fit": ("Training (%d): used to\nadjust the model", "训练集（%d）：用于\n拟合模型"),
     "fig09.val": ("Validation (%d): decides\nwhen training stops", "验证集（%d）：用于确定\n停止训练的迭代"),
     "fig09.test": ("Test (%d): withheld,\nthen predicted and scored", "测试集（%d）：不参与训练，\n用于盲测与评分"),
-    "fig09.b.note": ("%d = %d + %d + %d. 20 splits: random 5-fold repeated 3 times and 5 spatial-block folds; in each round every location is in the test set once. The baseline, the zone median, the rule-based CA and the random forest need no validation set and use the training and validation locations together.",
-                    "%d = %d + %d + %d。共 20 次划分：随机 5 折重复 3 次，空间分块 5 折 1 次；每轮中各位置作为测试集一次。基准、分区中位数、规则型元胞自动机和随机森林不需要验证集，合并使用训练集与验证集位置。"),
+    "fig09.b.note": ("%d = %d + %d + %d. 20 splits: random 5-fold repeated 3 times and 5 spatial-block folds; in each round every location is in the test set once. The baseline, the zone baseline, the rule-based CA and the random forest need no validation set and use the training and validation locations together.",
+                    "%d = %d + %d + %d。共 20 次划分：随机 5 折重复 3 次，空间分块 5 折 1 次；每轮中各位置作为测试集一次。基准、分区基线、规则型元胞自动机和随机森林不需要验证集，合并使用训练集与验证集位置。"),
     "fig09.outcomes": ("Predicted at each location (highest value of its Made Ground samples): %d concentrations (log10) of arsenic, lead, total cyanide, "
                       "benzo(a)pyrene and petroleum hydrocarbons; %d binary variables: asbestos detected, contamination level medium or high, level high.",
                       "各位置的预测目标（取该位置填土样品的最高值）：砷、铅、总氰化物、苯并(a)芘、石油烃 %d 项浓度（取 log10）；"
@@ -144,16 +144,16 @@ TEXT_TRAIN = {
     "fig11.title": ("Fig. 11  5-fold cross-validation: performance of the four methods at the test locations", "图 11　5 折交叉验证：四种方法在测试集位置上的预测表现"),
     "fig11.finding": ("With recorded-source priors and site layers, both cellular automata and the random forest improve on the baseline: the neural CA has lower error than "
                       "the random forest on contamination level in %d and than the rule-based CA on lead in %d of %d splits (level error reduction: neural CA %s, rule-based CA %s, "
-                      "zone median %s, random forest %s). The neural CA separates locations at level medium or high (AUC %.2f) and partially orders concentrations (Spearman ρ %.2f–%.2f).",
+                      "zone baseline %s, random forest %s). The neural CA separates locations at level medium or high (AUC %.2f) and partially orders concentrations (Spearman ρ %.2f–%.2f).",
                       "结合场地图层与历史污染源先验后，两种元胞自动机与随机森林在主要指标上均优于基准：神经元胞自动机在污染等级上于 %d 次划分误差低于随机森林、在铅浓度上于 %d 次划分低于规则型元胞自动机（共 %d 次；"
-                      "污染等级误差降低比例依次为神经元胞自动机 %s、规则型 %s、分区中位数 %s、随机森林 %s）。神经元胞自动机可区分中或高等级位置（AUC %.2f），浓度秩次部分一致（Spearman ρ %.2f–%.2f）。"),
+                      "污染等级误差降低比例依次为神经元胞自动机 %s、规则型 %s、分区基线 %s、随机森林 %s）。神经元胞自动机可区分中或高等级位置（AUC %.2f），浓度秩次部分一致（Spearman ρ %.2f–%.2f）。"),
     "fig11.a": ("Error reduction of the four methods at the test locations: rule-based CA above the baseline on %d of 7 indicators; both CAs lead on level",
                 "四种方法在测试集位置上的误差降低比例：规则型元胞自动机 %d/7 项指标优于基准，两类元胞自动机在污染等级上表现领先"),
     "fig11.wins": ("Splits (of %d) in which the\nneural CA has the lower error than", "神经元胞自动机误差更低的\n划分次数（共 %d 次），对比"),
     "fig11.a.note": ("Marker: mean of %d random splits; line: lowest to highest split (rule-based CA split values range from %s to %s). "
-                     "Error: mean absolute error in log10 units (concentrations), Brier score (asbestos), ranked probability score (contamination level). Total cyanide is the exception: the zone median has the lower error than the neural CA in %d of %d splits.",
+                     "Error: mean absolute error in log10 units (concentrations), Brier score (asbestos), ranked probability score (contamination level). Total cyanide is the exception: the zone baseline has the lower error than the neural CA in %d of %d splits.",
                      "标记：%d 次随机划分的平均；横线：最低到最高的一次划分（规则型元胞自动机单次划分范围为 %s 到 %s）。"
-                     "误差：浓度用 log10 单位的平均绝对误差，石棉用 Brier 分数，污染等级用分级概率评分（RPS）。总氰化物例外：%d 次划分（共 %d 次）中分区中位数的误差低于神经元胞自动机。"),
+                     "误差：浓度用 log10 单位的平均绝对误差，石棉用 Brier 分数，污染等级用分级概率评分（RPS）。总氰化物例外：%d 次划分（共 %d 次）中分区基线的误差低于神经元胞自动机。"),
     "fig11.b": ("Neural CA, predicted against measured at the test locations: partial agreement in rank (ρ %.2f–%.2f)",
                 "神经元胞自动机在测试集位置上的预测值与实测值：秩次部分一致（ρ %.2f–%.2f）"),
     "fig11.b.sub": ("One round of 5 splits, each location in the test set once (n = %d). Filled: detected; open: below the detection limit (drawn at the limit); line: predicted = measured. "
@@ -168,16 +168,16 @@ TEXT_TRAIN = {
     "fig11.c.x": ("Predicted probability", "预测概率"),
     "fig11.c.y": ("Share measured as yes", "实测为“是”的比例"),
     "fig11.auc": ("AUC (mean of %d splits)", "AUC（%d 次划分的平均）"),
-    "fig11.auc.note": ("AUC: probability that a positive location receives a higher score than a negative one (0.5 = chance). Pooled across all 133 locations per round (level medium or high): neural CA %.2f, rule-based CA %.2f, zone median %.2f, random forest %.2f.",
-                       "AUC：实测为“是”的位置获得更高预测概率的比例（0.5 为随机）。按每轮全部 133 个位置合并计算（中或高等级）：神经元胞自动机 %.2f，规则型 %.2f，分区中位数 %.2f，随机森林 %.2f。"),
+    "fig11.auc.note": ("AUC: probability that a positive location receives a higher score than a negative one (0.5 = chance). Pooled across all 133 locations per round (level medium or high): neural CA %.2f, rule-based CA %.2f, zone baseline %.2f, random forest %.2f.",
+                       "AUC：实测为“是”的位置获得更高预测概率的比例（0.5 为随机）。按每轮全部 133 个位置合并计算（中或高等级）：神经元胞自动机 %.2f，规则型 %.2f，分区基线 %.2f，随机森林 %.2f。"),
 
     # ---- figure 12
     "fig12.title": ("Fig. 12  Site-wide maps of the four methods and basis of the neural cellular automaton's predictions", "图 12　四种方法的全场预测分布图及神经元胞自动机的预测依据"),
-    "fig12.finding": ("The four methods place the highest probability of level medium or high in the infilled land of Dagenham Breach. The zone median and the neural cellular automaton (neural CA) "
+    "fig12.finding": ("The four methods place the highest probability of level medium or high in the infilled land of Dagenham Breach. The zone baseline and the neural cellular automaton (neural CA) "
                       "differ most in the %d cells of that zone outside the infilled land (%.2f against %.2f; all %d sampled locations there are at level low). "
                       "Without layers, measured values alone give %s level error reduction; once layers are supplied, layers-only and the full model coincide (difference at most %.2f). "
                       "Infilled land and zone dominate; the other %d layers change the error by at most %.3f.",
-                      "四种方法都在 Dagenham Breach 的回填范围给出最高的中或高等级概率。分区中位数与神经元胞自动机差别最大的是该分区回填范围以外的 %d 个元胞"
+                      "四种方法都在 Dagenham Breach 的回填范围给出最高的中或高等级概率。分区基线与神经元胞自动机差别最大的是该分区回填范围以外的 %d 个元胞"
                       "（%.2f 对 %.2f；该处 %d 个取样位置实测全为低）。不输入图层时仅凭实测值可降低污染等级误差 %s；输入图层后，“仅图层”与完整模型重合（差别不超过 %.2f）。"
                       "模型主要依靠回填范围和分区，其余 %d 个图层对误差的影响不超过 %.3f。"),
     "fig12.a": ("Probability of level medium or high (trained on all %d sampled locations): highest in the infilled land of Dagenham Breach (%.2f–%.2f)",
@@ -187,14 +187,14 @@ TEXT_TRAIN = {
     "fig12.p": ("Probability of level medium or high", "中或高等级的预测概率"),
     "fig12.k.high": ("Measured level medium or high", "实测等级为中或高"),
     "fig12.k.low": ("Measured level low", "实测等级为低"),
-    "fig12.b": ("Difference in probability, neural CA minus zone median: largest in Dagenham Breach outside the infilled land",
-                "神经元胞自动机与分区中位数的预测概率之差：Dagenham Breach 回填范围以外差别最大"),
+    "fig12.b": ("Difference in probability, neural CA minus zone baseline: largest in Dagenham Breach outside the infilled land",
+                "神经元胞自动机与分区基线的预测概率之差：Dagenham Breach 回填范围以外差别最大"),
     "fig12.b.bar": ("Difference in probability\n(sampled cells left blank)", "预测概率之差\n（取样位置所在的元胞留白）"),
-    "fig12.b.note": ("In these %d unsampled cells the zone median gives %.2f and the neural CA %.2f; the %d sampled locations there are all at level low "
+    "fig12.b.note": ("In these %d unsampled cells the zone baseline gives %.2f and the neural CA %.2f; the %d sampled locations there are all at level low "
                      "and lie near the mapped infill boundary. "
-                     "The zone median assigns %.2f across the whole zone; the neural CA gives %.2f inside the infilled land.",
-                     "这 %d 个未取样元胞中，分区中位数给出 %.2f，神经元胞自动机给出 %.2f；该处 %d 个取样位置实测全为低，均邻近回填边界。"
-                     "分区中位数对全区赋同一概率（%.2f）；神经元胞自动机在回填范围内给出 %.2f。"),
+                     "The zone baseline assigns %.2f across the whole zone; the neural CA gives %.2f inside the infilled land.",
+                     "这 %d 个未取样元胞中，分区基线给出 %.2f，神经元胞自动机给出 %.2f；该处 %d 个取样位置实测全为低，均邻近回填边界。"
+                     "分区基线对全区赋同一概率（%.2f）；神经元胞自动机在回填范围内给出 %.2f。"),
     "fig12.c": ("Error reduction by input: site layers supply the main gain and match the combined input",
                 "不同输入源的误差降低比例：\n场地图层提供主要增益，与完整输入表现一致"),
     "fig12.c.both": ("Layers and measured values", "图层 + 实测值"),
@@ -238,8 +238,8 @@ TEXT_TRAIN = {
     "fig18.b.h2": ("Below 1.0 m\n(n = 69)", "深层 >1.0 m\n（n = 69）"),
     "fig18.b.h3": ("All depths\n(n = 133)", "全深度最大值\n（n = 133）"),
     "fig18.b.note": ("Only %d locations have samples in both depth intervals, so spatial coverage differs between 0–1.0 m and below 1.0 m. "
-                     "Along the %d unsampled Dagenham Breach margin cells outside mapped infill, mean predicted exceedance probability is %.2f under the zone median versus %.2f under the neural CA.",
-                     "仅 %d 个取样位置在两个深度层均有样品，故浅层与深层的空间覆盖不完全重合。在 Dagenham Breach 回填范围外的 %d 个未取样边缘元胞上，分区中位数与神经元胞自动机预测的全深度平均超标概率分别为 %.2f 与 %.2f。"),
+                     "Along the %d unsampled Dagenham Breach margin cells outside mapped infill, mean predicted exceedance probability is %.2f under the zone baseline versus %.2f under the neural CA.",
+                     "仅 %d 个取样位置在两个深度层均有样品，故浅层与深层的空间覆盖不完全重合。在 Dagenham Breach 回填范围外的 %d 个未取样边缘元胞上，分区基线与神经元胞自动机预测的全深度平均超标概率分别为 %.2f 与 %.2f。"),
     "fig18.c": ("Pooled area under the receiver operating characteristic curve (ROC-AUC): random cross-validation (CV) vs 100 m spatial-block CV",
                 "三个深度层下四种方法的受试者工作特征曲线下面积（ROC-AUC）：分层随机交叉验证对比 100 m 空间分块 5 折验证"),
     "fig18.c.rand": ("Stratified random CV (15 splits, pooled)", "分层随机交叉验证（15 次划分合并）"),
