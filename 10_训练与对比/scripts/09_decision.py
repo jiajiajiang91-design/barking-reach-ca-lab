@@ -2,8 +2,8 @@
 
 Methodological contract (eliminating cross-model threshold-to-refit mismatch):
   - For each 5-fold repeat `r` and held-out test fold `k` (15 random splits total):
-    1. The probability threshold `tau_{r,k}(c)` for target recall `c in {1.0, 0.9, 0.8}` is calibrated STRICTLY on the
-       out-of-fold test predictions of the OTHER 4 folds `{j != k}` in repeat `r` (zero test-set leakage).
+    1. The probability threshold `tau_{r,k}(c)` for target recall `c in {1.0, 0.9, 0.8}` is calibrated on the
+       out-of-fold test predictions of the OTHER 4 folds `{j != k}` in repeat `r`.
     2. Out-of-fold recall and false-positive rate on test locations are evaluated on fold `k` using `(p_te^{(r,k)} >= tau_{r,k}(c))`.
     3. Whole-site soil cover area and volume (`PER_CELL_M3 = 15.0 m3` for 600 mm clean cover over 25 m2) are evaluated on THAT
        SAME SPLIT'S OWN FITTED MODEL `M_{r,k}` (`pm_un^{(r,k)} >= tau_{r,k}(c)`, plus observed exceedances at measured cells),
@@ -15,6 +15,7 @@ Methodological contract (eliminating cross-model threshold-to-refit mismatch):
 import os
 import sys
 import warnings
+from decimal import Decimal, ROUND_HALF_UP
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mlcommon import (Site, CFG, DATA, CHECKS, MODELS, TARGETS, NC, HORIZONS, Log, load_model, predict_nca,
                       predict_site, predict_zone, predict_zone_infill, predict_voronoi_1nn, predict_rule_ca, write_csv)
@@ -64,12 +65,16 @@ def need_series(t_df, definition):
     return pd.Series(val, index=t_df.cell_id)
 
 
+def ha_from_cells(n_cells_num, denom_splits=1):
+    return float((Decimal(int(round(n_cells_num))) / Decimal(400 * denom_splits)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+
+
 def build_fold_maps(horizon):
-    """Returns dict[method] -> float32 array of shape (15, n_cells, 2) holding r6-rounded (lev_ge_medium, asb_detected) whole-site predictions."""
+    """Returns dict[method] -> float64 array of shape (15, n_cells, 2) holding r6-rounded (lev_ge_medium, asb_detected) whole-site predictions."""
     s = Site(horizon)
     splits = sorted([sp for sp in s.splits() if sp["scheme"] == "random"], key=lambda x: (x["repeat"], x["fold"]))
     n_x = s.X.shape[1]
-    out = {m: np.zeros((len(splits), s.n, 2), dtype=np.float32) for m in METHODS}
+    out = {m: np.zeros((len(splits), s.n, 2), dtype=np.float64) for m in METHODS}
     pref = "" if horizon == "all_depths" else (horizon + "_")
 
     for idx_s, sp in enumerate(splits):
@@ -109,8 +114,8 @@ def build_fold_maps(horizon):
         for m, arr in raw_map.items():
             c0 = np.where(np.isfinite(arr[:, 0]), arr[:, 0], sv[JM])
             c1 = np.where(np.isfinite(arr[:, 1]), arr[:, 1], sv[JA])
-            out[m][idx_s, :, 0] = r6_vec(c0).astype(np.float32)
-            out[m][idx_s, :, 1] = r6_vec(c1).astype(np.float32)
+            out[m][idx_s, :, 0] = r6_vec(c0)
+            out[m][idx_s, :, 1] = r6_vec(c1)
     return s, splits, out
 
 
@@ -152,8 +157,11 @@ def eval_method_oof_paired(d_m, need_loc, fold_maps_m, un_mask, need_samp_count,
 
     treat_all = np.concatenate(treats)
     cells_per_split = [int((rec[4] >= tau_f).sum()) + need_samp_count for rec, tau_f in zip(fold_records, taus)]
-    cells_mean = float(np.mean(cells_per_split))
+    cells_sum = int(sum(cells_per_split))
+    n_sp = len(cells_per_split)
+    cells_mean = cells_sum / float(n_sp)
     cells_int = int(round(cells_mean))
+    med_cells = float(np.median(cells_per_split))
     return dict(
         definition=definition,
         method=method,
@@ -166,10 +174,12 @@ def eval_method_oof_paired(d_m, need_loc, fold_maps_m, un_mask, need_samp_count,
         share_treated_without_need=round(float(treat_all[y_all == 0].mean()), 3) if (y_all == 0).any() else np.nan,
         share_of_locations_treated=round(float(treat_all.mean()), 3),
         site_cells_treated=cells_int,
-        site_ha_treated=round(cells_mean * CELL_HA, 2),
-        site_ha_median=round(float(np.median(cells_per_split)) * CELL_HA, 2),
-        site_ha_min=round(float(np.min(cells_per_split)) * CELL_HA, 2),
-        site_ha_max=round(float(np.max(cells_per_split)) * CELL_HA, 2),
+        site_ha_treated=float((Decimal(cells_sum) / Decimal(400 * n_sp)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)),
+        site_ha_median=float((Decimal(str(med_cells)) / Decimal(400)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)),
+        site_ha_min=ha_from_cells(min(cells_per_split)),
+        site_ha_max=ha_from_cells(max(cells_per_split)),
+        min_m3=int(min(cells_per_split) * int(PER_CELL_M3)),
+        max_m3=int(max(cells_per_split) * int(PER_CELL_M3)),
         site_share_of_soil=round(cells_mean / n_soil, 3),
         cover_soil_m3=int(round(cells_mean * PER_CELL_M3)),
     )
@@ -219,13 +229,14 @@ for h in HORIZONS:
                     ))
 
         blanket_ha = round(n_soil * CELL_HA, 2)
+        blanket_m3 = int(n_soil * PER_CELL_M3)
         blanket = dict(
             definition=definition, method="cover every soil cell", catch_at_least=1.0, cut_off=0.0,
             test_predictions=3 * n_valid_loc, need_treatment=3 * n_pos_loc,
             share_caught=1.0, missed=0, share_treated_without_need=1.0, share_of_locations_treated=1.0,
             site_cells_treated=n_soil, site_ha_treated=blanket_ha, site_ha_median=blanket_ha,
-            site_ha_min=blanket_ha, site_ha_max=blanket_ha, site_share_of_soil=1.0,
-            cover_soil_m3=int(n_soil * PER_CELL_M3),
+            site_ha_min=blanket_ha, site_ha_max=blanket_ha, min_m3=blanket_m3, max_m3=blanket_m3,
+            site_share_of_soil=1.0, cover_soil_m3=blanket_m3,
         )
         all_horizon_rows.append(dict(horizon=h, calibration="oof_fold_paired", **blanket))
 
@@ -239,7 +250,7 @@ DF_AUDIT = pd.DataFrame(leak_audit_rows)
 write_csv(DF_AUDIT, "09_decision_leakage_audit.csv", CHECKS)
 
 for h in HORIZONS:
-    say("\n--- Fold-paired leak-free OOF remediation cover summary: horizon = %s ---" % h)
+    say("\n--- Fold-paired OOF remediation cover summary: horizon = %s ---" % h)
     say(DF_H[DF_H.horizon == h].drop(columns=["horizon", "calibration"]).to_string(index=False))
 
 say("\n--- Fold-paired OOF vs post-hoc test-set threshold audit (`all_depths`) ---")

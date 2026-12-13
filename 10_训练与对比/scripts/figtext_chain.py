@@ -299,8 +299,8 @@ TEXT_CHAIN = {
                    "%(n)d 个取样位置中 %(need)d 个为实测超标位置"),
     "fig17.ab.note": ("Evaluated across the 15 random cross-validation splits (%(r)d rounds × 5 folds, %(tp)d test predictions). In each split, thresholds for 100%%, 90%% "
                       "and 80%% target recall are calibrated on the other four folds, scored on the held-out fold (horizontal axis), and applied "
-                      "to that split's site-wide prediction map (vertical axis: marker = 15-split mean area; vertical bar at 90%% = lowest to highest split).",
-                      "由 15 次随机交叉验证划分评估（%(r)d 轮 × 5 折，共 %(tp)d 个测试集预测）。每次划分在同轮其余 4 折上标定 100%%、90%%、80%% 目标召回率的分类阈值，在测试折上计算召回率（横轴），并用于该次划分的全场预测图统计覆盖面积（纵轴：标记为 15 次划分的平均面积；90%% 处竖线为最低至最高一次划分）。"),
+                      "to that split's site-wide prediction map (vertical axis: marker = 15-split mean area; vertical bar at 90%% = lowest to highest split). In (b), the 90%% and 100%% targets coincide for the zone baseline.",
+                      "由 15 次随机交叉验证划分评估（%(r)d 轮 × 5 折，共 %(tp)d 个测试集预测）。每次划分在同轮其余 4 折上标定 100%%、90%%、80%% 目标召回率的分类阈值，在测试折上计算召回率（横轴），并用于该次划分的全场预测图统计覆盖面积（纵轴：标记为 15 次划分的平均面积；90%% 处竖线为最低至最高一次划分）。在 (b) 中，分区基线在 90%% 与 100%% 目标下的结果重合。"),
     "fig17.x": ("Out-of-fold recall of measured exceedance locations",
                 "实测超标位置的折外召回率"),
     "fig17.y": ("Mean clean-cover area across 15 splits (ha)", "15 次划分的平均洁净覆盖面积（公顷）"),
@@ -316,13 +316,13 @@ TEXT_CHAIN = {
     "fig17.prov1": ("Measured exceedance locations: definition 1 = sampled locations where arsenic, lead or benzo(a)pyrene reaches or exceeds "
                     "public-park Category 4 Screening Levels (30 of 133 locations whole-column; 10 of 91 within 0–1.0 m; 24 of 69 below 1.0 m); definition 2 adds trace asbestos (78 of 133).",
                     "实测超标位置：定义一为砷、铅或苯并(a)芘达到或超过公共开放空间 C4SL 筛选值的位置（全深度 30/133 个；浅层 0–1.0 m 为 10/91 个；深层 >1.0 m 为 24/69 个）；定义二叠加上检出石棉的位置（全深度 78/133 个）。"),
-    "fig17.prov2": ("Out-of-fold (OOF) threshold calibration: in each split, the classification threshold is calibrated on the four non-test folds and applied to that split's fitted model; sampled cells follow their measured exceedance status.",
-                    "折外（OOF）阈值标定：每次划分仅用非测试的 4 折确定分类阈值，并直接用于该次划分拟合的模型；已取样元胞按其实测超标状态计入。"),
+    "fig17.prov2": ("Out-of-fold (OOF) threshold calibration: in each split, the classification threshold is calibrated on the four non-test folds and applied to unsampled cells of that split's fitted model (exploratory scenario); sampled cells follow their measured status. At the 100%% target in (a), the zone baseline covers all unsampled soil cells plus all 30 measured exceedances (16.81 ha).",
+                    "折外（OOF）阈值标定：每次划分由同轮其余 4 折标定分类阈值并用于该折模型的未取样元胞（探索性情景估算），已取样元胞按其实测超标状态计入；在 (a) 的 100%% 目标下，分区基线将全部未取样土体元胞及 30 个实测超标元胞均划入覆盖（16.81 公顷）。"),
     "fig17.prov3": ("Cover specification: %(mm)d mm imported clean soil, %(m3)d m³ per 5 m cell; covering all 6,828 soil cells requires %(all)s m³ (17.07 ha).",
                     "覆盖规格：铺设 %(mm)d mm 洁净覆盖土，每个 5 m 网格单元 %(m3)d m³；全场 6,828 个土体元胞满铺共需 %(all)s m³（17.07 公顷）。"),
-    "fig17.vol90": ("Mean cover volume across 15 splits at 90%% target recall (definition 1): neural CA %(nca)s m³ (%(nlo)s–%(nhi)s m³), rule-based CA %(rule)s m³, "
+    "fig17.vol90": ("Mean cover volume across 15 splits at 90%% target recall (definition 1): RD-NCA %(nca)s m³ (%(nlo)s–%(nhi)s m³), rule-based CA %(rule)s m³, "
                     "zone baseline %(zone)s m³ (median %(zmed)s m³), random forest %(rf)s m³; below 1.0 m, mean delineated areas at 90%% target recall range from %(dlo).2f to %(dhi).2f ha across methods, pairing deep cut-free grading within mapped infill with shallow-sampled cover allocation.",
-                    "定义一、90%% 目标召回率下的 15 次划分平均覆盖土体积：神经元胞自动机 %(nca)s m³（范围 %(nlo)s–%(nhi)s m³）、规则型 %(rule)s m³、分区基线 %(zone)s m³（中位数 %(zmed)s m³）、随机森林 %(rf)s m³；在 1.0 m 以下深部填土层，四种方法在 90%% 目标召回率下划定的平均面积为 %(dlo).2f–%(dhi).2f 公顷，对应“深部回填区免深挖竖向比选 + 浅层取样配置覆土”的分层策略。"),
+                    "定义一、90%% 目标召回率下的 15 次划分平均覆盖土体积：神经元胞自动机（RD-NCA）%(nca)s m³（范围 %(nlo)s–%(nhi)s m³）、规则型 %(rule)s m³、分区基线 %(zone)s m³（中位数 %(zmed)s m³）、随机森林 %(rf)s m³；在 1.0 m 以下深部填土层，四种方法在 90%% 目标召回率下划定的平均面积为 %(dlo).2f–%(dhi).2f 公顷，对应“深部回填区免深挖竖向比选 + 浅层取样配置覆土”的分层策略。"),
     "fig17.ab.need": ("Measured exceedance locations: %(need)d of %(n)d sampled locations.",
                       "实测超标位置：%(n)d 个取样位置中 %(need)d 个。"),
     "fig17.ab.need.park_asb": ("Measured exceedance or asbestos detected: %(need)d of %(n)d sampled locations.",

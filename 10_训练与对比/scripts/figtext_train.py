@@ -9,7 +9,7 @@ TEXT_TRAIN = {
     "m.zone": ("Zone baseline", "分区基线"),
     "m.rule_ca": ("Rule-based CA", "规则型元胞自动机"),
     "m.rf": ("Random forest", "随机森林"),
-    "m.nca": ("Neural CA", "神经元胞自动机"),
+    "m.nca": ("RD-NCA", "神经元胞自动机"),
     "k.struct": ("Structure (not soil)", "构筑物（非土体）"),
 
     # ---- figure 9
@@ -180,20 +180,20 @@ TEXT_TRAIN = {
                       "四种方法都在 Dagenham Breach 的回填范围给出最高的中或高等级概率。分区基线与神经元胞自动机差别最大的是该分区回填范围以外的 %d 个元胞"
                       "（%.2f 对 %.2f；该处 %d 个取样位置实测全为低）。不输入图层时仅凭实测值可降低污染等级误差 %s；输入图层后，“仅图层”与完整模型重合（差别不超过 %.2f）。"
                       "模型主要依靠回填范围和分区，其余 %d 个图层对误差的影响不超过 %.3f。"),
-    "fig12.a": ("Probability of level medium or high (trained on all %d sampled locations): highest in the infilled land of Dagenham Breach (%.2f–%.2f)",
-                "中或高等级的预测概率分布（由全部 %d 个取样位置训练）：Dagenham Breach 回填范围最高（%.2f–%.2f）"),
-    "fig12.a.sub": ("Site-wide predictions averaged across the models fitted to all sampled locations; measured levels shown as points.",
-                    "由全部取样位置拟合的全场平均预测概率；圆点标示实测污染等级。"),
-    "fig12.p": ("Probability of level medium or high", "中或高等级的预测概率"),
-    "fig12.k.high": ("Measured level medium or high", "实测等级为中或高"),
-    "fig12.k.low": ("Measured level low", "实测等级为低"),
-    "fig12.b": ("Difference in probability, neural CA minus zone baseline: largest in Dagenham Breach outside the infilled land",
-                "神经元胞自动机与分区基线的预测概率之差：Dagenham Breach 回填范围以外差别最大"),
-    "fig12.b.bar": ("Difference in probability\n(sampled cells left blank)", "预测概率之差\n（取样位置所在的元胞留白）"),
-    "fig12.b.note": ("In these %d unsampled cells the zone baseline gives %.2f and the neural CA %.2f; the %d sampled locations there are all at level low "
-                     "and lie near the mapped infill boundary. "
-                     "The zone baseline assigns %.2f across the whole zone; the neural CA gives %.2f inside the infilled land.",
-                     "这 %d 个未取样元胞中，分区基线给出 %.2f，神经元胞自动机给出 %.2f；该处 %d 个取样位置实测全为低，均邻近回填边界。"
+    "fig12.a": ("Whole-column park exceedance probabilities (fitted to all %d sampled locations): highest in Dagenham Breach infill (%.2f–%.2f)",
+                "全深度公园筛选值超标预测概率（由全部 %d 个取样位置拟合）：Dagenham Breach 回填范围最高（%.2f–%.2f）"),
+    "fig12.a.sub": ("Site-wide predictions averaged across the models fitted to all sampled locations; measured exceedance status shown as points.",
+                    "由全部取样位置拟合的全场平均预测概率；圆点标示各取样位置的实测超标状态。"),
+    "fig12.p": ("Park exceedance probability", "公园超标预测概率"),
+    "fig12.k.high": ("At or above park criteria", "达到公园筛选值（中或高）"),
+    "fig12.k.low": ("Below park criteria", "低于公园筛选值（低）"),
+    "fig12.b": ("Model disagreement, RD-NCA minus zone baseline: largest in Dagenham Breach outside mapped infill",
+                "神经元胞自动机与分区基线的预测概率之差：Dagenham Breach 回填范围以外分歧最大"),
+    "fig12.b.bar": ("RD-NCA minus zone baseline\n(sampled cells left blank)", "预测概率之差\n（取样位置所在的元胞留白）"),
+    "fig12.b.note": ("Across these %d unsampled cells, the zone baseline gives %.2f and RD-NCA %.2f; none of the %d sampled locations there reached park criteria "
+                     "(4 had deep measurements below 1.0 m). "
+                     "The zone baseline assigns %.2f across the whole zone; RD-NCA gives %.2f inside mapped infill.",
+                     "在这 %d 个未取样元胞中，分区基线给出 %.2f，神经元胞自动机给出 %.2f；该处 %d 个取样位置均未达公园筛选值（其中 4 个含 1.0 m 以下深层样品）。"
                      "分区基线对全区赋同一概率（%.2f）；神经元胞自动机在回填范围内给出 %.2f。"),
     "fig12.c": ("Error reduction by input: site layers supply the main gain and match the combined input",
                 "不同输入源的误差降低比例：\n场地图层提供主要增益，与完整输入表现一致"),
@@ -238,8 +238,8 @@ TEXT_TRAIN = {
     "fig18.b.h2": ("Below 1.0 m\n(n = 69)", "深层 >1.0 m\n（n = 69）"),
     "fig18.b.h3": ("All depths\n(n = 133)", "全深度最大值\n（n = 133）"),
     "fig18.b.note": ("Only %d locations have samples in both depth intervals, so spatial coverage differs between 0–1.0 m and below 1.0 m. "
-                     "Along the %d unsampled Dagenham Breach margin cells outside mapped infill, mean predicted exceedance probability is %.2f under the zone baseline versus %.2f under the neural CA.",
-                     "仅 %d 个取样位置在两个深度层均有样品，故浅层与深层的空间覆盖不完全重合。在 Dagenham Breach 回填范围外的 %d 个未取样边缘元胞上，分区基线与神经元胞自动机预测的全深度平均超标概率分别为 %.2f 与 %.2f。"),
+                     "Along the %d unsampled Dagenham Breach margin cells outside mapped infill, mean whole-column exceedance probability is %.2f under the zone baseline versus %.2f under the reaction-diffusion neural cellular automaton (RD-NCA).",
+                     "仅 %d 个取样位置在两个深度层均有样品，故浅层与深层的空间覆盖不完全重合。在 Dagenham Breach 回填范围外的 %d 个未取样边缘元胞上，分区基线与反应扩散神经元胞自动机（RD-NCA）预测的全深度平均超标概率分别为 %.2f 与 %.2f。"),
     "fig18.c": ("Pooled area under the receiver operating characteristic curve (ROC-AUC): random cross-validation (CV) vs 100 m spatial-block CV",
                 "三个深度层下四种方法的受试者工作特征曲线下面积（ROC-AUC）：分层随机交叉验证对比 100 m 空间分块 5 折验证"),
     "fig18.c.rand": ("Stratified random CV (15 splits, pooled)", "分层随机交叉验证（15 次划分合并）"),

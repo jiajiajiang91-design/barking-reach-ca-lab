@@ -493,7 +493,7 @@ def run_experiment(S, progress=None, importance=False, with_nca=True):
     preds, notes = [], []
     want_fmaps = (S["scheme"] == "random") and ("lev_ge_medium" in S["targets"])
     fm_methods = ["zone", "zone_infill", "voronoi_1nn", "rule_ca"] + (["rf"] if S["rf"] else []) + list(variants)
-    fold_maps = {m: np.zeros((len(splits), s.n, 2), dtype=np.float32) for m in fm_methods} if want_fmaps else None
+    fold_maps = {m: np.zeros((len(splits), s.n, 2), dtype=np.float64) for m in fm_methods} if want_fmaps else None
     for idx_sp, sp in enumerate(splits):
         key = (sp["scheme"], sp["repeat"], sp["fold"])
         train, test = np.sort(np.concatenate([sp["fit"], sp["val"]])), sp["test"]
@@ -536,8 +536,8 @@ def run_experiment(S, progress=None, importance=False, with_nca=True):
             for m_fm, arr_fm in raw_fm.items():
                 c0 = np.where(np.isfinite(arr_fm[:, 0]), arr_fm[:, 0], sv[JM])
                 c1 = np.where(np.isfinite(arr_fm[:, 1]), arr_fm[:, 1], sv[JA])
-                fold_maps[m_fm][idx_sp, :, 0] = r6(c0).astype(np.float32)
-                fold_maps[m_fm][idx_sp, :, 1] = r6(c1).astype(np.float32)
+                fold_maps[m_fm][idx_sp, :, 0] = r6(c0)
+                fold_maps[m_fm][idx_sp, :, 1] = r6(c1)
         for m, p in P.items():
             p = r6(p)
             p[:, ~sel] = np.nan
@@ -780,8 +780,12 @@ def _fold_decision_eval(d_m, need, fm_m, un_mask, need_samp, n_soil, definition,
             treats.append(p_te >= tau)
 
     treat_all = np.concatenate(treats)
+    from decimal import Decimal, ROUND_HALF_UP
     cells_per_split = [int((rec[4] >= tau_f).sum()) + need_samp for rec, tau_f in zip(fold_records, taus)]
-    cells_mean = float(np.mean(cells_per_split))
+    cells_sum = int(sum(cells_per_split))
+    n_sp = len(cells_per_split)
+    cells_mean = cells_sum / float(n_sp)
+    med_cells = float(np.median(cells_per_split))
     row = dict(
         definition=definition,
         method=method,
@@ -794,10 +798,12 @@ def _fold_decision_eval(d_m, need, fm_m, un_mask, need_samp, n_soil, definition,
         share_treated_without_need=round(float(treat_all[y_all == 0].mean()), 3) if (y_all == 0).any() else np.nan,
         share_of_locations_treated=round(float(treat_all.mean()), 3),
         site_cells_treated=int(round(cells_mean)),
-        site_ha_treated=round(cells_mean * CELL_HA, 2),
-        site_ha_median=round(float(np.median(cells_per_split)) * CELL_HA, 2),
-        site_ha_min=round(float(np.min(cells_per_split)) * CELL_HA, 2),
-        site_ha_max=round(float(np.max(cells_per_split)) * CELL_HA, 2),
+        site_ha_treated=float((Decimal(cells_sum) / Decimal(400 * n_sp)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)),
+        site_ha_median=float((Decimal(str(med_cells)) / Decimal(400)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)),
+        site_ha_min=float((Decimal(int(min(cells_per_split))) / Decimal(400)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)),
+        site_ha_max=float((Decimal(int(max(cells_per_split))) / Decimal(400)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)),
+        min_m3=int(min(cells_per_split) * int(PER_CELL_M3)),
+        max_m3=int(max(cells_per_split) * int(PER_CELL_M3)),
         site_share_of_soil=round(cells_mean / n_soil, 3),
         cover_soil_m3=int(round(cells_mean * PER_CELL_M3)),
     )
