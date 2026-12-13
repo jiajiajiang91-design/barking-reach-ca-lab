@@ -1,4 +1,4 @@
-# Fill History and Neural Cellular Automata: Made-Ground Contamination and Park Remediation at Barking Reach
+# Fill History and Neural Cellular Automata: Made-Ground Contamination and Park Earthworks at Barking Reach
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jiajiajiang91-design/barking-reach-ca-lab/blob/main/Barking_Reach_CA_Lab_Colab.ipynb)
 
@@ -11,10 +11,10 @@ Reproducible data pipeline, complete experimental figures (Figures 1–18), mode
 | Resource | Link | Description |
 |---|---|---|
 | **Interactive Cellular Automata Lab (Google Colab)** | **[▶ Open in Google Colab](https://colab.research.google.com/github/jiajiajiang91-design/barking-reach-ca-lab/blob/main/Barking_Reach_CA_Lab_Colab.ipynb)** | Run Cell 1 (~5 s) to launch the interactive web application in Colab or a full-screen browser tab with zero local setup |
-| **Formatted Abstract Submission (4-page PDF)** | [`00_写作/CDRF2027_Abstract_Barking_Reach.pdf`](00_写作/CDRF2027_Abstract_Barking_Reach.pdf) | Title, 429-word abstract (~596 total PDF words), keywords, references, and the three clean submission figures |
+| **Formatted Abstract Submission (4-page PDF)** | [`00_写作/CDRF2027_Abstract_Barking_Reach.pdf`](00_写作/CDRF2027_Abstract_Barking_Reach.pdf) | Title, 439-word abstract (599 total PDF words), keywords, references, and the three clean submission figures |
 | **Abstract & Figure Captions (Markdown)** | [`00_写作/Abstract_CDRF2027.md`](00_写作/Abstract_CDRF2027.md) | Plain-text English abstract, figure captions, and bibliography |
 | **Core RD-NCA & Baselines Implementation** | [`10_训练与对比/scripts/mlcommon.py`](10_训练与对比/scripts/mlcommon.py) | Self-contained NumPy implementation of the 732-parameter Reaction-Diffusion NCA (zero-flux graph Laplacian, directional gradients, BPTT, AdamW), rule-based CA, random forest, and zone baselines |
-| **SHA-256 Reproducibility Checksums** | [`12_复跑与校验/SHA256SUMS.txt`](12_复跑与校验/SHA256SUMS.txt) | Cryptographic hashes verifying all 372 reproducible tables, logs, and scripts |
+| **SHA-256 Reproducibility Checksums** | [`12_复跑与校验/SHA256SUMS.txt`](12_复跑与校验/SHA256SUMS.txt) | Cryptographic hashes verifying all 373 reproducible tables, logs, and scripts |
 
 ---
 
@@ -83,7 +83,7 @@ Reproducible data pipeline, complete experimental figures (Figures 1–18), mode
 | **Figure 15** | Decomposition of RD-NCA predictive gain: input ablation, zero-flux neighbour ablation, and local response | [PNG](10_训练与对比/figures/fig15_source_of_gain.png) | [PDF](10_训练与对比/figures/fig15_source_of_gain.pdf) | [Bare PNG](10_训练与对比/figures/bare/fig15_source_of_gain.png) |
 | **Figure 16** | Hyperparameter sensitivity, within-borehole vertical variance decomposition, and black ashy fill check | [PNG](10_训练与对比/figures/fig16_model_and_material.png) | [PDF](10_训练与对比/figures/fig16_model_and_material.pdf) | [Bare PNG](10_训练与对比/figures/bare/fig16_model_and_material.png) |
 | **Figure 17** | **Out-of-fold 600 mm clean-cover area curves and 15-split spatial assignment maps (Submission Fig. 3)** | [PNG](10_训练与对比/figures/fig17_remediation_decision.png) | [PDF](10_训练与对比/figures/fig17_remediation_decision.pdf) | [Bare PNG](10_训练与对比/figures/bare/fig17_remediation_decision.png) |
-| **Figure 18** | **Depth-stratified exceedances, infill contrast, verification margin, and pooled ROC-AUC across horizons ** | [PNG](10_训练与对比/figures/fig18_depth_stratification.png) | [PDF](10_训练与对比/figures/fig18_depth_stratification.pdf) | [Bare PNG](10_训练与对比/figures/bare/fig18_depth_stratification.png) |
+| **Figure 18** | **Depth-stratified exceedances, infill contrast, verification margin, and pooled ROC-AUC across horizons (Submission Fig. 1)** | [PNG](10_训练与对比/figures/fig18_depth_stratification.png) | [PDF](10_训练与对比/figures/fig18_depth_stratification.pdf) | [Bare PNG](10_训练与对比/figures/bare/fig18_depth_stratification.png) |
 
 <details>
 <summary><b>Click to expand and view Figures 10, 11, and 14–16 inline</b></summary>
@@ -112,7 +112,7 @@ Reproducible data pipeline, complete experimental figures (Figures 1–18), mode
 | [`07_场地污染全貌/`](07_场地污染全貌/) | Contaminant profile synthesis and physical/engineered remediation applicability |
 | [`08_修复推演/`](08_修复推演/) | Multi-stage cover scenario simulation scripts and comparison tables |
 | [`09_数据清洗与图层/`](09_数据清洗与图层/) | Made-ground sample cleaning, depth stratification (`0–1.0 m` vs `>1.0 m`), 33 spatial layers, and rank-correlation screening (Figures 1–8) |
-| [`10_训练与对比/`](10_训练与对比/) | Cross-validation, 100 m spatial blocks, ablations, sparse-borehole experiments, and out-of-fold cover scenarios across the four methods (Figures 9–17) |
+| [`10_训练与对比/`](10_训练与对比/) | Cross-validation, five-fold 100 m spatial blocks, ablations, sparse-borehole experiments, and out-of-fold cover scenarios across the four methods (Figures 9–18) |
 | [`11_实验室/`](11_实验室/) | Local/Colab interactive Flask + HTML5 Canvas Cellular Automata Lab and 426,538-value consistency checker (`check_main_settings.py`) |
 | [`12_复跑与校验/`](12_复跑与校验/) | End-to-end reproduction commands and `SHA256SUMS.txt` verifier (`checksums.py`) |
 
