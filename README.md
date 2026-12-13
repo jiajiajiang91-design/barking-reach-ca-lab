@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jiajiajiang91-design/barking-reach-ca-lab/blob/main/Barking_Reach_CA_Lab_Colab.ipynb)
 
-Reproducible data pipeline, complete experimental figures (Figures 1–17), model training code, and interactive Cellular Automata Lab for the **DigitalFUTURES CDRF 2027** (*Matter Intelligence*, UCL Bartlett) submission.
+Reproducible data pipeline, complete experimental figures (Figures 1–18), model training code, and interactive Cellular Automata Lab for the **DigitalFUTURES CDRF 2027** (*Matter Intelligence*, UCL Bartlett) submission.
 
 ---
 
@@ -11,7 +11,7 @@ Reproducible data pipeline, complete experimental figures (Figures 1–17), mode
 | Resource | Link | Description |
 |---|---|---|
 | **Interactive Cellular Automata Lab (Google Colab)** | **[▶ Open in Google Colab](https://colab.research.google.com/github/jiajiajiang91-design/barking-reach-ca-lab/blob/main/Barking_Reach_CA_Lab_Colab.ipynb)** | Run Cell 1 (~5 s) to launch the interactive web application in Colab or a full-screen browser tab with zero local setup |
-| **Formatted Abstract Submission (4-page PDF)** | [`00_写作/CDRF2027_Abstract_Barking_Reach.pdf`](00_写作/CDRF2027_Abstract_Barking_Reach.pdf) | Title, 596-word abstract, keywords, references, and the three clean submission figures |
+| **Formatted Abstract Submission (4-page PDF)** | [`00_写作/CDRF2027_Abstract_Barking_Reach.pdf`](00_写作/CDRF2027_Abstract_Barking_Reach.pdf) | Title, 429-word abstract (~596 total PDF words), keywords, references, and the three clean submission figures |
 | **Abstract & Figure Captions (Markdown)** | [`00_写作/Abstract_CDRF2027.md`](00_写作/Abstract_CDRF2027.md) | Plain-text English abstract, figure captions, and bibliography |
 | **Core RD-NCA & Baselines Implementation** | [`10_训练与对比/scripts/mlcommon.py`](10_训练与对比/scripts/mlcommon.py) | Self-contained NumPy implementation of the 732-parameter Reaction-Diffusion NCA (zero-flux graph Laplacian, directional gradients, BPTT, AdamW), rule-based CA, random forest, and zone baselines |
 | **SHA-256 Reproducibility Checksums** | [`12_复跑与校验/SHA256SUMS.txt`](12_复跑与校验/SHA256SUMS.txt) | Cryptographic hashes verifying all 372 reproducible tables, logs, and scripts |
@@ -20,7 +20,10 @@ Reproducible data pipeline, complete experimental figures (Figures 1–17), mode
 
 ## 2. Key Figures Overview
 
-### Submission Figure 1 (Figure 8) — Measured Contamination, Archival Fill Layers, and Rank Correlations
+### Submission Figure 1 (Figure 18) — Depth-Stratified Exceedances Relative to Mapped Infill and Validation Across Horizons
+![Figure 18: Depth-stratified exceedances, infill contrast, and pooled ROC-AUC across horizons](10_训练与对比/figures/fig18_depth_stratification.png)
+
+### Figure 8 — Measured Contamination, Archival Fill Layers, and 17 × 7 Rank Correlations
 ![Figure 8: Measured contamination, fill layers, and rank correlations](09_数据清洗与图层/figures/fig08_data_layers_relations.png)
 
 ### Figure 9 — Input Layer Encoding, Cross-Validation Design, and Rule-Based vs Neural CA Architecture
@@ -37,7 +40,7 @@ Reproducible data pipeline, complete experimental figures (Figures 1–17), mode
 
 ---
 
-## 3. Complete Experimental Figure Index (Figures 1–17, English)
+## 3. Complete Experimental Figure Index (Figures 1–18, English)
 
 ### Part I: Data Cleaning, Vertical Heterogeneity, and Archival Site Layers (`09_数据清洗与图层/figures/`)
 
@@ -51,7 +54,7 @@ Reproducible data pipeline, complete experimental figures (Figures 1–17), mode
 | **Figure 5b** | Spatial layers extracted from public historical, geological, and LiDAR datasets | [PNG](09_数据清洗与图层/figures/fig05b_layers_public.png) | [PDF](09_数据清洗与图层/figures/fig05b_layers_public.pdf) | - |
 | **Figure 6** | Pairwise rank correlations among the seven measured contamination indicators | [PNG](09_数据清洗与图层/figures/fig06_indicator_correlation.png) | [PDF](09_数据清洗与图层/figures/fig06_indicator_correlation.pdf) | - |
 | **Figure 7** | Grouped responses and Spearman correlations between disturbance variables and measured indicators | [PNG](09_数据清洗与图层/figures/fig07_variable_indicator.png) | [PDF](09_数据清洗与图层/figures/fig07_variable_indicator.pdf) | - |
-| **Figure 8** | **Summary of measured levels, key archival layers, and 17 × 7 rank correlations (Submission Fig. 1)** | [PNG](09_数据清洗与图层/figures/fig08_data_layers_relations.png) | [PDF](09_数据清洗与图层/figures/fig08_data_layers_relations.pdf) | [Bare PNG](09_数据清洗与图层/figures/bare/fig08_data_layers_relations.png) |
+| **Figure 8** | **Summary of measured levels, key archival layers, and 17 × 7 rank correlations ** | [PNG](09_数据清洗与图层/figures/fig08_data_layers_relations.png) | [PDF](09_数据清洗与图层/figures/fig08_data_layers_relations.pdf) | [Bare PNG](09_数据清洗与图层/figures/bare/fig08_data_layers_relations.png) |
 
 <details>
 <summary><b>Click to expand and view Figures 1–7 inline</b></summary>
@@ -80,6 +83,7 @@ Reproducible data pipeline, complete experimental figures (Figures 1–17), mode
 | **Figure 15** | Decomposition of RD-NCA predictive gain: input ablation, zero-flux neighbour ablation, and local response | [PNG](10_训练与对比/figures/fig15_source_of_gain.png) | [PDF](10_训练与对比/figures/fig15_source_of_gain.pdf) | [Bare PNG](10_训练与对比/figures/bare/fig15_source_of_gain.png) |
 | **Figure 16** | Hyperparameter sensitivity, within-borehole vertical variance decomposition, and black ashy fill check | [PNG](10_训练与对比/figures/fig16_model_and_material.png) | [PDF](10_训练与对比/figures/fig16_model_and_material.pdf) | [Bare PNG](10_训练与对比/figures/bare/fig16_model_and_material.png) |
 | **Figure 17** | **Out-of-fold 600 mm clean-cover area curves and 15-split spatial assignment maps (Submission Fig. 3)** | [PNG](10_训练与对比/figures/fig17_remediation_decision.png) | [PDF](10_训练与对比/figures/fig17_remediation_decision.pdf) | [Bare PNG](10_训练与对比/figures/bare/fig17_remediation_decision.png) |
+| **Figure 18** | **Depth-stratified exceedances, infill contrast, verification margin, and pooled ROC-AUC across horizons ** | [PNG](10_训练与对比/figures/fig18_depth_stratification.png) | [PDF](10_训练与对比/figures/fig18_depth_stratification.pdf) | [Bare PNG](10_训练与对比/figures/bare/fig18_depth_stratification.png) |
 
 <details>
 <summary><b>Click to expand and view Figures 10, 11, and 14–16 inline</b></summary>

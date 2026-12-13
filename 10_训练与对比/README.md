@@ -355,6 +355,7 @@ D:\anaconda3\python.exe -X utf8 -I scripts\run_all.py
 - **图 15　RD-NCA 预测表现的来源分解**（[中文版](figures/zh/fig15_source_of_gain_zh.png)、[英文版](figures/fig15_source_of_gain.png)）：(a) 输入源消融（不给图层时仅实测值 +0.11，输入图层后仅图层与完整输入表现一致）；(b) 零通量关闭邻域交换重训消融（均值变化 ≤ 0.029）；(c) 预测阶段移除取样位置实测值时钻孔 20 m 内的局部响应（全场精度由图层稳定支撑）；(d) 置换特征重要性排序。
 - **图 16　模型结构与填土垂向材料异质性对平面预测的限制**（[中文版](figures/zh/fig16_model_and_material_zh.png)、[英文版](figures/fig16_model_and_material.png)）：(a) 三类空间/非空间模型的结构对照；(b) 6 组超参数扰动下的技能得分稳定性（0.26–0.28）；(c) 2020 年勘察钻孔间与钻孔内垂向方差分解；(d) 顶部 0.8 m 黑色灰渣填土现场观察与污染等级的对应关系。
 - **图 17　四种方法的洁净覆盖层面积、折外召回率与空间分布**（[中文版](figures/zh/fig17_remediation_decision_zh.png)、[英文版](figures/fig17_remediation_decision.png)）：(a) 公园筛选值定义下四种方法的 15 折平均覆盖面积（含 90% 档极值范围竖线）随折外召回率的变化曲线；(b) 计入石棉检出定义下的覆盖面积曲线；(c) 90% 目标召回率下四种方法的 15 折覆盖比例空间分布图（均值 10.50–12.60 公顷）。
+- **图 18　不同深度层的超标分布与四种方法在随机验证及 100 m 空间分块下的区分表现**（[中文版](figures/zh/fig18_depth_stratification_zh.png)、[英文版](figures/fig18_depth_stratification.png)）：(a) 浅层 `0–1.0 m`（10/91）、深层 `>1.0 m`（24/69）实测超标分布与 Dagenham Breach 非回填边缘 213 个优先核验元胞；(b) 三个深度层在历史回填范围内外的超标率对比（深层 69.2% 对 14.0%，浅层 10.0% 对 11.1%）；(c) 四种方法在三个深度层下随机交叉验证与 100 m 空间分块验证的合并 ROC-AUC 对比。
 
 ---
 

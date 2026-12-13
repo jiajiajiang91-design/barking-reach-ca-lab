@@ -107,7 +107,7 @@ story += [Paragraph("Keywords", st["head"]), Paragraph(markup(keywords), st["bod
 story.append(Paragraph("References", st["head"]))
 story += [Paragraph(markup(r), st["ref"]) for r in refs]
 story += [Spacer(1, 8), Paragraph("Figures", st["head"]), Spacer(1, 2)]
-story.append(figure(*figs[0], max_h=100 * mm))
+story.append(figure(*figs[0], max_h=148 * mm))
 story.append(PageBreak())
 story.append(figure(*figs[1], max_h=TH - 26 * mm))
 story.append(PageBreak())

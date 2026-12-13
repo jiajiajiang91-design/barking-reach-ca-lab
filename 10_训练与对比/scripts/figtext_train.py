@@ -207,4 +207,43 @@ TEXT_TRAIN = {
     "fig12.d.sq": ("Indicators associated\nwith the layer (of 7)", "与该图层显著相关的\n指标数（共 7 项）"),
     "fig12.d.note": ("Dark squares: indicators associated with the layer at adjusted p < 0.05 in univariate rank-correlation screening. These results were not supplied to the models.",
                      "深色方块：在单变量秩相关预筛查中与该图层显著相关的指标（多重校正后 p < 0.05）。预筛查结果未输入模型。"),
+
+    # ---- figure 18 (depth stratification & spatial-block generalisation)
+    "fig18.title": ("Fig. 18  Depth-stratified exceedances relative to mapped infill and cross-validation performance across horizons",
+                    "图 18　不同深度层的超标分布与四种方法在随机验证及 100 m 空间分块下的区分表现"),
+    "fig18.finding": ("Below 1.0 m, %d of %d locations (%.1f%%) inside mapped infill exceed public-park C4SL criteria against %d of %d (%.1f%%) outside; within 0–1.0 m, rates are %.1f%% (%d/%d) and %.1f%% (%d/%d). "
+                      "All four methods perform near chance at 0–1.0 m (pooled AUC %.2f–%.2f) and reach %.2f–%.2f below 1.0 m under random cross-validation; across 100 m spatial blocks below 1.0 m, "
+                      "preset-prior CA (%.2f) and random forest (%.2f) retain higher stability than the 732-parameter neural CA (%.2f).",
+                      "在 1.0 m 以下，回填范围内 %d/%d 个位置（%.1f%%）达到公园筛选值，范围外为 %d/%d（%.1f%%）；而在 0–1.0 m 浅层，范围内外分别为 %.1f%%（%d/%d）与 %.1f%%（%d/%d）。"
+                      "四种方法在 0–1.0 m 均接近随机水平（合并 AUC %.2f–%.2f），在 1.0 m 以下随机验证达 %.2f–%.2f；在 1.0 m 以下 100 m 空间分块中，先验规则型 CA（%.2f）与随机森林（%.2f）较 732 参数神经元胞自动机（%.2f）更稳定。"),
+    "fig18.a": ("Observed park-criteria exceedances by depth interval and priority verification strip",
+                "按深度分层的公园筛选值实测超标分布与优先钻孔核验条带"),
+    "fig18.a.sub": ("Arsenic, lead, or benzo(a)pyrene at or above public-park C4SL (2020 and 2022 investigations; %d of %d locations sampled in both depth intervals).",
+                    "砷、铅或苯并(a)芘达到或超过公共开放空间 C4SL 公园筛选值（2020 与 2022 年勘察；%d/%d 个位置在两个深度层均有样品）。"),
+    "fig18.m1": ("Upper 0–1.0 m", "浅层 0–1.0 m"),
+    "fig18.m1.s": ("%d / %d exceed (%.1f%%)", "%d / %d 超标（%.1f%%）"),
+    "fig18.m2": ("Below 1.0 m", "深层 >1.0 m"),
+    "fig18.m3": ("Verification margin", "优先核验边缘带"),
+    "fig18.m3.s": ("%d unsampled cells (0 / %d)", "%d 个未取样元胞（0 / %d 超标）"),
+    "fig18.k.exc": ("At or above park C4SL", "达到或超过公园筛选值"),
+    "fig18.k.ok": ("Below park C4SL", "低于公园筛选值"),
+    "fig18.k.inf": ("Mapped historical infill", "档案历史回填范围"),
+    "fig18.k.chk": ("Dagenham Breach margin (213 cells)", "Dagenham Breach 非回填边缘（213 元胞）"),
+    "fig18.b": ("Exceedance rate inside vs outside mapped infill: 5× contrast below 1.0 m, no contrast at 0–1.0 m",
+                "回填范围内外超标率对比：1.0 m 以下相差近 5 倍，0–1.0 m 浅层无差异"),
+    "fig18.b.in": ("Inside mapped infill", "历史回填范围内"),
+    "fig18.b.out": ("Outside mapped infill", "历史回填范围外"),
+    "fig18.b.x": ("Share of sampled locations reaching park C4SL (%)", "达到公园用地筛选值的取样位置比例（%）"),
+    "fig18.b.h1": ("Upper 0–1.0 m\n(n = 91)", "浅层 0–1.0 m\n（n = 91）"),
+    "fig18.b.h2": ("Below 1.0 m\n(n = 69)", "深层 >1.0 m\n（n = 69）"),
+    "fig18.b.h3": ("All depths\n(n = 133)", "全深度最大值\n（n = 133）"),
+    "fig18.b.note": ("Only %d locations have samples in both depth intervals, so spatial coverage differs between 0–1.0 m and below 1.0 m. "
+                     "Along the %d unsampled Dagenham Breach margin cells outside mapped infill, whole-column exceedance probability drops from %.2f (zone median) to %.2f (neural CA).",
+                     "仅 %d 个取样位置在两个深度层均有样品，故浅层与深层的空间覆盖不完全重合。在 Dagenham Breach 回填范围外的 %d 个未取样边缘元胞上，全深度平均超标预测概率由分区中位数的 %.2f 降至神经元胞自动机的 %.2f。"),
+    "fig18.c": ("Pooled ROC-AUC across depth horizons: stratified random CV (3 × 5-fold) versus 100 m spatial blocks (5-fold)",
+                "三个深度层下四种方法的合并 AUC 对比：分层随机 5 折 × 3 轮验证对比 100 m 空间分块 5 折验证"),
+    "fig18.c.rand": ("Stratified random CV (15 splits, pooled)", "分层随机交叉验证（15 次划分合并）"),
+    "fig18.c.blk": ("100 m spatial-block CV (5 blocks, pooled)", "100 m 空间分块验证（5 块合并）"),
+    "fig18.c.ch": ("Chance (0.50)", "随机水平（0.50）"),
+    "fig18.c.x": ("Pooled ROC-AUC (park C4SL exceedance)", "合并 ROC-AUC（公园筛选值超标区分度）"),
 }
