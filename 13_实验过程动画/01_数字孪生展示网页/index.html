@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barking Reach · Made-Ground Stratigraphy and RD-NCA</title>
+  <link rel="stylesheet" href="./assets/style.css?v=20261217t" />
+</head>
+<body>
+  <div id="app">
+    <!-- 3D Spatial Viewport -->
+    <div id="webgl-container"></div>
+
+    <!-- Gallery Spotlight Vignette & Architectural Survey Grid -->
+    <div class="stage-vignette"></div>
+    <div class="survey-grid"></div>
+    <div class="fiducial fid-tl"></div>
+    <div class="fiducial fid-tr"></div>
+    <div class="fiducial fid-bl"></div>
+    <div class="fiducial fid-br"></div>
+
+    <!-- 1px Vector Callout Leader Lines -->
+    <svg id="leader-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+
+    <!-- 3D-Projected Labels & Gauges -->
+    <div id="reticle-layer"></div>
+
+    <!-- Hover-Only Floating Cell Tooltip -->
+    <div id="hover-tip"></div>
+
+    <!-- Top Architectural Title Block -->
+    <header id="top-bar">
+      <div class="brand-meta">
+        <div class="sys-eyebrow" id="sys-eyebrow">
+          <span class="brand-mark">BARKING REACH</span>
+          <span class="brand-sep"></span>
+          <span class="brand-title">Made-Ground Stratigraphy and Park Earthworks</span>
+        </div>
+        <div class="sys-sub" id="sys-sub">
+          5 m grid · 6,828 soil cells (17.07 ha) · 15 structure cells · CDRF 2027
+        </div>
+      </div>
+
+      <div class="top-right-telemetry" id="top-telemetry"></div>
+    </header>
+
+    <!-- Left Editorial Narrative Plate -->
+    <section id="left-stage">
+      <div class="page-kicker" id="page-kicker"></div>
+      <h1 class="page-title" id="page-title"></h1>
+      <p class="page-summary" id="page-summary"></p>
+      <div class="context-pills" id="context-pills"></div>
+      <div class="metric-strip" id="metric-strip"></div>
+    </section>
+
+    <!-- Right Bento Analytical Rail -->
+    <aside id="right-stage" class="top-align"></aside>
+
+    <!-- Section A–A' Architectural Cross-Section Plate (Page 04) -->
+    <section id="section-drawer" aria-label="Section A-A'">
+      <div class="sec-header">
+        <div class="sec-title" id="sec-title">Section A–A′ Across the Boundary of Mapped Infill (Fig. 3d)</div>
+        <div class="sec-actions">
+          <span class="sec-note" id="sec-note"></span>
+          <button class="ctrl-btn on" id="btn-close-sec" type="button">Back to Map</button>
+        </div>
+      </div>
+      <svg id="section-svg" viewBox="0 0 920 406" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="sec-rules-grid" id="sec-rules-grid"></div>
+    </section>
+
+    <!-- Bottom Floating Frosted-Glass Dock -->
+    <footer id="transport-bar">
+      <nav class="nav-tabs" id="nav-tabs"></nav>
+
+      <div class="transport-controls">
+        <button class="icon-btn" id="btn-prev" type="button" title="Previous (←)" aria-label="Previous">
+          <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10.5 3.5L5.5 8l5 4.5" />
+          </svg>
+        </button>
+        <button class="ctrl-btn play-pill" id="btn-play" type="button" title="Play / Pause (Space)"></button>
+        <button class="icon-btn" id="btn-next" type="button" title="Next (→)" aria-label="Next">
+          <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5.5 3.5L10.5 8l-5 4.5" />
+          </svg>
+        </button>
+
+        <div class="scrubber-wrap" id="scrubber-wrap">
+          <div class="scrubber-track">
+            <div class="scrubber-fill" id="scrubber-fill"></div>
+            <div class="scrubber-head" id="scrubber-head"></div>
+          </div>
+        </div>
+
+        <div class="time-readout" id="time-readout">00.0 / 07.0s</div>
+      </div>
+
+      <div class="right-switches">
+        <button class="ctrl-btn" id="btn-reset-cam" type="button">Reset View</button>
+        <button class="ctrl-btn on" id="btn-autonext" type="button">Auto-next: On</button>
+        <button class="ctrl-btn lang-btn" id="btn-lang" type="button">EN · 中文</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./assets/lib/three.min.js"></script>
+  <script src="./assets/lib/gsap.min.js"></script>
+  <script src="./assets/twin_data.js?v=20261217t"></script>
+  <script src="./assets/app.js?v=20261217t"></script>
+</body>
+</html>
