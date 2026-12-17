@@ -74,7 +74,7 @@ for c in YESNO:
     ENC.append(dict(variable=c, kind="yes-no", written_as=c, transform="0 / 1", scale_min=0, scale_max=1, scale_from="printed rows A004, A005",
                     note="empty where asbestos was not screened"))
 ENC.append(dict(variable="level", kind="ordered (low, medium, high)", written_as="level_n", transform="class index / 2", scale_min=0, scale_max=1,
-                scale_from="arsenic, lead, benzo(a)pyrene against C4SL POSpark and commercial values (Jiajia, 2026-12-03; folder 05)",
+                scale_from="arsenic, lead, benzo(a)pyrene against C4SL POSpark and commercial values (study setting, 2026-12-03; folder 05)",
                 note="assumes equal steps between classes; hole table only"))
 E = pd.DataFrame(ENC)
 E.to_csv(os.path.join(DATA, "encoding_table.csv"), index=False)

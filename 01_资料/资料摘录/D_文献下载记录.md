@@ -1,8 +1,8 @@
 # Literature download log — CDRF 2027 paper (staged remediation of contaminated made ground)
 
 Date of run: 2026-12-02
-Download directory: `D:\Claude_jiajia\07_毕业设计\02_论文写作\论文-NCA\10_261116_CDRF2027投稿准备\01_资料/文献\` (21 PDF files, nothing else)
-Scripts: `C:\Users\jiang\AppData\Local\Temp\claude\a41677efd8ba557c\9ccd6050-0341-4b14-a65d-091e8f3aba0a\scratchpad\scripts\` (`dl.sh`, `verify_pdf.py`, `find_text.py`)
+Download directory: `01_资料/文献/` (21 PDF files, nothing else)
+Scripts (not included in this repository): (`dl.sh`, `verify_pdf.py`, `find_text.py`)
 
 Method: curl with a generic browser User-Agent, no cookies or personal data. Every saved file was checked for the `%PDF` header, opened with pypdf, and its page-1 text read. Citation details in the "verified citation" column come from the PDF text itself unless marked otherwise (Crossref / CumInCAD / gov.uk API are named where used). Sites that answered with a bot check (Cloudflare "Just a moment", Anubis) were not pursued; those items are marked "needs manual download in browser".
 

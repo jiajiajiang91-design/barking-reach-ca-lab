@@ -3,10 +3,9 @@
 Date of all queries: 2026-12-02. Site centre BNG E 549090, N 182120. "Site bbox" below means the rough box given in the brief: E 548850–549350, N 181850–182800 (WGS84 approx. 0.143825–0.151428 E, 51.515968–51.524372 N). The true site boundary was not available, so "inside" means inside this box, not inside the red line.
 
 Saved results folder (all files below are in it):
-`D:\Claude_jiajia\07_毕业设计\02_论文写作\论文-NCA\10_261116_CDRF2027投稿准备\01_资料/公开数据\`
+`01_资料/公开数据/`
 
-Scripts (not in the results folder):
-`C:\Users\jiang\AppData\Local\Temp\claude\a41677efd8ba557c\9ccd6050-0341-4b14-a65d-091e8f3aba0a\scratchpad\scripts\`
+Scripts (not in the results folder; not included in this repository):
 (`osgb.py`, `bgs_bh_table.py`, `bgs_scan_sizes.py`, `poly_summary.py`, `arcgis_query.py`, `nls_sheets.py`, `wq_points.py`, `tiff_info.py`)
 
 Coordinate note: BNG to WGS84 conversion used a 7-parameter Helmert transform (about 3–5 m accuracy), only to build query boxes. Filtering "inside site bbox" used the BNG easting/northing attributes returned by each service.

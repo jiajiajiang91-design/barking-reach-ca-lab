@@ -26,7 +26,7 @@
 需使用安装了 `pypdf` 的 Python 3.10+（本机为 `pythoncore-3.14`）：
 
 ```powershell
-C:\Users\jiang\AppData\Local\Python\pythoncore-3.14-64\python.exe -X utf8 -I scripts\run_all.py
+python -X utf8 -I scripts\run_all.py
 ```
 
 `run_all.py` 依次运行 `01`→`09` 号脚本，生成 `checks/run_all.log` 和 `checks/run_manifest.txt`（记录全部输出文件的字节数与 SHA-256）。

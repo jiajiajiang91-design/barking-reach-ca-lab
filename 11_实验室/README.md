@@ -4,11 +4,10 @@
 
 ## 启动（本地或 Google Colab 云端免安装运行）
 
-### 方式一：Google Colab 在线交互运行（推荐发给导师或审稿人）
+### 方式一：Google Colab 在线交互运行
 
 点击打开在线笔记本 **[Barking_Reach_CA_Lab_Colab.ipynb](https://colab.research.google.com/github/jiajiajiang91-design/barking-reach-ca-lab/blob/main/Barking_Reach_CA_Lab_Colab.ipynb)**（本地副本位于同目录 `Barking_Reach_CA_Lab_Colab.ipynb`）：
 - 点击步骤 1 左上角 `▶` 按钮（约 5 秒），即可通过 Colab 官方端口代理直接在网页内嵌窗口或独立全屏浏览器标签页中交互操作全部 5 个实验页面，无需在本地安装任何环境。
-- 如需将最新轻量公开包（约 27 MB，仅含实验室运行所需的清洗后数据表、模型权重与代码，不含第三方原始规划 PDF）同步至公开演示仓库 `jiajiajiang91-design/barking-reach-ca-lab`，在 GitHub 新建同名 Public 空仓库后双击本目录 `一键推送公开Colab仓库.bat` 即可完成发布。
 
 ### 方式二：本机直接运行
 
@@ -53,7 +52,7 @@
 `lab/check_main_settings.py` 以论文主设置完整重跑随机与空间分块交叉验证、图层置换重要性、全场模型与折外修复决策，再以 40 个取样位置和两个目标子集各运行一次，与文件夹 10、09 产出的全部数据表在 6 位有效数字精度下逐项比对，结果写入 `lab/checks/main_settings_check.txt`，并在 `lab/runs/` 下生成基准记录 `论文主设置复现`：
 
 ```powershell
-C:\Users\jiang\AppData\Local\Python\pythoncore-3.14-64\python.exe -B -X utf8 lab/check_main_settings.py
+python -B -X utf8 lab/check_main_settings.py
 ```
 
 | 对照文件 | 核验内容 | 结果 |
@@ -75,7 +74,6 @@ C:\Users\jiang\AppData\Local\Python\pythoncore-3.14-64\python.exe -B -X utf8 lab
 |---|---|
 | `启动实验室.bat` | 一键启动本机实验服务并打开浏览器 |
 | `Barking_Reach_CA_Lab_Colab.ipynb` | 一键在 Google Colab 云端启动完整交互式实验室与数据复核的在线笔记本 |
-| `一键推送公开Colab仓库.bat` | 将已打包的 27 MB 轻量公开演示仓库一键推送至 `github.com/jiajiajiang91-design/barking-reach-ca-lab` |
 | `lab/lab_core.py` | 参数映射、多进程调度、交叉验证与折外阈值标定修复决策汇总、单元胞计算分解、运行记录存取 |
 | `lab/lab_server.py` | 本机 Flask 服务接口 |
 | `lab/web/index.html`、`lab.js`、`lab.css` | 交互界面、Canvas 场地地图（含 15 折覆盖频次色阶）与 SVG 统计图表 |

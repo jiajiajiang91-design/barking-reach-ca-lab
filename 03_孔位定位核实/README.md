@@ -29,7 +29,7 @@
 ## 运行
 
 ```powershell
-$PDFPY = "C:\Users\jiang\AppData\Local\Python\pythoncore-3.14-64\python.exe"
+$PDFPY = "python"   # Python 3.14 with pypdf
 $ANAPY = "D:\anaconda3\python.exe"
 & $PDFPY -X utf8 -I scripts\12_build_hole_coordinates.py
 & $PDFPY -X utf8 -I scripts\15_dtm_and_zone_check.py --extract-z

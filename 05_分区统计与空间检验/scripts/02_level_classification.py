@@ -1,6 +1,6 @@
 """Three-level classification of Phase 1 Made Ground against two published C4SL values.
 
-Setting of this paper (Jiajia, 2026-12-03); UK guidance does not define concentration tiers:
+Setting of this paper (2026-12-03); UK guidance does not define concentration tiers:
   low    below C4SL Public Open Space 2 (POSpark)
   medium from POSpark up to C4SL Commercial
   high   at or above C4SL Commercial

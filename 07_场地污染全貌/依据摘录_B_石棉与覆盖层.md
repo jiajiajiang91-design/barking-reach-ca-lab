@@ -2,7 +2,7 @@
 
 Compiled 2026-12-04. All quotes are verbatim from the document named. "Read" = I opened the document itself and extracted the text; "secondary" = I only saw another source describing it; "snippet" = search-result text only, document not opened.
 Page numbers: "p." is the printed page number; "PDF p." is the page index in the file where the two differ.
-Saved copies are in `D:\Claude_jiajia\07_毕业设计\02_论文写作\论文-NCA\10_261116_CDRF2027投稿准备\01_资料/文献\` (file names given per source; full list in the last-but-one section).
+Saved copies are in `01_资料/文献/` (file names given per source; full list in the last-but-one section).
 
 Short answers
 
@@ -187,7 +187,7 @@ Conclusion for question 4: UK regulator guidance treats asbestos as a contaminan
 
 ## Files saved this session
 
-Folder: `D:\Claude_jiajia\07_毕业设计\02_论文写作\论文-NCA\10_261116_CDRF2027投稿准备\01_资料/文献\`. No existing file was overwritten.
+Folder: `01_资料/文献/`. No existing file was overwritten.
 
 PDF / spreadsheet
 - CLAIRE2016_CAR-SOIL_Asbestos_in_Soil_Guidance.pdf

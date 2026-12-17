@@ -19,4 +19,4 @@ asb_chrysotile,yes-no,asb_chrysotile,0 / 1,0.0,1.0,"printed rows A004, A005",,em
 asb_amosite,yes-no,asb_amosite,0 / 1,0.0,1.0,"printed rows A004, A005",,empty where asbestos was not screened
 asb_crocidolite,yes-no,asb_crocidolite,0 / 1,0.0,1.0,"printed rows A004, A005",,empty where asbestos was not screened
 asb_anthophyllite,yes-no,asb_anthophyllite,0 / 1,0.0,1.0,"printed rows A004, A005",,empty where asbestos was not screened
-level,"ordered (low, medium, high)",level_n,class index / 2,0.0,1.0,"arsenic, lead, benzo(a)pyrene against C4SL POSpark and commercial values (Jiajia, 2026-12-03; folder 05)",,assumes equal steps between classes; hole table only
+level,"ordered (low, medium, high)",level_n,class index / 2,0.0,1.0,"arsenic, lead, benzo(a)pyrene against C4SL POSpark and commercial values (study setting, 2026-12-03; folder 05)",,assumes equal steps between classes; hole table only

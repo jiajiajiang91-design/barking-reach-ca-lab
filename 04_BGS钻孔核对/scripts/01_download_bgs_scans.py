@@ -4,7 +4,7 @@
 import csv, os, re, sys, time, urllib.request, urllib.error
 from pypdf import PdfReader
 
-BASE = r"D:\Claude_jiajia\07_毕业设计\02_论文写作\论文-NCA\10_261116_CDRF2027投稿准备"
+BASE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 INDEX = os.path.join(BASE, "01_资料/公开数据", "bgs_onshoreboreholeindex_bbox500m.csv")
 OUT = os.path.join(BASE, "01_资料/公开数据", "bgs_scan_samples")
 MANIFEST = os.path.join(OUT, "bgs_scan_manifest.csv")
