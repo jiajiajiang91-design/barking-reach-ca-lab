@@ -11,7 +11,7 @@ Anaconda, step 1 reads Seg004 Z levels from checks/seg004_standpipe_z.csv if
 already extracted, or extracts it when run with --extract-z under pythoncore-3.14.
 
 Usage:
-  C:/Users/jiang/AppData/Local/Python/pythoncore-3.14-64/python.exe -I scripts/15_dtm_and_zone_check.py --extract-z
+  python -I scripts/15_dtm_and_zone_check.py --extract-z
   D:/anaconda3/python.exe scripts/15_dtm_and_zone_check.py
 """
 import csv

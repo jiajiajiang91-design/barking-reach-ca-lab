@@ -11,7 +11,7 @@ PNGs in `checks/` reproduce parts of them and are for verification only, not for
 ## 1. How to re-run
 
 ```
-"C:/Users/jiang/AppData/Local/Python/pythoncore-3.14-64/python.exe" -X utf8 -I scripts/21_extract_pages.py   (pypdf 6.12.1)
+python -X utf8 -I scripts/21_extract_pages.py   (pypdf 6.12.1)
 D:/anaconda3/python.exe -X utf8 -I scripts/22_stitch_and_preview.py
 D:/anaconda3/python.exe -X utf8 -I scripts/23_register_arup.py
 D:/anaconda3/python.exe -X utf8 -I scripts/24_d04_excavation_depth.py

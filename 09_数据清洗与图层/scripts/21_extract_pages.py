@@ -7,7 +7,7 @@ For every page listed in PAGES:
 Uses the content-stream walker of 03_孔位定位核实/scripts/pdfwalk.py (read only).
 
 Run with the interpreter that has pypdf:
-  C:/Users/jiang/AppData/Local/Python/pythoncore-3.14-64/python.exe -X utf8 -I scripts/21_extract_pages.py
+  python -X utf8 -I scripts/21_extract_pages.py
 """
 import os, sys, json, struct
 

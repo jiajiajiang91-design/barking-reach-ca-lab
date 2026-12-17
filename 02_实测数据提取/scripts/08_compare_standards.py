@@ -38,7 +38,7 @@ Outputs
   checks/standards_check_log.txt   run log, SOM caveat, and A085 audit verification
 
 Run
-  C:/Users/jiang/AppData/Local/Python/pythoncore-3.14-64/python.exe -I scripts/08_compare_standards.py
+  python -I scripts/08_compare_standards.py
   (standard library only; any Python 3.10+ works)
 """
 import csv

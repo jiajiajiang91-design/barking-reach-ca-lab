@@ -22,7 +22,7 @@ Outputs
   checks/coordinate_summary.txt         counts and accuracy summary
 
 Run
-  C:/Users/jiang/AppData/Local/Python/pythoncore-3.14-64/python.exe -I scripts/12_build_hole_coordinates.py
+  python -I scripts/12_build_hole_coordinates.py
   (standard library only; any Python 3.10+ works)
 """
 import csv

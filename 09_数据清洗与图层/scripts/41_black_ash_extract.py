@@ -5,7 +5,7 @@ The page holds two embedded images: the map (433 x 839 pixels, RGB) and its lege
 Output: checks/black_ash_work/figure2_map.ppm, figure2_legend.ppm (binary PPM, the stored samples unchanged).
 
 Run with the interpreter that has pypdf:
-  C:/Users/jiang/AppData/Local/Python/pythoncore-3.14-64/python.exe -X utf8 -I scripts/41_black_ash_extract.py
+  python -X utf8 -I scripts/41_black_ash_extract.py
 """
 import os
 import pypdf

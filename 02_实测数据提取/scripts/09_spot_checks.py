@@ -14,7 +14,7 @@ Outputs:
   checks/spot_checks_summary.txt
 
 Run:
-  C:/Users/jiang/AppData/Local/Python/pythoncore-3.14-64/python.exe -I scripts/09_spot_checks.py
+  python -I scripts/09_spot_checks.py
 """
 import csv
 import os
