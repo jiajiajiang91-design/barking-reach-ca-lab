@@ -1565,15 +1565,22 @@
       `;
 
       const layerBtnsHtml = D.layers.map((L, idx) => {
-        const wPct = Math.min(100, Math.max(4, (Math.max(0, L.imp) / 0.0205) * 100)).toFixed(1);
+        // Zero-anchored importance bar: zero axis at 10% of the track, positive values extend right
+        // (0.0205 = full 90%), negative values extend left from the axis.
+        const span = (Math.min(Math.abs(L.imp), 0.0205) / 0.0205) * 90;
+        const barStyle = L.imp >= 0
+          ? `left:10%;width:${Math.max(span, L.imp > 0 ? 1.2 : 0).toFixed(2)}%`
+          : `right:90%;width:${span.toFixed(2)}%`;
+        const barCls = L.imp < 0 ? 'neg' : L.key === 'd6_infilled' ? 'infill' : L.key === 'zone' ? 'zone' : '';
+        const impTxt = String(L.imp_str).replace('-', '\u2212');
         const isAct = state.p1Layer === idx;
         const isTop = idx < 2;
         return (
           `<button type="button" class="p1-lrow ${isAct ? 'active' : ''} ${isTop ? 'top-imp' : ''}" data-lidx="${idx}">` +
           `<span class="p1-lnum">${String(idx + 1).padStart(2, '0')}</span>` +
           `<span class="p1-lname">${state.lang === 'zh' ? L.zh : L.en}</span>` +
-          `<span class="p1-lbar-track"><span class="p1-lbar-fill ${L.key === 'd6_infilled' ? 'infill' : L.key === 'zone' ? 'zone' : ''}" style="width:${wPct}%"></span></span>` +
-          `<span class="p1-limp">${L.imp_str}</span>` +
+          `<span class="p1-lbar-track"><span class="p1-lbar-zero"></span><span class="p1-lbar-fill ${barCls}" style="${barStyle}"></span></span>` +
+          `<span class="p1-limp">${impTxt}</span>` +
           `</button>`
         );
       }).join('');
@@ -1630,7 +1637,7 @@
             <span>${T('进入模型的 15 个场地图层（点击查看）', '15 Model Input Layers (Click to Map)')}</span>
             <button type="button" class="ca-btn ${state.p1Layer === -1 ? 'active' : ''}" id="btn-p1-stack" style="height:23px;padding:0 8px;font-size:11px">${T('五类叠合总览', '5-Group Stack')}</button>
           </div>
-          <div class="p1-layer-sub">${T('按 RD-NCA 置换重要性排序（条长代表打乱该图层后预测技能得分的降幅）', 'Ordered by RD-NCA permutation importance (bar = skill-score drop when permuted)')}</div>
+          <div class="p1-layer-sub">${T('按 RD-NCA 置换重要性排序（条长代表打乱该图层后预测技能得分的降幅；竖线为零）', 'Ordered by RD-NCA permutation importance (bar = skill-score drop when permuted; tick = zero)')}</div>
           <div class="p1-layer-list" id="p1-layer-list">${layerBtnsHtml}</div>
           <div class="p1-detail-box">${detailHtml}</div>
         </div>
@@ -2219,9 +2226,11 @@
       }
     }
 
+    // Same bar colours as the Page 01 layer list: zone = ivory, mapped infill = teal, others = muted ivory
     const top3 = D.layers.slice(0, 3).map((L, idx) => {
-      const w = Math.min(100, Math.max(4, (L.imp / 0.021) * 100));
-      return `<div class="bar-row"><span class="bar-lbl ${idx < 2 ? 'hi' : ''}">${state.lang === 'zh' ? L.zh : L.en}</span><div class="bar-track"><div class="bar-fill nca" style="width:${w.toFixed(1)}%"></div></div><span class="bar-val">${L.imp_str}</span></div>`;
+      const w = Math.min(100, Math.max(1.2, (L.imp / 0.0205) * 100));
+      const bg = L.key === 'zone' ? '#eceae4' : L.key === 'd6_infilled' ? 'var(--infill)' : 'rgba(220,216,206,0.62)';
+      return `<div class="bar-row"><span class="bar-lbl ${idx < 2 ? 'hi' : ''}">${state.lang === 'zh' ? L.zh : L.en}</span><div class="bar-track"><div class="bar-fill" style="width:${w.toFixed(1)}%;background:${bg}"></div></div><span class="bar-val">${L.imp_str}</span></div>`;
     }).join('');
 
     let yInLbl = Math.max(12, yOf(cIn[maxS]) - 6);

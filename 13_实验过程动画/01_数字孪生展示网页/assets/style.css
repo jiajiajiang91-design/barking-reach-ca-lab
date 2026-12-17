@@ -900,21 +900,38 @@ html, body {
 }
 .p1-lbar-track {
   position: relative;
-  height: 5px;
-  border-radius: 2px;
-  background: rgba(236, 234, 228, 0.09);
-  overflow: hidden;
+  display: block;
+  height: 4px;
+  border-radius: 1px;
+  background: rgba(236, 234, 228, 0.07);
+}
+.p1-lbar-zero {
+  position: absolute;
+  left: 10%;
+  top: -2px;
+  bottom: -2px;
+  width: 1px;
+  background: rgba(236, 234, 228, 0.42);
 }
 .p1-lbar-fill {
-  height: 100%;
-  border-radius: 1.5px;
-  background: linear-gradient(90deg, rgba(163, 169, 181, 0.45) 0%, #dcd8ce 100%);
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: block;
+  border-radius: 1px;
+  background: rgba(220, 216, 206, 0.62);
 }
 .p1-lbar-fill.zone {
-  background: linear-gradient(90deg, #3c6fa6 0%, var(--nca-ice) 100%);
+  background: #eceae4;
 }
 .p1-lbar-fill.infill {
   background: var(--infill);
+}
+.p1-lbar-fill.neg {
+  background: rgba(236, 234, 228, 0.24);
+}
+.p1-lrow:hover .p1-lbar-fill:not(.zone):not(.infill):not(.neg) {
+  background: rgba(236, 234, 228, 0.82);
 }
 .p1-limp {
   font-family: var(--font-mono);
